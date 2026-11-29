@@ -50,7 +50,7 @@
 | 40 | MASTD3R-SLAM: Monocular Adaptive Semantic Tracking and Dynamic Reconstruction SLAM | ICRA, 2026 | 2026 | — |
 | 41 | [MR.ScaleMaster: Scale-Consistent Collaborative Mapping from Crowd-Sourced Monocular Videos](https://arxiv.org/pdf/2604.11372) | arXiv, 2026 | 2026 | [Code](https://github.com/team-aprl/MR.ScaleMaster) |
 | 42 | [NOCTIF3R: Feed-Forward Monocular Real-Time SLAM for Photon-Limited Scenes on Embedded Hardware](https://arxiv.org/pdf/2609.21114) | arXiv, 2026 | 2026 | [PDF](https://arxiv.org/pdf/2609.21114) |
-| 43 | [On-the-Fly3R: Towards Robust Online 3D Reconstruction with Feed-Forward 3R Models for Large-Scale UAV Scenarios](https://arxiv.org/pdf/2609.00923) | arXiv, 2026 | 2026 | [Code](https://github.com/Sh1nZzz/On_) |
+| 43 | [On-the-Fly3R: Towards Robust Online 3D Reconstruction with Feed-Forward 3R Models for Large-Scale UAV Scenarios](https://arxiv.org/pdf/2609.00923) | arXiv, 2026 | 2026 | [Code](https://github.com/Sh1nZzz/On_the_Fly3R) |
 | 44 | [Online3R: Online Learning for Consistent Sequential Reconstruction Based on Geometry Foundation Model](https://arxiv.org/pdf/2604.09480) | CVPR, 2026 | 2026 | [Project](https://shunkaizhou.github.io/online3r-1.0/) |
 | 45 | [Pow3R-SLAM: Real-Time RGB-D SLAM with 3D Reconstruction Priors](https://arxiv.org/pdf/2609.38054) | arXiv 2026 | 2026 | [Code](https://github.com/ChrisKolios/Pow3R-SLAM) · [Project](https://chriskolios.github.io/Pow3R-SLAM/#map-explorer) |
 | 46 | [PRISM-SLAM: Probabilistic Ray-Grounded Inference for Scale-aware Metric SLAM](https://arxiv.org/pdf/2605.19257) | arXiv, 2026 | 2026 | [Project](https://prismslam-cmd.github.io/prismslam_pr/) |
@@ -75,7 +75,7 @@
 | 65 | [VGGT-Geo: Probabilistic Geometric Fusion of Visual Geometry Grounded Transformer Priors for Robust Dense Indoor SLAM](https://www.mdpi.com/2220-9964/15/2/85) | ISPRS International Journal of Geo-Information 2026 | 2026 | [PDF](https://www.mdpi.com/2220-9964/15/2/85) |
 | 66 | [VGGT-GS SLAM: Uncalibrated Monocular Gaussian Splatting SLAM with Feed-Forward Priors](https://arxiv.org/pdf/2609.19628) | arXiv, 2026 | 2026 | [PDF](https://arxiv.org/pdf/2609.19628) |
 | 67 | [VGGT-Motion: Motion-Aware Calibration-Free Monocular SLAM for Long-Range Consistency](https://arxiv.org/pdf/2602.05508) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2602.05508) |
-| 68 | [VGGT-SLAM 2.0: Real time Dense Feed-forward Scene Reconstruction](https://arxiv.org/pdf/2601.19887) | RSS 2026 | 2026 | [PDF](https://arxiv.org/pdf/2601.19887) |
+| 68 | [VGGT-SLAM 2.0: Real time Dense Feed-forward Scene Reconstruction](https://arxiv.org/pdf/2601.19887) | RSS 2026 | 2026 | [Code](https://github.com/MIT-SPARK/VGGT-SLAM) |
 | 69 | [VGGT-SLAM++](https://arxiv.org/pdf/2604.068307) | arXiv, 2026 | 2026 | [PDF](https://arxiv.org/pdf/2604.068307) |
 | 70 | [VidMap: Exploiting Temporal Structure for Video-Based Structure-from-Motion](https://arxiv.org/abs/2607.27194) | ECCV 2026 | 2026 | [Code](https://github.com/cvg/vidmap) |
 | 71 | [ViSTA-SLAM: Visual SLAM with Symmetric Two-view Association](https://arxiv.org/pdf/2509.01584) | 3DV, 2026 | 2026 | [Code](https://github.com/zhangganlin/vista-slam) |

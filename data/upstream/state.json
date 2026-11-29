@@ -1,12 +1,12 @@
 {
-  "etag": "\"324796904843eeb04576f3de37579adb9fe8a80f1a2d7cc145e110250479970b\"",
+  "etag": "\"b0d5903adf100d2af1d92a5a1ff933f858a8b1f3f641a36a7a647db8f42715b7\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "c1421ed98039e99afb5b4201497d5b694246bc853d605fd87f28f9fcd6f453ce",
-  "fetched_at": "2026-11-28T13:10:10Z",
+  "sha256": "8bc8ad1009b62ea7b1041ec5d35d5b35d214a80efb1112856e21f286e5ecd474",
+  "fetched_at": "2026-11-29T13:29:09Z",
   "commit": {
-    "sha": "4bd6ebd70749",
-    "date": "2026-11-28T07:03:04Z",
-    "message": "Added Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency"
+    "sha": "a1f9a9e80627",
+    "date": "2026-11-29T12:44:15Z",
+    "message": "Merge pull request #14 from Minagami-Yuki/patch-11"
   }
 }

@@ -5,12 +5,12 @@
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "c1421ed98039e99afb5b4201497d5b694246bc853d605fd87f28f9fcd6f453ce",
+    "readme_sha256": "8bc8ad1009b62ea7b1041ec5d35d5b35d214a80efb1112856e21f286e5ecd474",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "4bd6ebd70749",
-      "date": "2026-11-28T07:03:04Z",
-      "message": "Added Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency"
+      "sha": "a1f9a9e80627",
+      "date": "2026-11-29T12:44:15Z",
+      "message": "Merge pull request #14 from Minagami-Yuki/patch-11"
     },
     "mode": "network"
   },
@@ -3331,7 +3331,8 @@
       "section": "SLAM",
       "slug": "slam",
       "links": {
-        "paper": "https://arxiv.org/pdf/2601.19887"
+        "paper": "https://arxiv.org/pdf/2601.19887",
+        "code": "https://github.com/MIT-SPARK/VGGT-SLAM"
       },
       "arxiv_id": "2601.19887",
       "order": 96,
@@ -4358,7 +4359,7 @@
       "slug": "slam",
       "links": {
         "paper": "https://arxiv.org/pdf/2609.00923",
-        "code": "https://github.com/Sh1nZzz/On_"
+        "code": "https://github.com/Sh1nZzz/On_the_Fly3R"
       },
       "arxiv_id": "2609.00923",
       "order": 128,

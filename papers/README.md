@@ -4,7 +4,7 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**172 篇** · **6 个分类** · 最近同步：2026-11-28 13:10 UTC
+**172 篇** · **6 个分类** · 最近同步：2026-11-29 13:29 UTC
 
 ## 分类
 
@@ -22,3 +22,12 @@
 ## 最近新增
 
 - [Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency](https://www.mdpi.com/1424-8220/26/23/7450) — *arXiv 2026* · Survey Paper
+- [Xtream: An Explicit Metric State for Large-Scale Streaming Reconstruction](https://arxiv.org/pdf/2611.31757) — *arXiv, 2026* · SLAM
+- [Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation](https://arxiv.org/pdf/2611.30173) — *arXiv, 2026* · SLAM
+- [ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors](https://arxiv.org/pdf/2611.34480) — *arXiv, 2026* · SLAM
+- [Stereo Visual Odometry with In-the-Loop Geometric Feed-Forward Models Towards Dense Metric Mapping](https://arxiv.org/abs/2611.25445) — *arXiv, 2026* · SLAM
+- [SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention](https://arxiv.org/pdf/2611.26493) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [GravHMR: Coupling SLAM and Human Mesh Recovery in a Shared Gravity Frame](https://arxiv.org/pdf/2611.29614) — *arXiv, 2026* · SLAM
+- [AnyVIO: Feed-Forward Streaming Visual-Inertial Odometry Across Platforms](https://arxiv.org/pdf/2611.26625) — *arXiv, 2026* · SLAM
+- [Flex-VO: Robust Visual Odometry for Flexible Auxiliary-Camera Setups](https://ieeexplore.ieee.org/abstract/document/11802920) — *RAL, 2026* · SLAM
+- [Kosmo-GFM: A Production-Ready Geometry Foundation Model](https://arxiv.org/pdf/2611.16840) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
