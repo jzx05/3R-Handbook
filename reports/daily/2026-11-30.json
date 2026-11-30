@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-30",
+  "runs": [
+    {
+      "sync_time": "2026-11-30T15:37:49Z",
+      "mode": "incremental",
+      "created": [
+        "p-9ce13ad57f",
+        "p-2df8a5031d",
+        "p-7415f38f98",
+        "p-84a12e7eb3",
+        "p-443380f94c",
+        "p-4ffb93bca5",
+        "p-44b13bcad8"
+      ],
+      "updated": [
+        "p-04fd156464"
+      ],
+      "removed": [],
+      "counts": {
+        "total": 179,
+        "active": 179,
+        "removed": 0,
+        "manual": 1,
+        "by_year": {
+          "2024": 6,
+          "2025": 53,
+          "2026": 120
+        },
+        "by_section": {
+          "Survey Paper": 3,
+          "3D Geometric Foundation Models (3R)": 72,
+          "SLAM": 95,
+          "Calibration": 1,
+          "Loop Closure Detection & Place Recognition": 4,
+          "Downstream Tasks": 4
+        }
+      },
+      "source": {
+        "id": "all-3r-slam",
+        "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
+        "branch": "main",
+        "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
+        "readme_sha256": "126a7dd8a0db752e4ffc7afa49a84bf9778f775513a2556e0497a1286744cf36",
+        "snapshot": "data/upstream/README.md",
+        "commit": {
+          "sha": "283aabab2f2a",
+          "date": "2026-11-30T15:23:48Z",
+          "message": "Added two papers"
+        },
+        "mode": "network"
+      }
+    }
+  ]
+}

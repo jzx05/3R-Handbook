@@ -1,12 +1,12 @@
 {
-  "etag": "\"b0d5903adf100d2af1d92a5a1ff933f858a8b1f3f641a36a7a647db8f42715b7\"",
+  "etag": "\"f5beb515b8d46b33e3db19cfa615eb3c76dbb0483d1e89ff24adaac1509e1230\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "8bc8ad1009b62ea7b1041ec5d35d5b35d214a80efb1112856e21f286e5ecd474",
-  "fetched_at": "2026-11-29T13:29:09Z",
+  "sha256": "126a7dd8a0db752e4ffc7afa49a84bf9778f775513a2556e0497a1286744cf36",
+  "fetched_at": "2026-11-30T15:37:49Z",
   "commit": {
-    "sha": "a1f9a9e80627",
-    "date": "2026-11-29T12:44:15Z",
-    "message": "Merge pull request #14 from Minagami-Yuki/patch-11"
+    "sha": "283aabab2f2a",
+    "date": "2026-11-30T15:23:48Z",
+    "message": "Added two papers"
   }
 }

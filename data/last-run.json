@@ -1,50 +1,57 @@
 {
-  "date": "2026-11-29",
-  "sync_time": "2026-11-29T13:29:09Z",
+  "date": "2026-11-30",
+  "sync_time": "2026-11-30T15:37:49Z",
   "mode": "incremental",
   "source": {
     "id": "all-3r-slam",
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "8bc8ad1009b62ea7b1041ec5d35d5b35d214a80efb1112856e21f286e5ecd474",
+    "readme_sha256": "126a7dd8a0db752e4ffc7afa49a84bf9778f775513a2556e0497a1286744cf36",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "a1f9a9e80627",
-      "date": "2026-11-29T12:44:15Z",
-      "message": "Merge pull request #14 from Minagami-Yuki/patch-11"
+      "sha": "283aabab2f2a",
+      "date": "2026-11-30T15:23:48Z",
+      "message": "Added two papers"
     },
     "mode": "network"
   },
-  "created": [],
+  "created": [
+    "p-9ce13ad57f",
+    "p-2df8a5031d",
+    "p-7415f38f98",
+    "p-84a12e7eb3",
+    "p-443380f94c",
+    "p-4ffb93bca5",
+    "p-44b13bcad8"
+  ],
   "updated": [
-    "p-c7890f8c43",
-    "p-40a33b29ea"
+    "p-04fd156464"
   ],
   "removed": [],
   "counts": {
-    "total": 172,
-    "active": 172,
+    "total": 179,
+    "active": 179,
     "removed": 0,
     "manual": 1,
     "by_year": {
       "2024": 6,
       "2025": 53,
-      "2026": 113
+      "2026": 120
     },
     "by_section": {
       "Survey Paper": 3,
-      "3D Geometric Foundation Models (3R)": 69,
-      "SLAM": 92,
+      "3D Geometric Foundation Models (3R)": 72,
+      "SLAM": 95,
       "Calibration": 1,
       "Loop Closure Detection & Place Recognition": 4,
-      "Downstream Tasks": 3
+      "Downstream Tasks": 4
     }
   },
   "enrichment": {
-    "enriched": 0,
+    "enriched": 4,
     "pending": 0,
     "failed_batches": 0,
-    "cached_ids": 155
+    "cached_ids": 159
   }
 }

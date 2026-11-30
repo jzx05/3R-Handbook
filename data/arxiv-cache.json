@@ -2902,5 +2902,82 @@
       "cs.CV"
     ],
     "fetched_at": "2026-11-26"
+  },
+  "2611.35174": {
+    "title": "$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM",
+    "abstract": "Monocular depth foundation models can predict metric depth from individual images, but these predictions vary in scale and do not provide the multi-view geometric consistency required for estimation of motion while building a map. We introduce $S^3$-SLAM, a training-free monocular 3D Gaussian Splatting SLAM system that synthesizes two complementary foundation models: UniDepthV2, which infers single-frame metric depth, and VGGT, which infers multi-view-consistent but scale-free geometry. We show that their depth errors are complementary across spatial depth frequencies, introducing an online method of frequency-based fusion that exploits this structure while decoupling the mapping and tracking steps of SLAM. We use persistent semantic object landmarks to further correct frame-to-frame drift on short timescales, and to provide long-term geometric consistency when revisiting previously observed regions. By evaluating this approach across a range of indoor SLAM benchmarks, we recover near-metric-scale depth and trajectory estimates on most sequences, and identify the VGGT motion-degeneracy failure mode responsible for the sequences where tracking diverges.",
+    "authors": [
+      "Karthik Shaji",
+      "Zelin Zhao",
+      "Yongxin Chen"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-11-30"
+  },
+  "2611.35909": {
+    "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
+    "abstract": "Class-agnostic 3D entity understanding aims to recover open-world entity identities with basic scene geometry from multi-view images or videos. Recent state-of-the-art methods built on instance-grounded geometric foundation models rely on hyperparameter-sensitive clustering to decode objects, which makes entity mask inference unreliable and costly. They also inherit the low native resolution of geometry transformers, limiting fine-grained entity perception. We present Entity3R, an end-to-end, entity-aware 3D/4D geometric foundation model. Entity3R extracts high-resolution geometry-instance representations with a dual-branch backbone, and decodes 3D/4D-consistent entity masks through learnable global object queries that interact with frame-level instance features. This design enables accurate and efficient 3D entity segmentation without post-hoc clustering. We further introduce a training-free, chunk-wise decoding strategy that allows Entity3R to decode more entities than its query budget and to process longer input sequences. To train Entity3R, we build EntityWorld, a large-scale corpus for joint geometry and instance learning, containing 360K sequences and 84.8M frames drawn from existing geometric datasets and newly collected photorealistic game data. Entity masklets are generated at scale by an automatic annotation pipeline. Trained on EntityWorld, Entity3R achieves state-of-the-art performance on both entity segmentation and geometric reconstruction benchmarks.",
+    "authors": [
+      "Jinfeng Liu",
+      "Runsong Zhu",
+      "Wei Yin",
+      "Xiaoyang Guo",
+      "Yanqi Bao",
+      "Weiqiang Ren",
+      "Qian Zhang",
+      "Zhengqing Chen",
+      "Dan Xu"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-11-30"
+  },
+  "2611.36151": {
+    "title": "VGGT-$μ$: Lightweight Relative Pose Regression at Scale",
+    "abstract": "Estimating camera poses from a set of images is a core problem in 3D vision. Feed-forward reconstruction models, such as VGGT, tackle this problem by jointly predicting camera poses and depth maps in a single forward pass. While powerful, these models' runtime and memory requirements grow rapidly with the number of input images. In practice, many applications, such as visual localization and odometry, require only camera poses. Thus, we propose VGGT-$μ$, a lightweight recurrent model that replaces feed-forward reconstruction with feed-forward pose regression, scaling to thousands of images thanks to low-resolution input, low parameter count, and no depth prediction. With only 120M parameters, VGGT-$μ$ rivals its bigger brother, VGGT-$Ω$, on pose benchmarks. Relying on relative pose regression, VGGT-$μ$ handles disconnected view graphs while providing metric poses and information matrices for anisotropic pose averaging. For example, VGGT-$μ$ reconstructs 1,500 frames in 4 seconds using 9 GiB of VRAM, whereas VGGT-$Ω$ runs out of memory and $π^3$ is less accurate despite requiring 18 minutes and 79 GiB. Code and model weights at https://github.com/davnords/vggt-mu}{https://github.com/davnords/vggt-mu.",
+    "authors": [
+      "Ludvig Dillén",
+      "David Nordström",
+      "Xinyue Zhang",
+      "Yaroslava Lochman",
+      "Janne Heikkilä",
+      "Fredrik Kahl",
+      "Viktor Larsson"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-11-30"
+  },
+  "2611.36099": {
+    "title": "Reconsolidatable Streaming 3D Reconstruction",
+    "abstract": "In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each frame in a single pass, which often causes errors to accumulate over time. Instead, we adopt a hierarchical strategy in which the lower layers inherit the streaming capability of LingBot-Map, while the upper layers can switch between a streaming mode and a reconsolidation mode. The two modes share identical weights and differ only in the use of causal versus bidirectional attention. As a result, reconsolidation can be triggered at any time step, upon which the upper layers jointly re-process all selected keyframes and update the KV cache with the refined results, ensuring that subsequent streaming steps always benefit from the most up-to-date context. This capability, termed Geometric Context Reconsolidation (GCR), makes drift correction a native part of the model design, obviating the need for offline refinement. Alongside GCR, we also strengthen the base model of LingBot-Map 2.0, which outperforms existing streaming reconstruction counterparts across nine settings on seven datasets. Notably, our proposed feed-forward reconsolidation alone, without iterative optimization or an external back-end, suffices to lift LingBot-Map 2.0 above loop-closure-equipped streaming methods and offline models on most benchmarks.",
+    "authors": [
+      "Yihang Chen",
+      "Lin-Zhuo Chen",
+      "Jian Gao",
+      "Jiacheng Dong",
+      "Yao Yao",
+      "Nan Xue",
+      "Xing Zhu",
+      "Yujun Shen",
+      "Yinghao Xu"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-11-30"
   }
 }

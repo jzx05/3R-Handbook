@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "counts": {
-    "total": 172,
-    "active": 172,
+    "total": 179,
+    "active": 179,
     "removed": 0,
     "manual": 1,
     "by_year": {
       "2024": 6,
       "2025": 53,
-      "2026": 113
+      "2026": 120
     },
     "by_section": {
       "Survey Paper": 3,
-      "3D Geometric Foundation Models (3R)": 69,
-      "SLAM": 92,
+      "3D Geometric Foundation Models (3R)": 72,
+      "SLAM": 95,
       "Calibration": 1,
       "Loop Closure Detection & Place Recognition": 4,
-      "Downstream Tasks": 3
+      "Downstream Tasks": 4
     }
   },
   "sections": [
@@ -28,12 +28,12 @@
     {
       "name": "3D Geometric Foundation Models (3R)",
       "slug": "3r",
-      "count": 69
+      "count": 72
     },
     {
       "name": "SLAM",
       "slug": "slam",
-      "count": 92
+      "count": 95
     },
     {
       "name": "Calibration",
@@ -48,11 +48,11 @@
     {
       "name": "Downstream Tasks",
       "slug": "downstream",
-      "count": 3
+      "count": 4
     }
   ],
   "source": {
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
-    "commit": "a1f9a9e80627"
+    "commit": "283aabab2f2a"
   }
 }

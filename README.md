@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **172** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-11-29 13:29 UTC**
+> **179** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-11-30 15:37 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[a1f9a9e80627](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/a1f9a9e80627) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 113 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[283aabab2f2a](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/283aabab2f2a) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 120 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -46,25 +46,24 @@
 | 分类 | 数量 | 入口 |
 |---|---:|---|
 | Survey Paper | 3 | [survey](papers/survey.md) |
-| 3D Geometric Foundation Models (3R) | 69 | [3r](papers/3r.md) |
-| SLAM | 92 | [slam](papers/slam.md) |
+| 3D Geometric Foundation Models (3R) | 72 | [3r](papers/3r.md) |
+| SLAM | 95 | [slam](papers/slam.md) |
 | Calibration | 1 | [calibration](papers/calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](papers/loop-closure.md) |
-| Downstream Tasks | 3 | [downstream](papers/downstream.md) |
+| Downstream Tasks | 4 | [downstream](papers/downstream.md) |
 | 已移除（历史） | 0 | [removed](papers/removed.md) |
 <!-- AUTO:SECTIONS:END -->
 
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency](https://www.mdpi.com/1424-8220/26/23/7450) — *arXiv 2026* · Survey Paper
-- [Xtream: An Explicit Metric State for Large-Scale Streaming Reconstruction](https://arxiv.org/pdf/2611.31757) — *arXiv, 2026* · SLAM
-- [Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation](https://arxiv.org/pdf/2611.30173) — *arXiv, 2026* · SLAM
-- [ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors](https://arxiv.org/pdf/2611.34480) — *arXiv, 2026* · SLAM
-- [Stereo Visual Odometry with In-the-Loop Geometric Feed-Forward Models Towards Dense Metric Mapping](https://arxiv.org/abs/2611.25445) — *arXiv, 2026* · SLAM
-- [SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention](https://arxiv.org/pdf/2611.26493) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [GravHMR: Coupling SLAM and Human Mesh Recovery in a Shared Gravity Frame](https://arxiv.org/pdf/2611.29614) — *arXiv, 2026* · SLAM
-- [AnyVIO: Feed-Forward Streaming Visual-Inertial Odometry Across Platforms](https://arxiv.org/pdf/2611.26625) — *arXiv, 2026* · SLAM
+- [VGGT-µ: Lightweight Relative Pose Regression at Scale](https://arxiv.org/pdf/2611.36151) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/pdf/2611.36099) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [Entity3R: An End-to-End Entity-Aware Geometric Foundation Model](https://arxiv.org/pdf/2611.35909) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [DV-SLAM: Uncalibrated Monocular 4D VGGT SLAM in Dynamic Environments without External Models](https://ieeexplore.ieee.org/abstract/document/11777079) — *IROS, 2026* · SLAM
+- [Uni3R-SLAM: Unified Reliability-Guided Reconstruction-Driven Robust SLAM under Sensor Degradation](https://ieeexplore.ieee.org/abstract/document/11776827) — *IROS, 2026* · SLAM
+- [S3: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM](https://arxiv.org/pdf/2611.35174) — *arXiv, 2026* · SLAM
+- [PixelLoop: Shortcut Topological Navigation with Pixel-Level Loops](https://ieeexplore.ieee.org/abstract/document/11777447) — *IROS, 2026* · Downstream Tasks
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的
