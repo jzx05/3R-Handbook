@@ -1,12 +1,12 @@
 {
-  "etag": "\"f5beb515b8d46b33e3db19cfa615eb3c76dbb0483d1e89ff24adaac1509e1230\"",
+  "etag": "\"f08448270216620bdacd34eb6becf028275a07dc4e5d7ff413c3b2ff18af0478\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "126a7dd8a0db752e4ffc7afa49a84bf9778f775513a2556e0497a1286744cf36",
-  "fetched_at": "2026-11-30T15:37:49Z",
+  "sha256": "042c0ec1293026476e3eefdb90920471143956acc636c8be3144ca569f82f6b2",
+  "fetched_at": "2026-12-02T05:52:52Z",
   "commit": {
-    "sha": "283aabab2f2a",
-    "date": "2026-11-30T15:23:48Z",
-    "message": "Added two papers"
+    "sha": "5381ab8ecc33",
+    "date": "2026-12-01T15:53:36Z",
+    "message": "Added FoundationCov from arXiv 2026"
   }
 }

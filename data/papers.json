@@ -5,12 +5,12 @@
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "126a7dd8a0db752e4ffc7afa49a84bf9778f775513a2556e0497a1286744cf36",
+    "readme_sha256": "042c0ec1293026476e3eefdb90920471143956acc636c8be3144ca569f82f6b2",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "283aabab2f2a",
-      "date": "2026-11-30T15:23:48Z",
-      "message": "Added two papers"
+      "sha": "5381ab8ecc33",
+      "date": "2026-12-01T15:53:36Z",
+      "message": "Added FoundationCov from arXiv 2026"
     },
     "mode": "network"
   },
@@ -25,13 +25,13 @@
       "name": "3D Geometric Foundation Models (3R)",
       "slug": "3r",
       "order": 1,
-      "count": 72
+      "count": 74
     },
     {
       "name": "SLAM",
       "slug": "slam",
       "order": 2,
-      "count": 95
+      "count": 97
     },
     {
       "name": "Calibration",
@@ -53,19 +53,19 @@
     }
   ],
   "counts": {
-    "total": 179,
-    "active": 179,
+    "total": 183,
+    "active": 183,
     "removed": 0,
     "manual": 1,
     "by_year": {
       "2024": 6,
       "2025": 53,
-      "2026": 120
+      "2026": 124
     },
     "by_section": {
       "Survey Paper": 3,
-      "3D Geometric Foundation Models (3R)": 72,
-      "SLAM": 95,
+      "3D Geometric Foundation Models (3R)": 74,
+      "SLAM": 97,
       "Calibration": 1,
       "Loop Closure Detection & Place Recognition": 4,
       "Downstream Tasks": 4
@@ -2549,7 +2549,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "VGGT-$μ$: Lightweight Relative Pose Regression at Scale",
       "authors": [
         "Ludvig Dillén",
         "David Nordström",
@@ -2561,6 +2560,7 @@
       ],
       "abstract": "Estimating camera poses from a set of images is a core problem in 3D vision. Feed-forward reconstruction models, such as VGGT, tackle this problem by jointly predicting camera poses and depth maps in a single forward pass. While powerful, these models' runtime and memory requirements grow rapidly with the number of input images. In practice, many applications, such as visual localization and odometry, require only camera poses. Thus, we propose VGGT-$μ$, a lightweight recurrent model that replaces feed-forward reconstruction with feed-forward pose regression, scaling to thousands of images thanks to low-resolution input, low parameter count, and no depth prediction. With only 120M parameters, VGGT-$μ$ rivals its bigger brother, VGGT-$Ω$, on pose benchmarks. Relying on relative pose regression, VGGT-$μ$ handles disconnected view graphs while providing metric poses and information matrices for anisotropic pose averaging. For example, VGGT-$μ$ reconstructs 1,500 frames in 4 seconds using 9 GiB of VRAM, whereas VGGT-$Ω$ runs out of memory and $π^3$ is less accurate despite requiring 18 minutes and 79 GiB. Code and model weights at https://github.com/davnords/vggt-mu}{https://github.com/davnords/vggt-mu.",
       "published": "2026-11-26",
+      "arxiv_title": "VGGT-$μ$: Lightweight Relative Pose Regression at Scale",
       "categories": [
         "cs.CV"
       ],
@@ -2585,7 +2585,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "Reconsolidatable Streaming 3D Reconstruction",
       "authors": [
         "Yihang Chen",
         "Lin-Zhuo Chen",
@@ -2599,6 +2598,7 @@
       ],
       "abstract": "In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each frame in a single pass, which often causes errors to accumulate over time. Instead, we adopt a hierarchical strategy in which the lower layers inherit the streaming capability of LingBot-Map, while the upper layers can switch between a streaming mode and a reconsolidation mode. The two modes share identical weights and differ only in the use of causal versus bidirectional attention. As a result, reconsolidation can be triggered at any time step, upon which the upper layers jointly re-process all selected keyframes and update the KV cache with the refined results, ensuring that subsequent streaming steps always benefit from the most up-to-date context. This capability, termed Geometric Context Reconsolidation (GCR), makes drift correction a native part of the model design, obviating the need for offline refinement. Alongside GCR, we also strengthen the base model of LingBot-Map 2.0, which outperforms existing streaming reconstruction counterparts across nine settings on seven datasets. Notably, our proposed feed-forward reconsolidation alone, without iterative optimization or an external back-end, suffices to lift LingBot-Map 2.0 above loop-closure-equipped streaming methods and offline models on most benchmarks.",
       "published": "2026-11-26",
+      "arxiv_title": "Reconsolidatable Streaming 3D Reconstruction",
       "categories": [
         "cs.CV"
       ],
@@ -2623,7 +2623,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
       "authors": [
         "Jinfeng Liu",
         "Runsong Zhu",
@@ -2637,11 +2636,50 @@
       ],
       "abstract": "Class-agnostic 3D entity understanding aims to recover open-world entity identities with basic scene geometry from multi-view images or videos. Recent state-of-the-art methods built on instance-grounded geometric foundation models rely on hyperparameter-sensitive clustering to decode objects, which makes entity mask inference unreliable and costly. They also inherit the low native resolution of geometry transformers, limiting fine-grained entity perception. We present Entity3R, an end-to-end, entity-aware 3D/4D geometric foundation model. Entity3R extracts high-resolution geometry-instance representations with a dual-branch backbone, and decodes 3D/4D-consistent entity masks through learnable global object queries that interact with frame-level instance features. This design enables accurate and efficient 3D entity segmentation without post-hoc clustering. We further introduce a training-free, chunk-wise decoding strategy that allows Entity3R to decode more entities than its query budget and to process longer input sequences. To train Entity3R, we build EntityWorld, a large-scale corpus for joint geometry and instance learning, containing 360K sequences and 84.8M frames drawn from existing geometric datasets and newly collected photorealistic game data. Entity masklets are generated at scale by an automatic annotation pipeline. Trained on EntityWorld, Entity3R achieves state-of-the-art performance on both entity segmentation and geometric reconstruction benchmarks.",
       "published": "2026-11-26",
+      "arxiv_title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
       "categories": [
         "cs.CV"
       ],
       "enrichment": "ok",
       "enriched_at": "2026-11-30"
+    },
+    {
+      "id": "p-b535b8de07",
+      "title": "Active Vision Transformers",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "section": "3D Geometric Foundation Models (3R)",
+      "slug": "3r",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.39952",
+        "website": "https://www.shinjeongkim.com/avit/",
+        "code": "https://github.com/nmjfry/active-vision-transformers"
+      },
+      "arxiv_id": "2611.39952",
+      "order": 75,
+      "first_seen": "2026-12-02",
+      "status": "active",
+      "manual": false,
+      "also_in": [],
+      "enrichment": "pending"
+    },
+    {
+      "id": "p-7923ba9d77",
+      "title": "FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "section": "3D Geometric Foundation Models (3R)",
+      "slug": "3r",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.39478"
+      },
+      "arxiv_id": "2611.39478",
+      "order": 76,
+      "first_seen": "2026-12-02",
+      "status": "active",
+      "manual": false,
+      "also_in": [],
+      "enrichment": "pending"
     },
     {
       "id": "p-92ce477e2c",
@@ -2654,7 +2692,7 @@
         "paper": "https://arxiv.org/pdf/2502.14931"
       },
       "arxiv_id": "2502.14931",
-      "order": 75,
+      "order": 77,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2688,7 +2726,7 @@
         "code": "https://github.com/mega-sam/mega-sam"
       },
       "arxiv_id": "2412.04463",
-      "order": 76,
+      "order": 78,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2725,7 +2763,7 @@
         "code": "https://github.com/PKU-VCL-3DV/SLAM3R"
       },
       "arxiv_id": "2412.09401",
-      "order": 77,
+      "order": 79,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2761,7 +2799,7 @@
         "code": "https://github.com/rmurai0610/MASt3R-SLAM"
       },
       "arxiv_id": "2412.12392",
-      "order": 78,
+      "order": 80,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2793,7 +2831,7 @@
         "code": "https://github.com/MIT-SPARK/VGGT-SLAM"
       },
       "arxiv_id": "2505.12549",
-      "order": 79,
+      "order": 81,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2825,7 +2863,7 @@
         "code": "https://github.com/3DAgentWorld/S3PO-GS"
       },
       "arxiv_id": "2507.03737",
-      "order": 80,
+      "order": 82,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2858,7 +2896,7 @@
         "code": "https://github.com/DengKaiCQ/VGGT-Long"
       },
       "arxiv_id": "2507.16443",
-      "order": 81,
+      "order": 83,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2891,7 +2929,7 @@
         "code": "https://github.com/wangyr22/DepthGS"
       },
       "arxiv_id": "2508.04597",
-      "order": 82,
+      "order": 84,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2926,7 +2964,7 @@
         "paper": "https://ieeexplore.ieee.org/document/11159173"
       },
       "arxiv_id": "",
-      "order": 83,
+      "order": 85,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2945,7 +2983,7 @@
         "code": "https://github.com/zhangganlin/vista-slam"
       },
       "arxiv_id": "2509.01584",
-      "order": 84,
+      "order": 86,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -2978,7 +3016,7 @@
         "code": "https://github.com/Tsinghua-MARS-Lab/SLAM-Former"
       },
       "arxiv_id": "2509.16909",
-      "order": 85,
+      "order": 87,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3015,7 +3053,7 @@
         "code": "https://github.com/GREAT-WHU/MASt3R-Fusion"
       },
       "arxiv_id": "2509.20757",
-      "order": 86,
+      "order": 88,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3049,7 +3087,7 @@
         "paper": "https://arxiv.org/pdf/2509.23737"
       },
       "arxiv_id": "2509.23737",
-      "order": 87,
+      "order": 89,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3086,7 +3124,7 @@
         "code": "https://github.com/h0xg/ec3r-slam"
       },
       "arxiv_id": "2510.02080",
-      "order": 88,
+      "order": 90,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3119,7 +3157,7 @@
         "code": "https://github.com/VladimirYugay/VoT"
       },
       "arxiv_id": "2510.03348",
-      "order": 89,
+      "order": 91,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3153,7 +3191,7 @@
         "code": "https://github.com/InternRobotics/ARTDECO"
       },
       "arxiv_id": "2510.08551",
-      "order": 90,
+      "order": 92,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3190,7 +3228,7 @@
         "paper": "https://robogen-iros.github.io/accepted/12_MASt3R_GS_Bridging_3D_Recon.pdf"
       },
       "arxiv_id": "",
-      "order": 91,
+      "order": 93,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3209,7 +3247,7 @@
         "code": "https://github.com/NorwegianSmokedSalmon/LiDAR-VGGT"
       },
       "arxiv_id": "2511.01186",
-      "order": 92,
+      "order": 94,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3243,7 +3281,7 @@
         "paper": "https://arxiv.org/pdf/2511.16282"
       },
       "arxiv_id": "2511.16282",
-      "order": 93,
+      "order": 95,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3275,7 +3313,7 @@
         "paper": "https://arxiv.org/pdf/2511.17207"
       },
       "arxiv_id": "2511.17207",
-      "order": 94,
+      "order": 96,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3310,7 +3348,7 @@
         "code": "https://github.com/be2rlab/km-vipe"
       },
       "arxiv_id": "2512.01889",
-      "order": 95,
+      "order": 97,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3348,7 +3386,7 @@
         "code": "https://github.com/PRBonn/Pi3MOS-SLAM"
       },
       "arxiv_id": "2512.06868",
-      "order": 96,
+      "order": 98,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3381,7 +3419,7 @@
         "paper": "https://arxiv.org/pdf/2512.08625"
       },
       "arxiv_id": "2512.08625",
-      "order": 97,
+      "order": 99,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3413,7 +3451,7 @@
         "paper": "https://arxiv.org/pdf/2601.16020"
       },
       "arxiv_id": "2601.16020",
-      "order": 98,
+      "order": 100,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3447,7 +3485,7 @@
         "code": "https://github.com/MIT-SPARK/VGGT-SLAM"
       },
       "arxiv_id": "2601.19887",
-      "order": 99,
+      "order": 101,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3477,7 +3515,7 @@
         "paper": "https://arxiv.org/pdf/2602.05508"
       },
       "arxiv_id": "2602.05508",
-      "order": 100,
+      "order": 102,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3508,7 +3546,7 @@
         "paper": "https://arxiv.org/pdf/2602.15899"
       },
       "arxiv_id": "2602.15899",
-      "order": 101,
+      "order": 103,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3542,7 +3580,7 @@
         "paper": "https://www.mdpi.com/2220-9964/15/2/85"
       },
       "arxiv_id": "",
-      "order": 102,
+      "order": 104,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3560,7 +3598,7 @@
         "paper": "https://arxiv.org/pdf/2602.18709"
       },
       "arxiv_id": "2602.18709",
-      "order": 103,
+      "order": 105,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3598,7 +3636,7 @@
         "website": "https://aimslam.github.io/"
       },
       "arxiv_id": "2603.05097",
-      "order": 104,
+      "order": 106,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3630,7 +3668,7 @@
         "website": "https://victkk.github.io/flash-mono/"
       },
       "arxiv_id": "2604.03092",
-      "order": 105,
+      "order": 107,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3665,7 +3703,7 @@
         "code": "https://github.com/Geneta2580/HyVGGT-VO"
       },
       "arxiv_id": "2604.02107",
-      "order": 106,
+      "order": 108,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3696,7 +3734,7 @@
         "paper": "https://arxiv.org/pdf/2604.068307"
       },
       "arxiv_id": "2604.06830",
-      "order": 107,
+      "order": 109,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3729,7 +3767,7 @@
         "website": "https://shunkaizhou.github.io/online3r-1.0/"
       },
       "arxiv_id": "2604.09480",
-      "order": 108,
+      "order": 110,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3764,7 +3802,7 @@
         "code": "https://github.com/phai-lab/LeanGate"
       },
       "arxiv_id": "2604.08718",
-      "order": 109,
+      "order": 111,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3806,7 +3844,7 @@
         "code": "https://github.com/IRMVLab/CALM"
       },
       "arxiv_id": "2604.14795",
-      "order": 110,
+      "order": 112,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3839,7 +3877,7 @@
         "code": "https://github.com/team-aprl/MR.ScaleMaster"
       },
       "arxiv_id": "2604.11372",
-      "order": 111,
+      "order": 113,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3870,7 +3908,7 @@
         "code": "https://github.com/be2rlab/RADIO-ViPE"
       },
       "arxiv_id": "2604.26067",
-      "order": 112,
+      "order": 114,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3901,7 +3939,7 @@
       "slug": "slam",
       "links": {},
       "arxiv_id": "",
-      "order": 113,
+      "order": 115,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3921,7 +3959,7 @@
         "code": "https://github.com/HengyiWang/amb3r"
       },
       "arxiv_id": "2511.20343",
-      "order": 114,
+      "order": 116,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3950,7 +3988,7 @@
         "code": "https://github.com/Xian-Bei/TALO"
       },
       "arxiv_id": "",
-      "order": 115,
+      "order": 117,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -3970,7 +4008,7 @@
         "code": "https://github.com/robbyant/lingbot-map"
       },
       "arxiv_id": "2604.14141",
-      "order": 116,
+      "order": 118,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4007,7 +4045,7 @@
       "slug": "slam",
       "links": {},
       "arxiv_id": "",
-      "order": 117,
+      "order": 119,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4025,7 +4063,7 @@
         "paper": "https://arxiv.org/pdf/2605.13741"
       },
       "arxiv_id": "2605.13741",
-      "order": 118,
+      "order": 120,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4060,7 +4098,7 @@
         "code": "https://github.com/InternRobotics/M3"
       },
       "arxiv_id": "2603.16844",
-      "order": 119,
+      "order": 121,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4098,7 +4136,7 @@
         "code": "https://github.com/Yuantai-Z/FF-VIO-Init"
       },
       "arxiv_id": "2605.17327",
-      "order": 120,
+      "order": 122,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4136,7 +4174,7 @@
         "website": "https://prismslam-cmd.github.io/prismslam_pr/"
       },
       "arxiv_id": "2605.19257",
-      "order": 121,
+      "order": 123,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4168,7 +4206,7 @@
         "website": "https://como3r-slam.github.io/"
       },
       "arxiv_id": "2605.30488",
-      "order": 122,
+      "order": 124,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4203,7 +4241,7 @@
         "code": "https://github.com/ori-drs/ScaRF-SLAM"
       },
       "arxiv_id": "2606.00307",
-      "order": 123,
+      "order": 125,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4234,7 +4272,7 @@
         "paper": "https://arxiv.org/pdf/2606.05035"
       },
       "arxiv_id": "2606.05035",
-      "order": 124,
+      "order": 126,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4273,7 +4311,7 @@
         "website": "https://rlgao.github.io/geogs_slam/"
       },
       "arxiv_id": "2607.11184",
-      "order": 125,
+      "order": 127,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4304,7 +4342,7 @@
         "website": "https://zorangong.github.io/magist3r_page/"
       },
       "arxiv_id": "2607.15211",
-      "order": 126,
+      "order": 128,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4338,7 +4376,7 @@
         "paper": "https://arxiv.org/pdf/2608.00925"
       },
       "arxiv_id": "2608.00925",
-      "order": 127,
+      "order": 129,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4373,7 +4411,7 @@
         "website": "https://vision3d-lab.github.io/unisim-slam/"
       },
       "arxiv_id": "2608.01706",
-      "order": 128,
+      "order": 130,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4405,7 +4443,7 @@
         "website": "https://tsinghua-mars-lab.github.io/SLAMFormer-Infinity/"
       },
       "arxiv_id": "2608.03429",
-      "order": 129,
+      "order": 131,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4444,7 +4482,7 @@
         "code": "https://github.com/WZ-CS/VGGT-Align"
       },
       "arxiv_id": "2608.15260",
-      "order": 130,
+      "order": 132,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4477,7 +4515,7 @@
         "code": "https://github.com/Sh1nZzz/On_the_Fly3R"
       },
       "arxiv_id": "2609.00923",
-      "order": 131,
+      "order": 133,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4511,7 +4549,7 @@
         "paper": "https://arxiv.org/pdf/2609.00775"
       },
       "arxiv_id": "2609.00775",
-      "order": 132,
+      "order": 134,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4546,7 +4584,7 @@
         "paper": "https://arxiv.org/pdf/2608.29003"
       },
       "arxiv_id": "2608.29003",
-      "order": 133,
+      "order": 135,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4580,7 +4618,7 @@
         "paper": "https://arxiv.org/abs/2512.25008"
       },
       "arxiv_id": "2512.25008",
-      "order": 134,
+      "order": 136,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4614,7 +4652,7 @@
         "code": "https://github.com/Hbelief1998/Functional-SLAM-CoRL_2026"
       },
       "arxiv_id": "2609.07497",
-      "order": 135,
+      "order": 137,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4647,7 +4685,7 @@
         "paper": "https://arxiv.org/pdf/2609.13733v1"
       },
       "arxiv_id": "2609.13733",
-      "order": 136,
+      "order": 138,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4686,7 +4724,7 @@
         "code": "https://github.com/RCL-Robotics/SURE-map"
       },
       "arxiv_id": "2609.15795",
-      "order": 137,
+      "order": 139,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4716,7 +4754,7 @@
         "paper": "https://arxiv.org/pdf/2609.19628"
       },
       "arxiv_id": "2609.19628",
-      "order": 138,
+      "order": 140,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4749,7 +4787,7 @@
         "code": "https://github.com/HengyiWang/amb3r-slam"
       },
       "arxiv_id": "2609.19518",
-      "order": 139,
+      "order": 141,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4779,7 +4817,7 @@
         "paper": "https://arxiv.org/pdf/2609.20012"
       },
       "arxiv_id": "2609.20012",
-      "order": 140,
+      "order": 142,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4813,7 +4851,7 @@
         "paper": "https://ieeexplore.ieee.org/document/11052667"
       },
       "arxiv_id": "",
-      "order": 141,
+      "order": 143,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4832,7 +4870,7 @@
         "code": "https://github.com/dtc111111/AWM-3DFM"
       },
       "arxiv_id": "2609.21502",
-      "order": 142,
+      "order": 144,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4870,7 +4908,7 @@
         "paper": "https://arxiv.org/pdf/2609.21114"
       },
       "arxiv_id": "2609.21114",
-      "order": 143,
+      "order": 145,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4903,7 +4941,7 @@
         "code": "https://github.com/be2rlab/DAVIO"
       },
       "arxiv_id": "2609.27702",
-      "order": 144,
+      "order": 146,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4936,7 +4974,7 @@
         "code": "https://github.com/siyandong/PROFusion"
       },
       "arxiv_id": "2509.24236",
-      "order": 145,
+      "order": 147,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -4971,7 +5009,7 @@
         "website": "https://tsinghua-mars-lab.github.io/WorldSLAMModel/"
       },
       "arxiv_id": "2609.32626",
-      "order": 146,
+      "order": 148,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5011,7 +5049,7 @@
         "website": "https://weiyufei0217.github.io/StreamRig/"
       },
       "arxiv_id": "2609.40244",
-      "order": 147,
+      "order": 149,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5047,7 +5085,7 @@
         "code": "https://github.com/MoyangLi00/CLoSeR.git"
       },
       "arxiv_id": "2610.01927",
-      "order": 148,
+      "order": 150,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5082,7 +5120,7 @@
         "website": "https://chriskolios.github.io/Pow3R-SLAM/#map-explorer"
       },
       "arxiv_id": "2609.38054",
-      "order": 149,
+      "order": 151,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5117,7 +5155,7 @@
         "website": "https://3dagentworld.github.io/KiloGS-SLAM/"
       },
       "arxiv_id": "",
-      "order": 150,
+      "order": 152,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5135,7 +5173,7 @@
         "paper": "https://arxiv.org/pdf/2610.05207"
       },
       "arxiv_id": "2610.05207",
-      "order": 151,
+      "order": 153,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5169,7 +5207,7 @@
         "website": "https://yellowon0103.github.io/all-st3r-slam/"
       },
       "arxiv_id": "2610.16143",
-      "order": 152,
+      "order": 154,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5201,7 +5239,7 @@
         "code": "https://github.com/ori-drs/FoundationVIO"
       },
       "arxiv_id": "2610.14951",
-      "order": 153,
+      "order": 155,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5233,7 +5271,7 @@
         "website": "https://3dagentworld.github.io/UniGS-SLAM/"
       },
       "arxiv_id": "2611.02051",
-      "order": 154,
+      "order": 156,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5265,7 +5303,7 @@
         "code": "https://github.com/ziyijin81-afk/scale-anchor-slam"
       },
       "arxiv_id": "2611.06308",
-      "order": 155,
+      "order": 157,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5298,7 +5336,7 @@
         "paper": "https://arxiv.org/pdf/2611.12452"
       },
       "arxiv_id": "2611.12452",
-      "order": 156,
+      "order": 158,
       "first_seen": "2026-11-10",
       "status": "active",
       "manual": false,
@@ -5333,7 +5371,7 @@
         "paper": "https://arxiv.org/pdf/2611.10239"
       },
       "arxiv_id": "2611.10239",
-      "order": 157,
+      "order": 159,
       "first_seen": "2026-11-10",
       "status": "active",
       "manual": false,
@@ -5365,7 +5403,7 @@
         "website": "https://robbyant-research.github.io/Map2SLAM/"
       },
       "arxiv_id": "2611.11169",
-      "order": 158,
+      "order": 160,
       "first_seen": "2026-11-10",
       "status": "active",
       "manual": false,
@@ -5401,7 +5439,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11802920"
       },
       "arxiv_id": "",
-      "order": 159,
+      "order": 161,
       "first_seen": "2026-11-23",
       "status": "active",
       "manual": false,
@@ -5421,7 +5459,7 @@
         "website": "https://jhl25-pixel.github.io/gravhmr/"
       },
       "arxiv_id": "2611.29614",
-      "order": 160,
+      "order": 162,
       "first_seen": "2026-11-24",
       "status": "active",
       "manual": false,
@@ -5456,7 +5494,7 @@
         "paper": "https://arxiv.org/pdf/2611.26625"
       },
       "arxiv_id": "2611.26625",
-      "order": 161,
+      "order": 163,
       "first_seen": "2026-11-24",
       "status": "active",
       "manual": false,
@@ -5487,7 +5525,7 @@
         "paper": "https://arxiv.org/abs/2611.25445"
       },
       "arxiv_id": "2611.25445",
-      "order": 162,
+      "order": 164,
       "first_seen": "2026-11-25",
       "status": "active",
       "manual": false,
@@ -5524,7 +5562,7 @@
         "website": "https://ernestolozano.github.io/xtream/"
       },
       "arxiv_id": "2611.31757",
-      "order": 163,
+      "order": 165,
       "first_seen": "2026-11-26",
       "status": "active",
       "manual": false,
@@ -5554,7 +5592,7 @@
         "paper": "https://arxiv.org/pdf/2611.30173"
       },
       "arxiv_id": "2611.30173",
-      "order": 164,
+      "order": 166,
       "first_seen": "2026-11-26",
       "status": "active",
       "manual": false,
@@ -5586,7 +5624,7 @@
         "website": "https://h0xg.github.io/ProManO/"
       },
       "arxiv_id": "2611.34480",
-      "order": 165,
+      "order": 167,
       "first_seen": "2026-11-26",
       "status": "active",
       "manual": false,
@@ -5623,7 +5661,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11777079"
       },
       "arxiv_id": "",
-      "order": 166,
+      "order": 168,
       "first_seen": "2026-11-30",
       "status": "active",
       "manual": false,
@@ -5641,7 +5679,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11776827"
       },
       "arxiv_id": "",
-      "order": 167,
+      "order": 169,
       "first_seen": "2026-11-30",
       "status": "active",
       "manual": false,
@@ -5659,12 +5697,11 @@
         "paper": "https://arxiv.org/pdf/2611.35174"
       },
       "arxiv_id": "2611.35174",
-      "order": 168,
+      "order": 170,
       "first_seen": "2026-11-30",
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM",
       "authors": [
         "Karthik Shaji",
         "Zelin Zhao",
@@ -5672,12 +5709,51 @@
       ],
       "abstract": "Monocular depth foundation models can predict metric depth from individual images, but these predictions vary in scale and do not provide the multi-view geometric consistency required for estimation of motion while building a map. We introduce $S^3$-SLAM, a training-free monocular 3D Gaussian Splatting SLAM system that synthesizes two complementary foundation models: UniDepthV2, which infers single-frame metric depth, and VGGT, which infers multi-view-consistent but scale-free geometry. We show that their depth errors are complementary across spatial depth frequencies, introducing an online method of frequency-based fusion that exploits this structure while decoupling the mapping and tracking steps of SLAM. We use persistent semantic object landmarks to further correct frame-to-frame drift on short timescales, and to provide long-term geometric consistency when revisiting previously observed regions. By evaluating this approach across a range of indoor SLAM benchmarks, we recover near-metric-scale depth and trajectory estimates on most sequences, and identify the VGGT motion-degeneracy failure mode responsible for the sequences where tracking diverges.",
       "published": "2026-11-25",
+      "arxiv_title": "$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
       "enrichment": "ok",
       "enriched_at": "2026-11-30"
+    },
+    {
+      "id": "p-b38248faac",
+      "title": "AnchorVO: Real-Time Metric-Scale Feed-Forward Visual Localization with Anchored Spatial Memory",
+      "venue": "arXiv, 2026",
+      "year": 2026,
+      "section": "SLAM",
+      "slug": "slam",
+      "links": {
+        "paper": "https://corl2026-memory.github.io/papers/044.pdf"
+      },
+      "arxiv_id": "",
+      "order": 171,
+      "first_seen": "2026-12-02",
+      "status": "active",
+      "manual": false,
+      "also_in": [],
+      "enrichment": "no-arxiv"
+    },
+    {
+      "id": "p-9cfee9a968",
+      "title": "VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction",
+      "venue": "arXiv, 2026",
+      "year": 2026,
+      "section": "SLAM",
+      "slug": "slam",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.41137",
+        "code": "https://github.com/ruixu15/vggt-long-plus-plus",
+        "website": "https://ruixu15.github.io/vggt-long-plus-plus/"
+      },
+      "arxiv_id": "2611.41137",
+      "order": 172,
+      "first_seen": "2026-12-02",
+      "status": "active",
+      "manual": false,
+      "also_in": [],
+      "enrichment": "pending"
     },
     {
       "id": "p-0fed75b9c7",
@@ -5690,7 +5766,7 @@
         "paper": "https://arxiv.org/pdf/2509.08813"
       },
       "arxiv_id": "2509.08813",
-      "order": 169,
+      "order": 173,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5720,7 +5796,7 @@
         "paper": "https://arxiv.org/pdf/2511.05404"
       },
       "arxiv_id": "2511.05404",
-      "order": 170,
+      "order": 174,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5752,7 +5828,7 @@
         "paper": "https://arxiv.org/pdf/2602.19735"
       },
       "arxiv_id": "2602.19735",
-      "order": 171,
+      "order": 175,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5788,7 +5864,7 @@
         "code": "https://github.com/dtc111111/UniPR-3D"
       },
       "arxiv_id": "2512.21078",
-      "order": 172,
+      "order": 176,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5824,7 +5900,7 @@
         "code": "https://github.com/dtc111111/Reloc-VGGT"
       },
       "arxiv_id": "2512.21883",
-      "order": 173,
+      "order": 177,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5863,7 +5939,7 @@
         "code": "https://github.com/manycore-research/SpatialLM"
       },
       "arxiv_id": "2506.07491",
-      "order": 174,
+      "order": 178,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5900,7 +5976,7 @@
         "code": "https://github.com/IMNearth/Spatial-X"
       },
       "arxiv_id": "2603.26837",
-      "order": 175,
+      "order": 179,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5935,7 +6011,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11449734/"
       },
       "arxiv_id": "",
-      "order": 176,
+      "order": 180,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -5953,7 +6029,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11777447"
       },
       "arxiv_id": "",
-      "order": 177,
+      "order": 181,
       "first_seen": "2026-11-30",
       "status": "active",
       "manual": false,

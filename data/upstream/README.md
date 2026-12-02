@@ -80,6 +80,8 @@
 - VGGT-µ: Lightweight Relative Pose Regression at Scale, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.36151)] [[Website](https://www.davnords.com/vggt-mu)] [[Code](https://github.com/davnords/vggt-mu)]
 - Reconsolidatable Streaming 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.36099)] [[Website](https://technology.robbyant.com/lingbot-map-v2)] [[Code](https://github.com/robbyant/lingbot-map-v2)]
 - Entity3R: An End-to-End Entity-Aware Geometric Foundation Model, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.35909)] [[Website](https://liujf1226.github.io/Entity3R/)] [[Code](https://github.com/LiuJF1226/Entity3R)]
+- Active Vision Transformers, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39952)] [[Website](https://www.shinjeongkim.com/avit/)] [[Code](https://github.com/nmjfry/active-vision-transformers)]
+- FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39478)] 
 
 ## SLAM
 
@@ -178,6 +180,8 @@
 - Uni3R-SLAM: Unified Reliability-Guided Reconstruction-Driven Robust SLAM under Sensor Degradation, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776827)]
 - Accelerating Transformer-Based Monocular SLAM via Geometric Utility Scoring, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776512)] [[Website](https://lean-gate.github.io/)] [[Code](https://github.com/phai-lab/LeanGate)]
 - S3: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.35174)]
+- AnchorVO: Real-Time Metric-Scale Feed-Forward Visual Localization with Anchored Spatial Memory, *arXiv, 2026*. [[Paper](https://corl2026-memory.github.io/papers/044.pdf)]
+- VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.41137)] [[Code](https://github.com/ruixu15/vggt-long-plus-plus)] [[Website](https://ruixu15.github.io/vggt-long-plus-plus/)]
 
 ## Calibration
 - Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2509.08813)]

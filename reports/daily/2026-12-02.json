@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "runs": [
+    {
+      "sync_time": "2026-12-02T05:52:52Z",
+      "mode": "incremental",
+      "created": [
+        "p-b535b8de07",
+        "p-7923ba9d77",
+        "p-b38248faac",
+        "p-9cfee9a968"
+      ],
+      "updated": [],
+      "removed": [],
+      "counts": {
+        "total": 183,
+        "active": 183,
+        "removed": 0,
+        "manual": 1,
+        "by_year": {
+          "2024": 6,
+          "2025": 53,
+          "2026": 124
+        },
+        "by_section": {
+          "Survey Paper": 3,
+          "3D Geometric Foundation Models (3R)": 74,
+          "SLAM": 97,
+          "Calibration": 1,
+          "Loop Closure Detection & Place Recognition": 4,
+          "Downstream Tasks": 4
+        }
+      },
+      "source": {
+        "id": "all-3r-slam",
+        "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
+        "branch": "main",
+        "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
+        "readme_sha256": "042c0ec1293026476e3eefdb90920471143956acc636c8be3144ca569f82f6b2",
+        "snapshot": "data/upstream/README.md",
+        "commit": {
+          "sha": "5381ab8ecc33",
+          "date": "2026-12-01T15:53:36Z",
+          "message": "Added FoundationCov from arXiv 2026"
+        },
+        "mode": "network"
+      }
+    }
+  ]
+}

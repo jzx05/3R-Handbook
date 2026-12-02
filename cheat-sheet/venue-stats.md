@@ -6,23 +6,23 @@
 
 | 会议 / 期刊 | 论文数 | 占比 |
 |---|---:|---:|
-| arXiv | 105 | 58.7% |
-| CVPR | 24 | 13.4% |
-| ECCV | 7 | 3.9% |
-| ICRA | 7 | 3.9% |
-| IROS | 6 | 3.4% |
-| RAL | 6 | 3.4% |
-| ICLR | 5 | 2.8% |
+| arXiv | 109 | 59.6% |
+| CVPR | 24 | 13.1% |
+| ECCV | 7 | 3.8% |
+| ICRA | 7 | 3.8% |
+| IROS | 6 | 3.3% |
+| RAL | 6 | 3.3% |
+| ICLR | 5 | 2.7% |
 | ICCV | 4 | 2.2% |
-| 3DV | 3 | 1.7% |
+| 3DV | 3 | 1.6% |
 | RSS | 2 | 1.1% |
-| CVPR Finding | 1 | 0.6% |
-| ECCVw | 1 | 0.6% |
-| IROSw | 1 | 0.6% |
-| ISPRS International Journal of Geo-Information | 1 | 0.6% |
-| ACM MM | 1 | 0.6% |
-| AAAI | 1 | 0.6% |
-| CoRL | 1 | 0.6% |
-| NeurIPS | 1 | 0.6% |
-| NIPS | 1 | 0.6% |
-| IEEE International Conference on Consumer Electronics (ICCE) | 1 | 0.6% |
+| CVPR Finding | 1 | 0.5% |
+| ECCVw | 1 | 0.5% |
+| IROSw | 1 | 0.5% |
+| ISPRS International Journal of Geo-Information | 1 | 0.5% |
+| ACM MM | 1 | 0.5% |
+| AAAI | 1 | 0.5% |
+| CoRL | 1 | 0.5% |
+| NeurIPS | 1 | 0.5% |
+| NIPS | 1 | 0.5% |
+| IEEE International Conference on Consumer Electronics (ICCE) | 1 | 0.5% |
