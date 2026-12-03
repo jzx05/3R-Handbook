@@ -4,15 +4,15 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**183 篇** · **6 个分类** · 最近同步：2026-12-02 05:52 UTC
+**189 篇** · **6 个分类** · 最近同步：2026-12-03 07:40 UTC
 
 ## 分类
 
 | 分类 | 数量 | 入口 |
 |---|---:|---|
 | Survey Paper | 3 | [survey](survey.md) |
-| 3D Geometric Foundation Models (3R) | 74 | [3r](3r.md) |
-| SLAM | 97 | [slam](slam.md) |
+| 3D Geometric Foundation Models (3R) | 78 | [3r](3r.md) |
+| SLAM | 99 | [slam](slam.md) |
 | Calibration | 1 | [calibration](calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](loop-closure.md) |
 | Downstream Tasks | 4 | [downstream](downstream.md) |
@@ -21,7 +21,9 @@
 
 ## 最近新增
 
-- [Active Vision Transformers](https://arxiv.org/pdf/2611.39952) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances](https://arxiv.org/pdf/2611.39478) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [AnchorVO: Real-Time Metric-Scale Feed-Forward Visual Localization with Anchored Spatial Memory](https://corl2026-memory.github.io/papers/044.pdf) — *arXiv, 2026* · SLAM
-- [VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction](https://arxiv.org/pdf/2611.41137) — *arXiv, 2026* · SLAM
+- [Stereo Geometry Transformer](https://arxiv.org/pdf/2612.01501) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [GRACE: Generalizable Reconstruction Across Cameras and Environments](https://arxiv.org/pdf/2612.03061) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction](https://arxiv.org/pdf/2612.04347) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [LoP3R: Long Sequence Panoramic 3D Reconstruction](https://arxiv.org/pdf/2612.04356) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [KV-SLAM: Real-Time SLAM via Flexible KV Caching](https://arxiv.org/pdf/2612.00050) — *arXiv, 2026* · SLAM
+- [VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction](https://arxiv.org/pdf/2612.04142) — *arXiv, 2026* · SLAM
