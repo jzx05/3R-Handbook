@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **189** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-03 07:40 UTC**
+> **190** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-04 17:04 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[0a65a0932b80](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/0a65a0932b80) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 130 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[27b5ef4b0eb5](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/27b5ef4b0eb5) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 131 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -47,7 +47,7 @@
 |---|---:|---|
 | Survey Paper | 3 | [survey](papers/survey.md) |
 | 3D Geometric Foundation Models (3R) | 78 | [3r](papers/3r.md) |
-| SLAM | 99 | [slam](papers/slam.md) |
+| SLAM | 100 | [slam](papers/slam.md) |
 | Calibration | 1 | [calibration](papers/calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](papers/loop-closure.md) |
 | Downstream Tasks | 4 | [downstream](papers/downstream.md) |
@@ -57,12 +57,7 @@
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [Stereo Geometry Transformer](https://arxiv.org/pdf/2612.01501) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [GRACE: Generalizable Reconstruction Across Cameras and Environments](https://arxiv.org/pdf/2612.03061) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction](https://arxiv.org/pdf/2612.04347) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [LoP3R: Long Sequence Panoramic 3D Reconstruction](https://arxiv.org/pdf/2612.04356) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [KV-SLAM: Real-Time SLAM via Flexible KV Caching](https://arxiv.org/pdf/2612.00050) — *arXiv, 2026* · SLAM
-- [VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction](https://arxiv.org/pdf/2612.04142) — *arXiv, 2026* · SLAM
+- [SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos](https://arxiv.org/pdf/2612.05911) — *arXiv, 2026* · SLAM
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的

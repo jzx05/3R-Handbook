@@ -5,12 +5,12 @@
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "3ab500dd51f23430cf91e8e8bc59e6bd7676d855d835380eecd15e891d902d80",
+    "readme_sha256": "220746954d7e9a03f7c6aded6fd75366485809d1b81805db8729434d5ec7dafa",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "0a65a0932b80",
-      "date": "2026-12-03T05:48:16Z",
-      "message": "Added two"
+      "sha": "27b5ef4b0eb5",
+      "date": "2026-12-04T09:30:44Z",
+      "message": "Added SLAM3R-V2 from  arXiv 2026"
     },
     "mode": "network"
   },
@@ -31,7 +31,7 @@
       "name": "SLAM",
       "slug": "slam",
       "order": 2,
-      "count": 99
+      "count": 100
     },
     {
       "name": "Calibration",
@@ -53,19 +53,19 @@
     }
   ],
   "counts": {
-    "total": 189,
-    "active": 189,
+    "total": 190,
+    "active": 190,
     "removed": 0,
     "manual": 1,
     "by_year": {
       "2024": 6,
       "2025": 53,
-      "2026": 130
+      "2026": 131
     },
     "by_section": {
       "Survey Paper": 3,
       "3D Geometric Foundation Models (3R)": 78,
-      "SLAM": 99,
+      "SLAM": 100,
       "Calibration": 1,
       "Loop Closure Detection & Place Recognition": 4,
       "Downstream Tasks": 4
@@ -2661,8 +2661,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "enrichment": "ok",
-      "arxiv_title": "Active Vision Transformers",
       "authors": [
         "Nicholas Fry",
         "Shinjeong Kim",
@@ -2674,9 +2672,11 @@
       ],
       "abstract": "To meet the tight latency and power constraints of edge devices, we propose Active Vision Transformers (aViTs), an architecture that can adapt pre-trained task-agnostic vision foundation models, such as DINO, to be more compute efficient via foveated tokenisation. We add a persistent lightweight spatial memory to accumulate dense scene features over time and show aViTs can accurately capture the features from a range of different teacher models. To our knowledge, we outperform all other active vision foundation models on 2D image tasks such as segmentation and depth prediction, with comparable/fewer FLOPs and only 22 hours of training on a single GPU. We show that an aViT can achieve results that are competitive with a full ViT-B/L encoder while being up to 10$\\times$ computationally cheaper. We demonstrate our method with VGGT-Omega's encoder running in real-time 37 fps (iPhone 13). Project Page: https://www.shinjeongkim.com/avit/",
       "published": "2026-11-29",
+      "arxiv_title": "Active Vision Transformers",
       "categories": [
         "cs.CV"
       ],
+      "enrichment": "ok",
       "enriched_at": "2026-12-03"
     },
     {
@@ -2695,8 +2695,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "enrichment": "ok",
-      "arxiv_title": "FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances",
       "authors": [
         "Ruogu Li",
         "Xiang Fei",
@@ -2709,10 +2707,12 @@
       ],
       "abstract": "Feed-forward geometric foundation models demonstrate remarkable capabilities in recovering 3D scene geometry and camera poses from a sequence of images. However, despite their impressive accuracy, these models typically provide deterministic predictions with limited characterization of their uncertainty, making it difficult to reliably incorporate their outputs into downstream geometric estimation and sensor fusion pipelines. In this work, we introduce FoundationCov, a general covariance prediction framework for feed-forward geometric foundation models that jointly estimates dense pixelwise depth uncertainty, full 6-DoF relative pose covariance, and camera intrinsics covariance. Extensive experiments demonstrate that FoundationCov produces covariances that reflect the observed errors on unseen datasets without test-time calibration and improves downstream performance in uncertainty-aware multi-view reconstruction and visual-inertial estimation. Our work takes a step toward transforming feed-forward geometric foundation models from standalone reconstruction systems into probabilistic measurement providers for downstream 3D perception and estimation. Our code and model checkpoints will be publicly available.",
       "published": "2026-11-29",
+      "arxiv_title": "FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
+      "enrichment": "ok",
       "enriched_at": "2026-12-03"
     },
     {
@@ -2733,7 +2733,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "Stereo Geometry Transformer",
       "authors": [
         "Junpeng Jing",
         "Yihan Wang",
@@ -2744,6 +2743,7 @@
       ],
       "abstract": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for full-resolution stereo matching remains challenging. SGT retains simple geometric guidance and uses standard vision transformer architectures for disparity initialization and iterative refinement, maintaining dense features, recurrent states, and disparity predictions at full image resolution. Our analysis identifies refinement as a key performance bottleneck and guides the development of an effective scaling strategy. Naively increasing model capacity, however, can destabilize training. We therefore introduce a simplified mixture-of-Laplace loss that improves the conditioning of uncertainty prediction, stabilizing optimization and enabling more effective model scaling. Extensive experiments demonstrate state-of-the-art results in both zero-shot and in-domain evaluations on standard stereo benchmarks. In particular, SGT reduces zero-shot Bad-1 error by 42.3\\% on the ETH3D test leaderboard relative to the strongest compared baseline.",
       "published": "2026-12-01",
+      "arxiv_title": "Stereo Geometry Transformer",
       "categories": [
         "cs.CV"
       ],
@@ -2767,7 +2767,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "GRACE: Generalizable Reconstruction Across Cameras and Environments",
       "authors": [
         "Ximeng Li",
         "Zhiqiang Lou",
@@ -2777,6 +2776,7 @@
       ],
       "abstract": "Pinhole feed-forward reconstruction models have demonstrated strong generalization under favorable geometric observability conditions, but limited viewing coverage of complex environments often degrades performance. Wide-field-of-view cameras can help with broader observations, but extending pinhole models to these cameras across environments requires preserving reliable camera geometry. We identify three challenges: coupled errors in camera and scene geometry, shifts in geometric observability, and insufficient coverage of training camera configurations. We thus introduce GRACE, which enables reconstruction across cameras and environments through control of camera and training geometry. To make reconstruction follow the specified camera, GRACE injects ray embeddings before the decoder to guide scene geometry and uses the same rays to construct local point maps. During training, observability-aware sampling explicitly controls geometric conditions, reducing camera-specific undersampling of certain geometric patterns. Finally, covisibility-preserving cross-camera augmentation expands FoV coverage while retaining geometric solvability. Experiments demonstrate GRACE's advantages on multi-camera benchmarks and extremely challenging real-world data.",
       "published": "2026-12-02",
+      "arxiv_title": "GRACE: Generalizable Reconstruction Across Cameras and Environments",
       "categories": [
         "cs.CV"
       ],
@@ -2801,7 +2801,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
       "authors": [
         "Duochao Shi",
         "Weijie Wang",
@@ -2814,6 +2813,7 @@
       ],
       "abstract": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronized at each timestep first exchange spatial evidence, and the resulting features are then aggregated into a TTT fast-weight memory. This hierarchy bounds explicit attention while enabling long-range temporal aggregation. To model motion, we separate static and dynamic Gaussians, propagate dynamic instances using object-motion cues, and apply dynamic-region and temporal-warp supervision. On long-horizon nuScenes and zero-shot Waymo and Argoverse 2 evaluations, TTT-Drive outperforms the evaluated baselines in full-image and dynamic-region quality while remaining feasible at horizons where several attention-based methods run out of memory. Our project page: https://aim-uofa.github.io/TTT-Drive/",
       "published": "2026-12-02",
+      "arxiv_title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
       "categories": [
         "cs.CV"
       ],
@@ -2838,7 +2838,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
       "authors": [
         "Mungyeom Kim",
         "Jahyeok Koo",
@@ -2852,6 +2851,7 @@
       ],
       "abstract": "Panoramic cameras capture the full $360^\\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with feed-forward geometry transformers. However, they either ignore the fact that views from the same panorama share an optical center and have fixed relative rotations, or exploit it only before optimization, leaving the poses within each chunk unrefined. We propose LoP3R, which incorporates this panoramic structure into global optimization. Its panoramic pose graph represents each panorama as a single node from which the perspective view poses are derived through fixed rotations, so that the structure holds by construction, while the per-view motion estimates serve as edges that jointly refine camera motion. Experiments on multiple benchmarks show that LoP3R achieves state-of-the-art accuracy with high computational efficiency and consistent gains across reconstruction backbones.",
       "published": "2026-12-02",
+      "arxiv_title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
       "categories": [
         "cs.CV"
       ],
@@ -5930,8 +5930,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "enrichment": "ok",
-      "arxiv_title": "VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction",
       "authors": [
         "Rui Xu",
         "Kai Deng",
@@ -5941,10 +5939,12 @@
       ],
       "abstract": "Extending feed-forward foundation models to long-sequence 3D reconstruction typically relies on registering adjacent overlapping chunks reconstructed independently. However, the same images may yield inconsistent geometric predictions across chunks, causing drift and degrading global reconstruction quality during sequential registration. VGGT-Long mitigates this issue through loop constraints and global Sim(3) optimization. Yet adjacent registration constraints still rely on local overlaps, while joint Sim(3) optimization may allow scale and pose errors to compensate for one another. A single similarity transformation also cannot fully resolve geometric discrepancies between chunks. Motivated by these observations, we propose VGGT-Long++, which extends this framework toward globally consistent long-sequence 3D reconstruction. Specifically, scale-wise graph optimization exploits long-range scale constraints from jointly reconstructed keyframe chunks to refine the registration chain of local chunks. Depth and affine alignment corrects residual geometric discrepancies across registered chunks through layer-wise depth adjustments and chunk-wise affine transformations. Camera-guided online adaptation further combines consistency and epipolar supervision to progressively improve the accuracy and cross-chunk consistency of subsequent predictions. Without additional offline training, VGGT-Long++ achieves state-of-the-art trajectory accuracy using uncalibrated monocular RGB, with average ATE RMSEs of 10.55, 1.41, and 3.59 m on KITTI, Oxford Spires, and VBR, respectively. Further evaluations demonstrate improved dense reconstruction quality and efficient streaming execution.",
       "published": "2026-11-30",
+      "arxiv_title": "VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
+      "enrichment": "ok",
       "enriched_at": "2026-12-03"
     },
     {
@@ -5964,7 +5964,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "KV-SLAM: Real-Time SLAM via Flexible KV Caching",
       "authors": [
         "Shuyuan Zhang",
         "Yuzhou Cheng",
@@ -5973,6 +5972,7 @@
       ],
       "abstract": "We present KV-SLAM, a real-time monocular dense SLAM system built around flexible key-value (KV) caching with an off-the-shelf geometry model. A bounded local cache supports frame-level tracking, while a persistent global keyframe map retains a longer history. When the cache lacks sufficient geometric support, KV-SLAM selects views from the global map. It rebuilds the cache from these views if they suffice. Otherwise, it adds the current frame as a keyframe and builds the cache from both. This design enables continued localisation in mapped regions while controlling keyframe growth. KV-SLAM achieves state-of-the-art performance across indoor and outdoor benchmarks and runs at approximately 35 FPS end-to-end on 7-Scenes using a single consumer GPU.",
       "published": "2026-11-28",
+      "arxiv_title": "KV-SLAM: Real-Time SLAM via Flexible KV Caching",
       "categories": [
         "cs.CV"
       ],
@@ -5996,7 +5996,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction",
       "authors": [
         "Yuantai Zhang",
         "Artem Voronov",
@@ -6005,12 +6004,47 @@
       ],
       "abstract": "Streaming 3D models enable online dense reconstruction, but accumulated pose drift and inconsistent scale limit their reliability in robotics. Visual-inertial estimators provide metric motion information yet remain vulnerable to degraded visual observations. We present VIStream, a tightly coupled system that combines a streaming 3D model with a visual-inertial estimator for robust pose estimation and real-time metric-scale dense reconstruction. VIStream incorporates a feature-free visual-inertial initialization method that robustly and reliably estimates the minimal set of initial states from predicted geometry and inertial measurements within short observation windows. During streaming estimation, we introduce model-derived factors that tightly fuse model predictions with sensory measurements within a unified graph optimization framework. To accommodate drift and scale variation in model predictions, we propose model adaptation parameters comprising shared geometric alignment and per-frame depth-scale. A hybrid keyframe architecture and asynchronous CPU-GPU execution enable real-time estimation alongside streaming model inference. Extensive experiments across indoor and outdoor environments, varied motion regimes, and visually degraded conditions demonstrate accurate odometry, robust tracking, and finely detailed metric reconstruction. Compared with baselines, VIStream reduces ATE by 13% on Oxford Spires and mean relative translation error by 32% on KITTI-360. It also significantly improves dense reconstruction quality on the Oxford Spires dataset, increasing the F1 score at a 10 cm from 0.16 to 0.45. On UMA-VI, VIStream achieves the highest success rate under visually degraded conditions. More visualization results and source code will be made available on our project page: https://rcl-robotics.github.io/VIStream/.",
       "published": "2026-12-02",
+      "arxiv_title": "VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
       "enrichment": "ok",
       "enriched_at": "2026-12-03"
+    },
+    {
+      "id": "p-86b67ef09d",
+      "title": "SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos",
+      "venue": "arXiv, 2026",
+      "year": 2026,
+      "section": "SLAM",
+      "slug": "slam",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.05911",
+        "code": "https://github.com/PKU-VCL-3DV/SLAM3R-V2"
+      },
+      "arxiv_id": "2612.05911",
+      "order": 179,
+      "first_seen": "2026-12-04",
+      "status": "active",
+      "manual": false,
+      "also_in": [],
+      "arxiv_title": "SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos",
+      "authors": [
+        "Yuzheng Liu",
+        "Siyan Dong",
+        "Jincheng Han",
+        "Yi Ma",
+        "Yanchao Yang",
+        "Baoquan Chen"
+      ],
+      "abstract": "While feed-forward dense SLAM systems excel at local reconstruction, they can suffer from accumulated drift over extended trajectories due to the lack of global loop closure. To address this, we introduce SLAM3R-V2, an upgraded version of SLAM3R that achieves globally consistent dense SLAM from monocular RGB videos in a purely feed-forward manner. Our core contribution is a Global-to-Closure (G2C) module, which corrects potential drift upon revisiting through a hierarchical refinement mechanism that balances global geometric consistency with computational efficiency. Alongside G2C, SLAM3R-V2 incorporates minimal yet necessary upgrades to SLAM3R's Image-to-Points (I2P) and Local-to-World (L2W) modules to support fast anchor initialization as well as online tracking and mapping. Implemented on a unified transformer backbone with module-specific adaptations, the entire pipeline seamlessly couples local reconstruction with global refinement. Experiments across diverse datasets show that SLAM3R-V2 outperforms existing dense SLAM methods in both camera tracking accuracy and scene reconstruction quality. Code: https://github.com/PKU-VCL-3DV/SLAM3R-V2.",
+      "published": "2026-12-03",
+      "categories": [
+        "cs.CV"
+      ],
+      "enrichment": "ok",
+      "enriched_at": "2026-12-04"
     },
     {
       "id": "p-0fed75b9c7",
@@ -6023,7 +6057,7 @@
         "paper": "https://arxiv.org/pdf/2509.08813"
       },
       "arxiv_id": "2509.08813",
-      "order": 179,
+      "order": 180,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6053,7 +6087,7 @@
         "paper": "https://arxiv.org/pdf/2511.05404"
       },
       "arxiv_id": "2511.05404",
-      "order": 180,
+      "order": 181,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6085,7 +6119,7 @@
         "paper": "https://arxiv.org/pdf/2602.19735"
       },
       "arxiv_id": "2602.19735",
-      "order": 181,
+      "order": 182,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6121,7 +6155,7 @@
         "code": "https://github.com/dtc111111/UniPR-3D"
       },
       "arxiv_id": "2512.21078",
-      "order": 182,
+      "order": 183,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6157,7 +6191,7 @@
         "code": "https://github.com/dtc111111/Reloc-VGGT"
       },
       "arxiv_id": "2512.21883",
-      "order": 183,
+      "order": 184,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6196,7 +6230,7 @@
         "code": "https://github.com/manycore-research/SpatialLM"
       },
       "arxiv_id": "2506.07491",
-      "order": 184,
+      "order": 185,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6233,7 +6267,7 @@
         "code": "https://github.com/IMNearth/Spatial-X"
       },
       "arxiv_id": "2603.26837",
-      "order": 185,
+      "order": 186,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6268,7 +6302,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11449734/"
       },
       "arxiv_id": "",
-      "order": 186,
+      "order": 187,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6286,7 +6320,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11777447"
       },
       "arxiv_id": "",
-      "order": 187,
+      "order": 188,
       "first_seen": "2026-11-30",
       "status": "active",
       "manual": false,

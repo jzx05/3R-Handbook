@@ -3146,5 +3146,23 @@
       "cs.CV"
     ],
     "fetched_at": "2026-12-03"
+  },
+  "2612.05911": {
+    "title": "SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos",
+    "abstract": "While feed-forward dense SLAM systems excel at local reconstruction, they can suffer from accumulated drift over extended trajectories due to the lack of global loop closure. To address this, we introduce SLAM3R-V2, an upgraded version of SLAM3R that achieves globally consistent dense SLAM from monocular RGB videos in a purely feed-forward manner. Our core contribution is a Global-to-Closure (G2C) module, which corrects potential drift upon revisiting through a hierarchical refinement mechanism that balances global geometric consistency with computational efficiency. Alongside G2C, SLAM3R-V2 incorporates minimal yet necessary upgrades to SLAM3R's Image-to-Points (I2P) and Local-to-World (L2W) modules to support fast anchor initialization as well as online tracking and mapping. Implemented on a unified transformer backbone with module-specific adaptations, the entire pipeline seamlessly couples local reconstruction with global refinement. Experiments across diverse datasets show that SLAM3R-V2 outperforms existing dense SLAM methods in both camera tracking accuracy and scene reconstruction quality. Code: https://github.com/PKU-VCL-3DV/SLAM3R-V2.",
+    "authors": [
+      "Yuzheng Liu",
+      "Siyan Dong",
+      "Jincheng Han",
+      "Yi Ma",
+      "Yanchao Yang",
+      "Baoquan Chen"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-04"
   }
 }

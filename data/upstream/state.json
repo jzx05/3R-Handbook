@@ -1,12 +1,12 @@
 {
-  "etag": "\"c2fbbb11fbf2218a9af3d5e2bd5080bbab9f3d817f2975570548d39db9589695\"",
+  "etag": "\"2db1ce35faf7ee489bf4a6fb91faa569facd60743379e3f92138351791ed81d1\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "3ab500dd51f23430cf91e8e8bc59e6bd7676d855d835380eecd15e891d902d80",
-  "fetched_at": "2026-12-03T07:40:53Z",
+  "sha256": "220746954d7e9a03f7c6aded6fd75366485809d1b81805db8729434d5ec7dafa",
+  "fetched_at": "2026-12-04T17:04:55Z",
   "commit": {
-    "sha": "0a65a0932b80",
-    "date": "2026-12-03T05:48:16Z",
-    "message": "Added two"
+    "sha": "27b5ef4b0eb5",
+    "date": "2026-12-04T09:30:44Z",
+    "message": "Added SLAM3R-V2 from  arXiv 2026"
   }
 }
