@@ -1,12 +1,12 @@
 {
-  "etag": "\"2db1ce35faf7ee489bf4a6fb91faa569facd60743379e3f92138351791ed81d1\"",
+  "etag": "\"c3dd5100399c0bc6e8e749dd686797e24005efe94fedd12d2eb732ab6f8d4451\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "220746954d7e9a03f7c6aded6fd75366485809d1b81805db8729434d5ec7dafa",
-  "fetched_at": "2026-12-04T17:04:55Z",
+  "sha256": "6dbe0285bb37fea6e2647f5a8922545de0348a95aa46f82588cd61e41c06d69c",
+  "fetched_at": "2026-12-08T18:40:50Z",
   "commit": {
-    "sha": "27b5ef4b0eb5",
-    "date": "2026-12-04T09:30:44Z",
-    "message": "Added SLAM3R-V2 from  arXiv 2026"
+    "sha": "2661a83f8a62",
+    "date": "2026-12-08T12:04:18Z",
+    "message": "Added Agentic Geometric Perception from arXiv 2026"
   }
 }

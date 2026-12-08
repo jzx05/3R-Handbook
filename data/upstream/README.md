@@ -1,10 +1,12 @@
 # 3D Foundation Models Are Reshaping SLAM
 
-## Survey Paper
+## Survey and Benchmarks Paper
 
 - Advances in Feed-Forward 3D Reconstruction and View Synthesis: A Survey, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2507.14501)] [[Website](https://fnzhan.com/projects/Feed-Forward-3D/)]
 - Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2604.14025)] [[Website](https://github.com/ziplab/Awesome-Feed-Forward-3D)]
 - Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency, *arXiv 2026*. [[Paper](https://www.mdpi.com/1424-8220/26/23/7450)] 
+- Agentic Geometric Perception, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.06322)] 
+
 
 ## 3D Geometric Foundation Models (3R)
 
@@ -86,6 +88,9 @@
 - GRACE: Generalizable Reconstruction Across Cameras and Environments, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.03061)] [[Website](https://antigravity-tech.github.io/GRACE/)]
 - TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04347)] [[Website](https://aim-uofa.github.io/TTT-Drive/)] [[Code](https://github.com/aim-uofa/TTT-Drive)]
 - LoP3R: Long Sequence Panoramic 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04356)] [[Website](https://cvlab-kaist.github.io/LoP3R/)] [[Code](https://github.com/cvlab-kaist/LoP3R)]
+- LoopViM: Looped Visual Memory Transformer, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.11715)] [[Website](https://rover-xingyu.github.io/LoopViM/)] [[Code](https://github.com/Inception3D/LoopViM)]
+- Structure-from-Motion by Looping a Feedforward Transformer, *arXiv 2026*. [[Paper](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf)] [[Website](https://facebookresearch.github.io/loopmap/)] [[Code](https://github.com/facebookresearch/loopmap)]
+
 
 ## SLAM
 

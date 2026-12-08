@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **190** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-04 17:04 UTC**
+> **193** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-08 18:40 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[27b5ef4b0eb5](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/27b5ef4b0eb5) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 131 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[2661a83f8a62](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/2661a83f8a62) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 134 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -45,8 +45,8 @@
 <!-- AUTO:SECTIONS:BEGIN -->
 | 分类 | 数量 | 入口 |
 |---|---:|---|
-| Survey Paper | 3 | [survey](papers/survey.md) |
-| 3D Geometric Foundation Models (3R) | 78 | [3r](papers/3r.md) |
+| Survey and Benchmarks Paper | 4 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
+| 3D Geometric Foundation Models (3R) | 80 | [3r](papers/3r.md) |
 | SLAM | 100 | [slam](papers/slam.md) |
 | Calibration | 1 | [calibration](papers/calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](papers/loop-closure.md) |
@@ -57,7 +57,9 @@
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos](https://arxiv.org/pdf/2612.05911) — *arXiv, 2026* · SLAM
+- [Agentic Geometric Perception](https://arxiv.org/pdf/2612.06322) — *arXiv 2026* · Survey and Benchmarks Paper
+- [LoopViM: Looped Visual Memory Transformer](https://arxiv.org/pdf/2612.11715) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [Structure-from-Motion by Looping a Feedforward Transformer](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的
