@@ -3211,5 +3211,23 @@
       "cs.CV"
     ],
     "fetched_at": "2026-12-08"
+  },
+  "2612.14392": {
+    "title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
+    "abstract": "We address scale drift, a principal trajectory error in simultaneous localization and mapping (SLAM) systems built on a geometric foundation model (GFM). Such systems reconstruct a video in a fixed number of frames (a chunk) and align consecutive chunks with a similarity (Sim(3)) transform. Loop closure could repair this drift, but existing systems reject any loop they cannot trust, which is most fragile in large repetitive environments where false loops proliferate. Yet we identify a scale-pose asymmetry: a false loop misplaces the pose by up to the environment size but affects scale only slightly, since look-alike places share a similar physical size. We propose SCALE (SLAM with Contamination-Agnostic Loop Edges), a training-free approach that exploits this asymmetry. Rather than filtering false loops, SCALE first corrects scale drift in closed form over every loop candidate, with bounded contamination bias. A pose graph then corrects pose, using only the loop candidates that agree with the corrected scale. Across seven benchmarks spanning indoor rooms to multi-kilometer driving, SCALE achieves state-of-the-art accuracy and is the only system to complete all 77 sequences.",
+    "authors": [
+      "Chungjae Choe",
+      "Jungho Lee",
+      "Seokjun Lee",
+      "NakMyoung Sung",
+      "Changick Kim"
+    ],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-10"
   }
 }

@@ -1,12 +1,12 @@
 {
-  "etag": "\"c3dd5100399c0bc6e8e749dd686797e24005efe94fedd12d2eb732ab6f8d4451\"",
+  "etag": "\"d1b6d4782c003260d0cc6212438fd4e25ee959bc218146ac2c77199e298c49d9\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "6dbe0285bb37fea6e2647f5a8922545de0348a95aa46f82588cd61e41c06d69c",
-  "fetched_at": "2026-12-08T18:40:50Z",
+  "sha256": "0a32e173e536e3f71f85900670f5e69c684f2f4e0b89d550f487672145818f09",
+  "fetched_at": "2026-12-10T10:29:04Z",
   "commit": {
-    "sha": "2661a83f8a62",
-    "date": "2026-12-08T12:04:18Z",
-    "message": "Added Agentic Geometric Perception from arXiv 2026"
+    "sha": "cfa931ce8619",
+    "date": "2026-12-10T06:00:21Z",
+    "message": "Added SCALE from arXiv 2026"
   }
 }

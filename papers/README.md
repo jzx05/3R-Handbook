@@ -4,7 +4,7 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**193 篇** · **6 个分类** · 最近同步：2026-12-08 18:40 UTC
+**194 篇** · **6 个分类** · 最近同步：2026-12-10 10:29 UTC
 
 ## 分类
 
@@ -12,7 +12,7 @@
 |---|---:|---|
 | Survey and Benchmarks Paper | 4 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3R) | 80 | [3r](3r.md) |
-| SLAM | 100 | [slam](slam.md) |
+| SLAM | 101 | [slam](slam.md) |
 | Calibration | 1 | [calibration](calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](loop-closure.md) |
 | Downstream Tasks | 4 | [downstream](downstream.md) |
@@ -21,6 +21,4 @@
 
 ## 最近新增
 
-- [Agentic Geometric Perception](https://arxiv.org/pdf/2612.06322) — *arXiv 2026* · Survey and Benchmarks Paper
-- [LoopViM: Looped Visual Memory Transformer](https://arxiv.org/pdf/2612.11715) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [Structure-from-Motion by Looping a Feedforward Transformer](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM](https://arxiv.org/pdf/2612.14392) — *AAAI, 2026* · SLAM

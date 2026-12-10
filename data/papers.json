@@ -5,12 +5,12 @@
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "6dbe0285bb37fea6e2647f5a8922545de0348a95aa46f82588cd61e41c06d69c",
+    "readme_sha256": "0a32e173e536e3f71f85900670f5e69c684f2f4e0b89d550f487672145818f09",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "2661a83f8a62",
-      "date": "2026-12-08T12:04:18Z",
-      "message": "Added Agentic Geometric Perception from arXiv 2026"
+      "sha": "cfa931ce8619",
+      "date": "2026-12-10T06:00:21Z",
+      "message": "Added SCALE from arXiv 2026"
     },
     "mode": "network"
   },
@@ -31,7 +31,7 @@
       "name": "SLAM",
       "slug": "slam",
       "order": 2,
-      "count": 100
+      "count": 101
     },
     {
       "name": "Calibration",
@@ -53,19 +53,19 @@
     }
   ],
   "counts": {
-    "total": 193,
-    "active": 193,
+    "total": 194,
+    "active": 194,
     "removed": 0,
     "manual": 1,
     "by_year": {
       "2024": 6,
       "2025": 53,
-      "2026": 134
+      "2026": 135
     },
     "by_section": {
       "Survey and Benchmarks Paper": 4,
       "3D Geometric Foundation Models (3R)": 80,
-      "SLAM": 100,
+      "SLAM": 101,
       "Calibration": 1,
       "Loop Closure Detection & Place Recognition": 4,
       "Downstream Tasks": 4
@@ -195,7 +195,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "Agentic Geometric Perception",
       "authors": [
         "Seokju Cho",
         "Chan Hee Song",
@@ -216,6 +215,7 @@
       ],
       "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
       "published": "2026-12-03",
+      "arxiv_title": "Agentic Geometric Perception",
       "categories": [
         "cs.AI",
         "cs.CV"
@@ -2920,7 +2920,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "LoopViM: Looped Visual Memory Transformer",
       "authors": [
         "Xingyu Chen",
         "Yue Chen",
@@ -2931,6 +2930,7 @@
       ],
       "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.",
       "published": "2026-12-07",
+      "arxiv_title": "LoopViM: Looped Visual Memory Transformer",
       "categories": [
         "cs.CV"
       ],
@@ -6146,6 +6146,40 @@
       "enriched_at": "2026-12-04"
     },
     {
+      "id": "p-a1ac07aa50",
+      "title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
+      "venue": "AAAI, 2026",
+      "year": 2026,
+      "section": "SLAM",
+      "slug": "slam",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.14392",
+        "code": "https://github.com/cjchoe-kr/SCALE"
+      },
+      "arxiv_id": "2612.14392",
+      "order": 183,
+      "first_seen": "2026-12-10",
+      "status": "active",
+      "manual": false,
+      "also_in": [],
+      "arxiv_title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
+      "authors": [
+        "Chungjae Choe",
+        "Jungho Lee",
+        "Seokjun Lee",
+        "NakMyoung Sung",
+        "Changick Kim"
+      ],
+      "abstract": "We address scale drift, a principal trajectory error in simultaneous localization and mapping (SLAM) systems built on a geometric foundation model (GFM). Such systems reconstruct a video in a fixed number of frames (a chunk) and align consecutive chunks with a similarity (Sim(3)) transform. Loop closure could repair this drift, but existing systems reject any loop they cannot trust, which is most fragile in large repetitive environments where false loops proliferate. Yet we identify a scale-pose asymmetry: a false loop misplaces the pose by up to the environment size but affects scale only slightly, since look-alike places share a similar physical size. We propose SCALE (SLAM with Contamination-Agnostic Loop Edges), a training-free approach that exploits this asymmetry. Rather than filtering false loops, SCALE first corrects scale drift in closed form over every loop candidate, with bounded contamination bias. A pose graph then corrects pose, using only the loop candidates that agree with the corrected scale. Across seven benchmarks spanning indoor rooms to multi-kilometer driving, SCALE achieves state-of-the-art accuracy and is the only system to complete all 77 sequences.",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "enrichment": "ok",
+      "enriched_at": "2026-12-10"
+    },
+    {
       "id": "p-0fed75b9c7",
       "title": "Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction",
       "venue": "arXiv 2025",
@@ -6156,7 +6190,7 @@
         "paper": "https://arxiv.org/pdf/2509.08813"
       },
       "arxiv_id": "2509.08813",
-      "order": 183,
+      "order": 184,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6186,7 +6220,7 @@
         "paper": "https://arxiv.org/pdf/2511.05404"
       },
       "arxiv_id": "2511.05404",
-      "order": 184,
+      "order": 185,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6218,7 +6252,7 @@
         "paper": "https://arxiv.org/pdf/2602.19735"
       },
       "arxiv_id": "2602.19735",
-      "order": 185,
+      "order": 186,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6254,7 +6288,7 @@
         "code": "https://github.com/dtc111111/UniPR-3D"
       },
       "arxiv_id": "2512.21078",
-      "order": 186,
+      "order": 187,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6290,7 +6324,7 @@
         "code": "https://github.com/dtc111111/Reloc-VGGT"
       },
       "arxiv_id": "2512.21883",
-      "order": 187,
+      "order": 188,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6329,7 +6363,7 @@
         "code": "https://github.com/manycore-research/SpatialLM"
       },
       "arxiv_id": "2506.07491",
-      "order": 188,
+      "order": 189,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6366,7 +6400,7 @@
         "code": "https://github.com/IMNearth/Spatial-X"
       },
       "arxiv_id": "2603.26837",
-      "order": 189,
+      "order": 190,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6401,7 +6435,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11449734/"
       },
       "arxiv_id": "",
-      "order": 190,
+      "order": 191,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6419,7 +6453,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11777447"
       },
       "arxiv_id": "",
-      "order": 191,
+      "order": 192,
       "first_seen": "2026-11-30",
       "status": "active",
       "manual": false,

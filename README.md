@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **193** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-08 18:40 UTC**
+> **194** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-10 10:29 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[2661a83f8a62](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/2661a83f8a62) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 134 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[cfa931ce8619](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/cfa931ce8619) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 135 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -47,7 +47,7 @@
 |---|---:|---|
 | Survey and Benchmarks Paper | 4 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3R) | 80 | [3r](papers/3r.md) |
-| SLAM | 100 | [slam](papers/slam.md) |
+| SLAM | 101 | [slam](papers/slam.md) |
 | Calibration | 1 | [calibration](papers/calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](papers/loop-closure.md) |
 | Downstream Tasks | 4 | [downstream](papers/downstream.md) |
@@ -57,9 +57,7 @@
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [Agentic Geometric Perception](https://arxiv.org/pdf/2612.06322) — *arXiv 2026* · Survey and Benchmarks Paper
-- [LoopViM: Looped Visual Memory Transformer](https://arxiv.org/pdf/2612.11715) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [Structure-from-Motion by Looping a Feedforward Transformer](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM](https://arxiv.org/pdf/2612.14392) — *AAAI, 2026* · SLAM
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的

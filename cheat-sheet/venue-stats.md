@@ -6,7 +6,7 @@
 
 | 会议 / 期刊 | 论文数 | 占比 |
 |---|---:|---:|
-| arXiv | 119 | 61.7% |
+| arXiv | 119 | 61.3% |
 | CVPR | 24 | 12.4% |
 | ECCV | 7 | 3.6% |
 | ICRA | 7 | 3.6% |
@@ -14,14 +14,14 @@
 | RAL | 6 | 3.1% |
 | ICLR | 5 | 2.6% |
 | ICCV | 4 | 2.1% |
-| 3DV | 3 | 1.6% |
+| 3DV | 3 | 1.5% |
 | RSS | 2 | 1.0% |
+| AAAI | 2 | 1.0% |
 | CVPR Finding | 1 | 0.5% |
 | ECCVw | 1 | 0.5% |
 | IROSw | 1 | 0.5% |
 | ISPRS International Journal of Geo-Information | 1 | 0.5% |
 | ACM MM | 1 | 0.5% |
-| AAAI | 1 | 0.5% |
 | CoRL | 1 | 0.5% |
 | NeurIPS | 1 | 0.5% |
 | NIPS | 1 | 0.5% |
