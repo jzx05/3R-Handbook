@@ -1,12 +1,12 @@
 {
-  "etag": "\"d1b6d4782c003260d0cc6212438fd4e25ee959bc218146ac2c77199e298c49d9\"",
+  "etag": "\"b5ba4a90c761957ceb929e54667debd5eeac18fd1425ca88f1c882d08e5cab40\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "0a32e173e536e3f71f85900670f5e69c684f2f4e0b89d550f487672145818f09",
-  "fetched_at": "2026-12-10T10:29:04Z",
+  "sha256": "2d9c4417037896c03c7e9d7a5d8a1a9453d39825a252af20fd9d9de12df5ab91",
+  "fetched_at": "2026-12-11T05:56:45Z",
   "commit": {
-    "sha": "cfa931ce8619",
-    "date": "2026-12-10T06:00:21Z",
-    "message": "Added SCALE from arXiv 2026"
+    "sha": "7f86e3b036eb",
+    "date": "2026-12-10T10:56:53Z",
+    "message": "Update README.md"
   }
 }

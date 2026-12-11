@@ -5,12 +5,12 @@
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "0a32e173e536e3f71f85900670f5e69c684f2f4e0b89d550f487672145818f09",
+    "readme_sha256": "2d9c4417037896c03c7e9d7a5d8a1a9453d39825a252af20fd9d9de12df5ab91",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "cfa931ce8619",
-      "date": "2026-12-10T06:00:21Z",
-      "message": "Added SCALE from arXiv 2026"
+      "sha": "7f86e3b036eb",
+      "date": "2026-12-10T10:56:53Z",
+      "message": "Update README.md"
     },
     "mode": "network"
   },
@@ -6162,7 +6162,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
       "authors": [
         "Chungjae Choe",
         "Jungho Lee",
@@ -6172,6 +6171,7 @@
       ],
       "abstract": "We address scale drift, a principal trajectory error in simultaneous localization and mapping (SLAM) systems built on a geometric foundation model (GFM). Such systems reconstruct a video in a fixed number of frames (a chunk) and align consecutive chunks with a similarity (Sim(3)) transform. Loop closure could repair this drift, but existing systems reject any loop they cannot trust, which is most fragile in large repetitive environments where false loops proliferate. Yet we identify a scale-pose asymmetry: a false loop misplaces the pose by up to the environment size but affects scale only slightly, since look-alike places share a similar physical size. We propose SCALE (SLAM with Contamination-Agnostic Loop Edges), a training-free approach that exploits this asymmetry. Rather than filtering false loops, SCALE first corrects scale drift in closed form over every loop candidate, with bounded contamination bias. A pose graph then corrects pose, using only the loop candidates that agree with the corrected scale. Across seven benchmarks spanning indoor rooms to multi-kilometer driving, SCALE achieves state-of-the-art accuracy and is the only system to complete all 77 sequences.",
       "published": "2026-12-09",
+      "arxiv_title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
       "categories": [
         "cs.CV",
         "cs.RO"

@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **194** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-10 10:29 UTC**
+> **194** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-11 05:56 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[cfa931ce8619](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/cfa931ce8619) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 135 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[7f86e3b036eb](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/7f86e3b036eb) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 135 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -58,6 +58,13 @@
 
 <!-- AUTO:RECENT:BEGIN -->
 - [SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM](https://arxiv.org/pdf/2612.14392) — *AAAI, 2026* · SLAM
+- [Agentic Geometric Perception](https://arxiv.org/pdf/2612.06322) — *arXiv 2026* · Survey and Benchmarks Paper
+- [LoopViM: Looped Visual Memory Transformer](https://arxiv.org/pdf/2612.11715) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [Structure-from-Motion by Looping a Feedforward Transformer](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos](https://arxiv.org/pdf/2612.05911) — *arXiv, 2026* · SLAM
+- [Stereo Geometry Transformer](https://arxiv.org/pdf/2612.01501) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [GRACE: Generalizable Reconstruction Across Cameras and Environments](https://arxiv.org/pdf/2612.03061) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction](https://arxiv.org/pdf/2612.04347) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的

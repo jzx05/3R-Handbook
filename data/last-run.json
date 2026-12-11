@@ -1,24 +1,22 @@
 {
-  "date": "2026-12-10",
-  "sync_time": "2026-12-10T10:29:04Z",
-  "mode": "incremental",
+  "date": "2026-12-11",
+  "sync_time": "2026-12-11T05:56:45Z",
+  "mode": "rebuild",
   "source": {
     "id": "all-3r-slam",
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "0a32e173e536e3f71f85900670f5e69c684f2f4e0b89d550f487672145818f09",
+    "readme_sha256": "2d9c4417037896c03c7e9d7a5d8a1a9453d39825a252af20fd9d9de12df5ab91",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "cfa931ce8619",
-      "date": "2026-12-10T06:00:21Z",
-      "message": "Added SCALE from arXiv 2026"
+      "sha": "7f86e3b036eb",
+      "date": "2026-12-10T10:56:53Z",
+      "message": "Update README.md"
     },
     "mode": "network"
   },
-  "created": [
-    "p-a1ac07aa50"
-  ],
+  "created": [],
   "updated": [],
   "removed": [],
   "counts": {
@@ -41,7 +39,7 @@
     }
   },
   "enrichment": {
-    "enriched": 1,
+    "enriched": 0,
     "pending": 0,
     "failed_batches": 0,
     "cached_ids": 172
