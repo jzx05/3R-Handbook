@@ -90,7 +90,7 @@
 - LoP3R: Long Sequence Panoramic 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04356)] [[Website](https://cvlab-kaist.github.io/LoP3R/)] [[Code](https://github.com/cvlab-kaist/LoP3R)]
 - LoopViM: Looped Visual Memory Transformer, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.11715)] [[Website](https://rover-xingyu.github.io/LoopViM/)] [[Code](https://github.com/Inception3D/LoopViM)]
 - Structure-from-Motion by Looping a Feedforward Transformer, *arXiv 2026*. [[Paper](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf)] [[Website](https://facebookresearch.github.io/loopmap/)] [[Code](https://github.com/facebookresearch/loopmap)]
-
+- Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.18840)] [[Website](https://dash3r-vo.github.io/)]
 
 ## SLAM
 

@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **194** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-11 05:56 UTC**
+> **195** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-14 14:23 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[7f86e3b036eb](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/7f86e3b036eb) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 135 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[0876d0ba710e](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/0876d0ba710e) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 136 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -46,7 +46,7 @@
 | 分类 | 数量 | 入口 |
 |---|---:|---|
 | Survey and Benchmarks Paper | 4 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
-| 3D Geometric Foundation Models (3R) | 80 | [3r](papers/3r.md) |
+| 3D Geometric Foundation Models (3R) | 81 | [3r](papers/3r.md) |
 | SLAM | 101 | [slam](papers/slam.md) |
 | Calibration | 1 | [calibration](papers/calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](papers/loop-closure.md) |
@@ -57,14 +57,7 @@
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM](https://arxiv.org/pdf/2612.14392) — *AAAI, 2026* · SLAM
-- [Agentic Geometric Perception](https://arxiv.org/pdf/2612.06322) — *arXiv 2026* · Survey and Benchmarks Paper
-- [LoopViM: Looped Visual Memory Transformer](https://arxiv.org/pdf/2612.11715) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [Structure-from-Motion by Looping a Feedforward Transformer](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos](https://arxiv.org/pdf/2612.05911) — *arXiv, 2026* · SLAM
-- [Stereo Geometry Transformer](https://arxiv.org/pdf/2612.01501) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [GRACE: Generalizable Reconstruction Across Cameras and Environments](https://arxiv.org/pdf/2612.03061) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction](https://arxiv.org/pdf/2612.04347) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry](https://arxiv.org/pdf/2612.18840) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的

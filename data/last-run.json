@@ -1,37 +1,39 @@
 {
-  "date": "2026-12-11",
-  "sync_time": "2026-12-11T05:56:45Z",
-  "mode": "rebuild",
+  "date": "2026-12-14",
+  "sync_time": "2026-12-14T14:23:58Z",
+  "mode": "incremental",
   "source": {
     "id": "all-3r-slam",
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "2d9c4417037896c03c7e9d7a5d8a1a9453d39825a252af20fd9d9de12df5ab91",
+    "readme_sha256": "e5d3e8dad967660d21c82580b09e6a05801e8533dae3d2e6cfff17e57b23898c",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "7f86e3b036eb",
-      "date": "2026-12-10T10:56:53Z",
-      "message": "Update README.md"
+      "sha": "0876d0ba710e",
+      "date": "2026-12-14T06:15:02Z",
+      "message": "aDDED Dash3R FROM ARxIV 2026"
     },
     "mode": "network"
   },
-  "created": [],
+  "created": [
+    "p-05ec328b34"
+  ],
   "updated": [],
   "removed": [],
   "counts": {
-    "total": 194,
-    "active": 194,
+    "total": 195,
+    "active": 195,
     "removed": 0,
     "manual": 1,
     "by_year": {
       "2024": 6,
       "2025": 53,
-      "2026": 135
+      "2026": 136
     },
     "by_section": {
       "Survey and Benchmarks Paper": 4,
-      "3D Geometric Foundation Models (3R)": 80,
+      "3D Geometric Foundation Models (3R)": 81,
       "SLAM": 101,
       "Calibration": 1,
       "Loop Closure Detection & Place Recognition": 4,
@@ -39,9 +41,9 @@
     }
   },
   "enrichment": {
-    "enriched": 0,
+    "enriched": 1,
     "pending": 0,
     "failed_batches": 0,
-    "cached_ids": 172
+    "cached_ids": 173
   }
 }

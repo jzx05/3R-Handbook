@@ -1,12 +1,12 @@
 {
-  "etag": "\"b5ba4a90c761957ceb929e54667debd5eeac18fd1425ca88f1c882d08e5cab40\"",
+  "etag": "\"506502aafbf740dee50de9b996c7c2c463099b56f36543b909e6b829c823a652\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "2d9c4417037896c03c7e9d7a5d8a1a9453d39825a252af20fd9d9de12df5ab91",
-  "fetched_at": "2026-12-11T05:56:45Z",
+  "sha256": "e5d3e8dad967660d21c82580b09e6a05801e8533dae3d2e6cfff17e57b23898c",
+  "fetched_at": "2026-12-14T14:23:58Z",
   "commit": {
-    "sha": "7f86e3b036eb",
-    "date": "2026-12-10T10:56:53Z",
-    "message": "Update README.md"
+    "sha": "0876d0ba710e",
+    "date": "2026-12-14T06:15:02Z",
+    "message": "aDDED Dash3R FROM ARxIV 2026"
   }
 }
