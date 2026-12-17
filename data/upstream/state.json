@@ -1,12 +1,12 @@
 {
-  "etag": "\"506502aafbf740dee50de9b996c7c2c463099b56f36543b909e6b829c823a652\"",
+  "etag": "\"f6e4013da0951ac0a211732838b58add5d2906d612c913269fb70df3e57d8bb1\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "e5d3e8dad967660d21c82580b09e6a05801e8533dae3d2e6cfff17e57b23898c",
-  "fetched_at": "2026-12-14T14:23:58Z",
+  "sha256": "0684dc015bdff133fe46b1bd855d4d1c38f15008e1a53a640e2de3899e4f7310",
+  "fetched_at": "2026-12-17T08:32:30Z",
   "commit": {
-    "sha": "0876d0ba710e",
-    "date": "2026-12-14T06:15:02Z",
-    "message": "aDDED Dash3R FROM ARxIV 2026"
+    "sha": "2dd9b95aa02a",
+    "date": "2026-12-17T07:41:58Z",
+    "message": "Added Coop3rSLAM from arXiv 2026"
   }
 }

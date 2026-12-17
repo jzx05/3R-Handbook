@@ -4,7 +4,7 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**195 篇** · **6 个分类** · 最近同步：2026-12-14 14:23 UTC
+**196 篇** · **6 个分类** · 最近同步：2026-12-17 08:32 UTC
 
 ## 分类
 
@@ -12,7 +12,7 @@
 |---|---:|---|
 | Survey and Benchmarks Paper | 4 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3R) | 81 | [3r](3r.md) |
-| SLAM | 101 | [slam](slam.md) |
+| SLAM | 102 | [slam](slam.md) |
 | Calibration | 1 | [calibration](calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](loop-closure.md) |
 | Downstream Tasks | 4 | [downstream](downstream.md) |
@@ -21,4 +21,4 @@
 
 ## 最近新增
 
-- [Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry](https://arxiv.org/pdf/2612.18840) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors](https://arxiv.org/pdf/2612.25705) — *arXiv, 2026* · SLAM

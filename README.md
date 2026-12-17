@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **195** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-14 14:23 UTC**
+> **196** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-17 08:32 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[0876d0ba710e](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/0876d0ba710e) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 136 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[2dd9b95aa02a](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/2dd9b95aa02a) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 137 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -47,7 +47,7 @@
 |---|---:|---|
 | Survey and Benchmarks Paper | 4 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3R) | 81 | [3r](papers/3r.md) |
-| SLAM | 101 | [slam](papers/slam.md) |
+| SLAM | 102 | [slam](papers/slam.md) |
 | Calibration | 1 | [calibration](papers/calibration.md) |
 | Loop Closure Detection & Place Recognition | 4 | [loop-closure](papers/loop-closure.md) |
 | Downstream Tasks | 4 | [downstream](papers/downstream.md) |
@@ -57,7 +57,7 @@
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry](https://arxiv.org/pdf/2612.18840) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors](https://arxiv.org/pdf/2612.25705) — *arXiv, 2026* · SLAM
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的
