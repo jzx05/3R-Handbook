@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-18",
+  "runs": [
+    {
+      "sync_time": "2026-12-18T08:25:00Z",
+      "mode": "incremental",
+      "created": [
+        "p-77135e792d"
+      ],
+      "updated": [],
+      "removed": [],
+      "counts": {
+        "total": 197,
+        "active": 197,
+        "removed": 0,
+        "manual": 1,
+        "by_year": {
+          "2024": 6,
+          "2025": 53,
+          "2026": 138
+        },
+        "by_section": {
+          "Survey and Benchmarks Paper": 4,
+          "3D Geometric Foundation Models (3R)": 81,
+          "SLAM": 103,
+          "Calibration": 1,
+          "Loop Closure Detection & Place Recognition": 4,
+          "Downstream Tasks": 4
+        }
+      },
+      "source": {
+        "id": "all-3r-slam",
+        "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
+        "branch": "main",
+        "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
+        "readme_sha256": "537b8f39d72ef96d28deb70310b7d58e5edf514a1d0297290e7b54b4c0c847b8",
+        "snapshot": "data/upstream/README.md",
+        "commit": {
+          "sha": "c30a07abd39c",
+          "date": "2026-12-18T08:00:18Z",
+          "message": "Added CROSS 2 from arXiv 2026"
+        },
+        "mode": "network"
+      }
+    }
+  ]
+}

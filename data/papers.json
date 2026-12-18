@@ -5,12 +5,12 @@
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "0684dc015bdff133fe46b1bd855d4d1c38f15008e1a53a640e2de3899e4f7310",
+    "readme_sha256": "537b8f39d72ef96d28deb70310b7d58e5edf514a1d0297290e7b54b4c0c847b8",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "2dd9b95aa02a",
-      "date": "2026-12-17T07:41:58Z",
-      "message": "Added Coop3rSLAM from arXiv 2026"
+      "sha": "c30a07abd39c",
+      "date": "2026-12-18T08:00:18Z",
+      "message": "Added CROSS 2 from arXiv 2026"
     },
     "mode": "network"
   },
@@ -31,7 +31,7 @@
       "name": "SLAM",
       "slug": "slam",
       "order": 2,
-      "count": 102
+      "count": 103
     },
     {
       "name": "Calibration",
@@ -53,19 +53,19 @@
     }
   ],
   "counts": {
-    "total": 196,
-    "active": 196,
+    "total": 197,
+    "active": 197,
     "removed": 0,
     "manual": 1,
     "by_year": {
       "2024": 6,
       "2025": 53,
-      "2026": 137
+      "2026": 138
     },
     "by_section": {
       "Survey and Benchmarks Paper": 4,
       "3D Geometric Foundation Models (3R)": 81,
-      "SLAM": 102,
+      "SLAM": 103,
       "Calibration": 1,
       "Loop Closure Detection & Place Recognition": 4,
       "Downstream Tasks": 4
@@ -6234,7 +6234,6 @@
       "status": "active",
       "manual": false,
       "also_in": [],
-      "arxiv_title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
       "authors": [
         "Justin Yue",
         "Anatulya Nandi",
@@ -6247,12 +6246,46 @@
       ],
       "abstract": "Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborative AR/VR and multi-agent robotics. While decentralized C-SLAM removes the reliance on central infrastructure, existing systems typically exchange sparse visual features over peer-to-peer links and rely on coupled joint pose graph optimization (PGO), where noisy inter-agent constraints can compound errors and deform locally consistent maps. In this paper, we present Coop3rSLAM, a decentralized, infrastructure-less monocular cooperative SLAM framework powered by dense 3D reconstruction priors from vision foundation models. Rather than coupling peer trajectories all together in a joint PGO, Coop3rSLAM decouples local trajectory optimization from inter-agent alignment: first, incoming peer keyframes are relocalized directly into each receiver's local map, turning the subsequent multi-agent merging and alignment step into a lightweight direct correspondence problem. To remain practical over peer-to-peer links, Coop3rSLAM further combines selective sharing with compression to minimize transmitted feature payloads. Evaluation on a public benchmark demonstrates that Coop3rSLAM achieves the lowest overall error (5.80 cm ATE RMSE), improving global map accuracy by 32.3%-65.7% over decentralized baselines while matching or surpassing centralized systems with 2.7x-43.2x lower data transmission. On real-world benchmarks, Coop3rSLAM further reduces error by 85.9% over a commercial method, while our four-agent prototype incurs minimal overhead of 0.7 GB more GPU memory at 8.6 FPS.",
       "published": "2026-12-16",
+      "arxiv_title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
       "enrichment": "ok",
       "enriched_at": "2026-12-17"
+    },
+    {
+      "id": "p-77135e792d",
+      "title": "CROSS 2: Multi-Session Mapping with Change-Robust Relocalization",
+      "venue": "arXiv, 2026",
+      "year": 2026,
+      "section": "SLAM",
+      "slug": "slam",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.23926"
+      },
+      "arxiv_id": "2612.23926",
+      "order": 186,
+      "first_seen": "2026-12-18",
+      "status": "active",
+      "manual": false,
+      "also_in": [],
+      "arxiv_title": "CROSS 2: Multi-Session Mapping with Change-Robust Relocalization",
+      "authors": [
+        "Jiaming Wang",
+        "Jizhuo Chen",
+        "Zhiwei Xue",
+        "Volodymyr Shcherbyna",
+        "Linh Kästner",
+        "Harold Soh"
+      ],
+      "abstract": "Relocalization that is robust to changes in illumination, season and scene layout enables map reuse across sessions and rapid recovery from tracking failures, such as those caused by sensor outages or textureless environments. We present CROSS 2, a multi-session mapping system that builds on CROSS, a topological memory that maintains multiple pose hypotheses in $\\mathrm{SE}(3)$ and filters them over time. CROSS 2 estimates relative poses with VGGT-X, a geometric foundation model that we fine-tune for cross-session registration and covisibility prediction, recovers the metric scale of each forward pass from onboard measurements, and verifies each registration statistically before it enters the map. The model proposes registrations where conventional feature matching fails, and temporal verification, which accepts a registration only after it is consistent with the robot's motion and the map, removes most of its confident errors in perceptually aliased environments. On ROVER, across 14 months and at night, CROSS 2 with odometry relocalizes in 95-96% of the trials, compared with 76% with feature matching in the same system, 53% for CROSS and at most 33% for other SLAM systems, and over all real datasets 94-96% of the poses it returns are correct. It also ends every mapping run with one map, whereas nearly half of the ORB-SLAM3 maps become fragmented or fail. In a real robot experiment with a quadruped that mapped 1.5 km of indoor and outdoor routes, it relocalizes in 96-99.5% of 207 trials. Project website https://jiaming.im/CROSS/",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.RO"
+      ],
+      "enrichment": "ok",
+      "enriched_at": "2026-12-18"
     },
     {
       "id": "p-0fed75b9c7",
@@ -6265,7 +6298,7 @@
         "paper": "https://arxiv.org/pdf/2509.08813"
       },
       "arxiv_id": "2509.08813",
-      "order": 186,
+      "order": 187,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6295,7 +6328,7 @@
         "paper": "https://arxiv.org/pdf/2511.05404"
       },
       "arxiv_id": "2511.05404",
-      "order": 187,
+      "order": 188,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6327,7 +6360,7 @@
         "paper": "https://arxiv.org/pdf/2602.19735"
       },
       "arxiv_id": "2602.19735",
-      "order": 188,
+      "order": 189,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6363,7 +6396,7 @@
         "code": "https://github.com/dtc111111/UniPR-3D"
       },
       "arxiv_id": "2512.21078",
-      "order": 189,
+      "order": 190,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6399,7 +6432,7 @@
         "code": "https://github.com/dtc111111/Reloc-VGGT"
       },
       "arxiv_id": "2512.21883",
-      "order": 190,
+      "order": 191,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6438,7 +6471,7 @@
         "code": "https://github.com/manycore-research/SpatialLM"
       },
       "arxiv_id": "2506.07491",
-      "order": 191,
+      "order": 192,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6475,7 +6508,7 @@
         "code": "https://github.com/IMNearth/Spatial-X"
       },
       "arxiv_id": "2603.26837",
-      "order": 192,
+      "order": 193,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6510,7 +6543,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11449734/"
       },
       "arxiv_id": "",
-      "order": 193,
+      "order": 194,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -6528,7 +6561,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11777447"
       },
       "arxiv_id": "",
-      "order": 194,
+      "order": 195,
       "first_seen": "2026-11-30",
       "status": "active",
       "manual": false,

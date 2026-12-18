@@ -1,12 +1,12 @@
 {
-  "etag": "\"f6e4013da0951ac0a211732838b58add5d2906d612c913269fb70df3e57d8bb1\"",
+  "etag": "\"9c8f9ae185ddb079665d9773f23d03b9b5a01106a36e9e6a5095595179de5bb4\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "0684dc015bdff133fe46b1bd855d4d1c38f15008e1a53a640e2de3899e4f7310",
-  "fetched_at": "2026-12-17T08:32:30Z",
+  "sha256": "537b8f39d72ef96d28deb70310b7d58e5edf514a1d0297290e7b54b4c0c847b8",
+  "fetched_at": "2026-12-18T08:25:00Z",
   "commit": {
-    "sha": "2dd9b95aa02a",
-    "date": "2026-12-17T07:41:58Z",
-    "message": "Added Coop3rSLAM from arXiv 2026"
+    "sha": "c30a07abd39c",
+    "date": "2026-12-18T08:00:18Z",
+    "message": "Added CROSS 2 from arXiv 2026"
   }
 }

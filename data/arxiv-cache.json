@@ -3273,5 +3273,23 @@
       "cs.RO"
     ],
     "fetched_at": "2026-12-17"
+  },
+  "2612.23926": {
+    "title": "CROSS 2: Multi-Session Mapping with Change-Robust Relocalization",
+    "abstract": "Relocalization that is robust to changes in illumination, season and scene layout enables map reuse across sessions and rapid recovery from tracking failures, such as those caused by sensor outages or textureless environments. We present CROSS 2, a multi-session mapping system that builds on CROSS, a topological memory that maintains multiple pose hypotheses in $\\mathrm{SE}(3)$ and filters them over time. CROSS 2 estimates relative poses with VGGT-X, a geometric foundation model that we fine-tune for cross-session registration and covisibility prediction, recovers the metric scale of each forward pass from onboard measurements, and verifies each registration statistically before it enters the map. The model proposes registrations where conventional feature matching fails, and temporal verification, which accepts a registration only after it is consistent with the robot's motion and the map, removes most of its confident errors in perceptually aliased environments. On ROVER, across 14 months and at night, CROSS 2 with odometry relocalizes in 95-96% of the trials, compared with 76% with feature matching in the same system, 53% for CROSS and at most 33% for other SLAM systems, and over all real datasets 94-96% of the poses it returns are correct. It also ends every mapping run with one map, whereas nearly half of the ORB-SLAM3 maps become fragmented or fail. In a real robot experiment with a quadruped that mapped 1.5 km of indoor and outdoor routes, it relocalizes in 96-99.5% of 207 trials. Project website https://jiaming.im/CROSS/",
+    "authors": [
+      "Jiaming Wang",
+      "Jizhuo Chen",
+      "Zhiwei Xue",
+      "Volodymyr Shcherbyna",
+      "Linh Kästner",
+      "Harold Soh"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "categories": [
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-18"
   }
 }
