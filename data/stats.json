@@ -1,29 +1,30 @@
 {
   "schema_version": 1,
   "counts": {
-    "total": 197,
-    "active": 197,
-    "removed": 0,
+    "total": 208,
+    "active": 206,
+    "removed": 2,
     "manual": 1,
     "by_year": {
       "2024": 6,
       "2025": 53,
-      "2026": 138
+      "2026": 146,
+      "2027": 1
     },
     "by_section": {
-      "Survey and Benchmarks Paper": 4,
+      "Survey and Benchmarks Paper": 5,
       "3D Geometric Foundation Models (3R)": 81,
-      "SLAM": 103,
-      "Calibration": 1,
-      "Loop Closure Detection & Place Recognition": 4,
-      "Downstream Tasks": 4
+      "3DFM-SLAM": 109,
+      "3DFM-Based Modules for SLAM": 5,
+      "Downstream Tasks": 5,
+      "SLAM": 1
     }
   },
   "sections": [
     {
       "name": "Survey and Benchmarks Paper",
       "slug": "survey-and-benchmarks-paper",
-      "count": 4
+      "count": 5
     },
     {
       "name": "3D Geometric Foundation Models (3R)",
@@ -31,28 +32,28 @@
       "count": 81
     },
     {
-      "name": "SLAM",
-      "slug": "slam",
-      "count": 103
+      "name": "3DFM-SLAM",
+      "slug": "3dfm-slam",
+      "count": 109
     },
     {
-      "name": "Calibration",
-      "slug": "calibration",
-      "count": 1
-    },
-    {
-      "name": "Loop Closure Detection & Place Recognition",
-      "slug": "loop-closure",
-      "count": 4
+      "name": "3DFM-Based Modules for SLAM",
+      "slug": "3dfm-based-modules-for-slam",
+      "count": 5
     },
     {
       "name": "Downstream Tasks",
       "slug": "downstream",
-      "count": 4
+      "count": 5
+    },
+    {
+      "name": "SLAM",
+      "slug": "slam",
+      "count": 1
     }
   ],
   "source": {
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
-    "commit": "c30a07abd39c"
+    "commit": "d719c2295e65"
   }
 }

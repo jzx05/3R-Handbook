@@ -3291,5 +3291,195 @@
       "cs.RO"
     ],
     "fetched_at": "2026-12-18"
+  },
+  "2506.00970": {
+    "title": "Globally Consistent RGB-D SLAM with 2D Gaussian Splatting",
+    "abstract": "Recently, 3D Gaussian splatting-based RGB-D SLAM displays remarkable performance of high-fidelity 3D reconstruction. However, the lack of depth rendering consistency and efficient loop closure limits the quality of its geometric reconstructions and its ability to perform globally consistent mapping online. In this paper, we present 2DGS-SLAM, an RGB-D SLAM system using 2D Gaussian splatting as the map representation. By leveraging the depth-consistent rendering property of the 2D variant, we propose an accurate camera pose optimization method and achieve geometrically accurate 3D reconstruction. In addition, we implement efficient loop detection and camera relocalization by leveraging MASt3R, a 3D foundation model, and achieve efficient map updates by maintaining a local active map. Experiments show that our 2DGS-SLAM approach achieves superior tracking accuracy, higher surface reconstruction quality, and more consistent global map reconstruction compared to existing rendering-based SLAM methods, while maintaining high-fidelity image rendering and improved computational efficiency.",
+    "authors": [
+      "Xingguang Zhong",
+      "Yue Pan",
+      "Liren Jin",
+      "Marija Popović",
+      "Jens Behley",
+      "Cyrill Stachniss"
+    ],
+    "published": "2025-06-01",
+    "updated": "2025-06-01",
+    "categories": [
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2611.32335": {
+    "title": "GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM",
+    "abstract": "Panoramic cameras capture nearly the entire spherical field of view in a single frame. However, the mismatch between this panoramic coverage and the field of view of LiDAR poses a substantial challenge for panoramic Gaussian splatting SLAM that relies on LiDAR depth priors. We introduce GOLD-SLAM, a Gaussian-splatting Omnidirectional LiDAR-Depth SLAM system that combines high-quality rendering with accurate geometric reconstruction. It performs tracking and mapping in the spherical domain and uses tracked visual features in regions without LiDAR coverage to improve pose estimation. To address insufficient coverage of newly observed surfaces and floating artifacts during incremental mapping, we introduce Depth-Aware Map Extension and Pruning (DAEP). To enable broader evaluation, we collect a new dataset, WHOLE, using a UAV platform across Weak-geometry, High-dynamic, Omnidirectional, Low-light, and Easy scenarios. Extensive experiments on public benchmarks and WHOLE demonstrate competitive rendering quality and improved geometric accuracy relative to perspective systems. Compared with existing panoramic baselines, GOLD-SLAM improves mean PSNR by 5.56-9.10 dB and reduces mean Depth-L1 by 71.9-83.9%. To assess deployment feasibility on resource-constrained platforms such as UAVs, we evaluate an embedded configuration of GOLD-SLAM on a Jetson Orin NX (16 GB), demonstrating online operation at the cost of reconstruction quality.",
+    "authors": [
+      "Weicong Zhang",
+      "Yuan Huang",
+      "Yu Zheng",
+      "Lin Chenxiao",
+      "Yingying Li",
+      "Lilong Fan",
+      "Liangdong Zhuang",
+      "Yufan Chen",
+      "Ruiping Liu",
+      "Junwei Zheng",
+      "Jiaming Zhang"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-25",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2512.02341": {
+    "title": "TALO: Pushing 3D Vision Foundation Models Towards Globally Consistent Online Reconstruction",
+    "abstract": "3D vision foundation models have shown strong generalization in reconstructing key 3D attributes from uncalibrated images through a single feed-forward pass. However, when deployed in online settings such as driving scenarios, predictions are made over temporal windows, making it non-trivial to maintain consistency across time. Recent strategies align consecutive predictions by solving global transformation, yet our analysis reveals their fundamental limitations in assumption validity, local alignment scope, and robustness under noisy geometry. In this work, we propose a higher-DOF and long-term alignment framework based on Thin Plate Spline, leveraging globally propagated control points to correct spatially varying inconsistencies. In addition, we adopt a point-agnostic submap registration design that is inherently robust to noisy geometry predictions. The proposed framework is fully plug-and-play, compatible with diverse 3D foundation models and camera configurations (e.g., monocular or surround-view). Extensive experiments demonstrate that our method consistently yields more coherent geometry and lower trajectory errors across multiple datasets, backbone models, and camera setups, highlighting its robustness and generality. Code is available at https://github.com/Xian-Bei/TALO.",
+    "authors": [
+      "Fengyi Zhang",
+      "Tianjun Zhang",
+      "Kasra Khosoussi",
+      "Zheng Zhang",
+      "Zi Huang",
+      "Yadan Luo"
+    ],
+    "published": "2025-12-02",
+    "updated": "2026-03-18",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2605.23889": {
+    "title": "HorizonStream: Long-Horizon Attention for Streaming 3D Reconstruction",
+    "abstract": "Online 3D reconstruction requires estimating camera pose and scene geometry under strict causal and bounded-memory constraints. Existing methods often suffer from drift, jitter, or collapse on long sequences. We trace these failures to a fundamental mismatch. Streaming geometry is inherently temporally heterogeneous, with evidence ranging from short-lived correspondences to persistent global scale. However, current architectures impose uniform and pathological influence patterns. For example, sliding windows enforce hard cutoffs, while ungated recurrence and causal attention cause cache saturation and spike-like attention sinks. To resolve this, we formalize geometric propagation as an \\emph{evidence influence kernel} and propose HorizonStream, a long-horizon Transformer that explicitly factorizes this kernel. For the long-range temporal factor, Geometric Linear Attention learns channel-wise decay rates to enable bounded, multi-timescale propagation of geometric evidence. For the short-range spatial factor, Geometric Local Attention with Spatiotemporal RoPE performs reliable 3D matching while suppressing attention sinks. Finally, Metric Readout Tokens recover stable scale and rigid pose directly from the persistent geometric state. Extensive experiments show that HorizonStream, trained on only 48-frame clips, generalizes stably to sequences exceeding 10,000\\ frames with constant memory and linear time, achieving state-of-the-art streaming 3D reconstruction performance. Project Page: https://3dagentworld.github.io/horizonstream/",
+    "authors": [
+      "Chong Cheng",
+      "Peilin Tao",
+      "Nanjie Yao",
+      "Guanzhi Ding",
+      "Xianda Chen",
+      "Yuansen Du",
+      "Xiaoyang Guo",
+      "Wei Yin",
+      "Weiqiang Ren",
+      "Qian Zhang",
+      "Zhengqing Chen",
+      "Hao Wang"
+    ],
+    "published": "2026-05-22",
+    "updated": "2026-10-24",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2611.36203": {
+    "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+    "abstract": "Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning. Monocular approaches achieve plausible 2D alignment but incur centimeter-scale errors in absolute 3D position, whereas calibrated stereo remains vulnerable to camera tracking drift that corrupts world-space trajectories. To overcome both limitations, we present StereoHand, a unified framework that jointly resolves metric hand localization and stereo camera tracking through a shared geometric foundation model. Specifically, we fuse geometric and stereo foundation features through cross-view alignment and reliability gating to regress MANO parameters in metric camera coordinates. Simultaneously, dense matching descriptors from the same geometric backbone drive a stereo SLAM backend, constraining local rig bundle adjustment and a global keyframe graph with cross-view and temporal correspondences. Across in-domain and out-of-domain benchmarks, StereoHand reduces Abs-MPJPE from 161.05 mm for ACE-Ego-Hand to 16.24 mm on GenHumanEgo and lowers ATE RMSE by 90.3% relative to stereo DROID-SLAM on EgoSuite. Ultimately, by coupling feed-forward geometric priors with explicit stereo constraints, StereoHand delivers accurate, globally consistent hand trajectories for embodied learning.",
+    "authors": [
+      "Kerui Ren",
+      "Linning Xu",
+      "Tenghui Wang",
+      "Weipeng Zhong",
+      "Kaiwen Song",
+      "Mulin Yu",
+      "Tao Lu",
+      "Bo Dai"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2607.17171": {
+    "title": "VIDAR: Visual-Inertial Dense Alignment and Reconstruction via a Geometric Foundation Model",
+    "abstract": "Monocular foundation models provide dense geometry but usually lack a stable metric scale. This paper presents VIDAR, a visual-inertial dense reconstruction framework that couples SVO+IMU odometry with Depth Anything 3. VIDAR uses the visual-inertial front end as a metric anchor: it provides camera poses, scale, and a consistent world frame for aligning dense foundation-model predictions across time. The foundation model then contributes detailed local geometry that is fused into a global reconstruction. We study both pose-conditioned DA3 and a decoupled alignment strategy. On EuRoC, pose injection reduces scale error to about 1\\% and reaches 0.463 mean F@0.10; the decoupled hybrid improves this to 0.676 without ground-truth poses. Results on EuRoC and TUM RGB-D show that VIDAR is a practical route to metric dense monocular reconstruction.",
+    "authors": [
+      "Diyari Mohammed Salih",
+      "Lingxiang Hu",
+      "Naima AitOufroukh-Mammar",
+      "Fabien Bonardi"
+    ],
+    "published": "2026-07-19",
+    "updated": "2026-07-19",
+    "categories": [
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2611.33650": {
+    "title": "Linear-Time Online Visual Geometry Transformer with Hybrid Architecture",
+    "abstract": "Transformer-based 3D reconstruction models such as VGGT and $π^3$ predict cameras, depth and point maps directly from many input views. Causal attention models such as StreamVGGT extend them to online video but cache all past tokens, so their total compute grows quadratically with the stream length. Recurrent models such as CUT3R and TTT3R keep a fixed-size state at constant cost, but they progressively forget early geometry. We present LinearVGGT, a hybrid model distilled from StreamVGGT, which uses Mamba2 layers for efficient sequence modeling in three of every four global layers. The remaining layers use register-guided sparse attention to retrieve a few relevant past frames, compensating for the limited exact long-range recall of Mamba2. Our distillation needs only 9\\% of the GPU hours and 31\\% of the training frames that StreamVGGT uses to learn from VGGT. LinearVGGT keeps an almost constant latency of 27 ms per frame over 1,024 frames and is on average $12 \\times$ faster than StreamVGGT. It outperforms its teacher and is competitive with the state-of-the-art streaming model LingBot-Map, while running $2.5\\times$ faster and using $2.7\\times$ less memory.",
+    "authors": [
+      "Haoyu Kang",
+      "Pingzhi Li",
+      "Ruichen Zhang",
+      "Tianlong Chen"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2611.41722": {
+    "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+    "abstract": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule.",
+    "authors": [
+      "Jincheng Xiong",
+      "Jiarong Han",
+      "Hang Zhang",
+      "Mu Xu",
+      "Ming Qian"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2610.06594": {
+    "title": "VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges",
+    "abstract": "Feed-forward visual geometry transformers such as VGGT reconstruct dense 3D structure from images in a single forward pass, simplifying multi-view 3D reconstruction. However, their quadratic attention complexity makes them difficult to scale to long sequences with thousands of frames. Chunk-and-align frameworks address this by splitting a long sequence into overlapping chunks and stitching their local reconstructions into a pose graph. Yet existing methods connect only sequentially adjacent chunks, so small per-frame errors accumulate along the chain into large-scale drift. To move beyond sequential edges, we propose VGGT-Bridge, which adds long-range skip edges that directly constrain non-adjacent chunks without retraining. By running VGGT on sparsely sampled coarse chunks, each coarse chunk bridges distant fine chunks into a single direct constraint. We further turn VGGT's first-frame scale bias into a drift correction by feeding selected coarse chunks in reverse, and a loop-aware policy keeps this reversal compatible with existing loop closures. VGGT-Bridge reduces ATE by 28.3% on KITTI Odometry, 18.8% on Virtual KITTI, and 10.0% on Waymo Open over the SwiftVGGT baseline, achieving the best performance among all chunk-and-align methods. Our code is available at https://github.com/BeCow5X5/VGGT-Bridge.",
+    "authors": [
+      "Sungjae Choi",
+      "Hanna Bae",
+      "Sunghyun Baek",
+      "Junmo Kim"
+    ],
+    "published": "2026-10-05",
+    "updated": "2026-10-22",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-18"
+  },
+  "2612.28885": {
+    "title": "MoM: Metric World Mapping on Maps",
+    "abstract": "Large-scale localization and mapping with monocular SLAM inherently suffers from accumulated drift and scale ambiguity without loop closures, while localization against pre-built 3D maps is prohibitively expensive to scale. In this paper, we introduce MoM, a framework that leverages standard-definition 2D street maps as a universal geometric and metric prior to ground 3D reconstruction. At its core, it is a multi-view transformer that jointly predicts gravity-aligned metric 3D geometry and 3-DoF map localization volumes from images and 2D map tiles. To train our model at scale, we develop a pseudo ground-truth pipeline that fuses neural map matching with SfM poses to correct GPS noise. For large-scale online mapping, we formulate a submap-based pose graph optimization with a max-mixture model to dynamically resolve perceptual ambiguities in map localization. Experiments demonstrate that MoM achieves state-of-the-art large-scale metric tracking and reconstruction, eliminating horizontal drift without loop closures.",
+    "authors": [
+      "Hengyi Wang",
+      "Leonard Bruns",
+      "Axel Barroso-Laguna",
+      "Alan Savio Paul",
+      "Shuai Chen",
+      "Tommaso Cavallari",
+      "Victor Adrian Prisacariu",
+      "Eric Brachmann"
+    ],
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-18"
   }
 }

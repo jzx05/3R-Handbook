@@ -4,13 +4,14 @@
 
 > Survey and Benchmarks Paper 方向的论文索引。
 
-**4 篇** · 数据来源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo) · 本页自动生成，最后同步见仓库首页。
+**5 篇** · 数据来源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo) · 本页自动生成，最后同步见仓库首页。
 
 | # | 论文 | 会议/年份 | 年份 | 资源 |
 |---:|---|---|---:|---|
 | 1 | [Agentic Geometric Perception](https://arxiv.org/pdf/2612.06322) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2612.06322) |
 | 2 | [Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective](https://arxiv.org/pdf/2604.14025) | arXiv 2026 | 2026 | [Project](https://github.com/ziplab/Awesome-Feed-Forward-3D) |
-| 3 | [Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency](https://www.mdpi.com/1424-8220/26/23/7450) | arXiv 2026 | 2026 | [PDF](https://www.mdpi.com/1424-8220/26/23/7450) |
+| 3 | [Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency](https://www.mdpi.com/1424-8220/26/23/7450) | Sensors 2026 | 2026 | [PDF](https://www.mdpi.com/1424-8220/26/23/7450) |
 | 4 | [Advances in Feed-Forward 3D Reconstruction and View Synthesis: A Survey](https://arxiv.org/pdf/2507.14501) | arXiv 2025 | 2025 | [Project](https://fnzhan.com/projects/Feed-Forward-3D/) |
+| 5 | [E3D-Bench: A Benchmark for End-to-End 3D Geometric Foundation Models](https://arxiv.org/pdf/2506.01933) | arXiv 2025 | 2025 | [Code](https://github.com/VITA-Group/E3D-Bench) · [Project](https://e3dbench.github.io/) |
 
 > 条目由 [scripts/sync_upstream.py](../scripts/sync_upstream.py) 从上游 README 解析生成；标题、会议与链接以原论文/项目页为准。

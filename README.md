@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **197** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-18 08:25 UTC**
+> **206** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-18 16:20 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[c30a07abd39c](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/c30a07abd39c) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 138 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[d719c2295e65](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/d719c2295e65) · 2024 年 6 篇 · 2025 年 53 篇 · 2026 年 146 篇 · 2027 年 1 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -45,19 +45,26 @@
 <!-- AUTO:SECTIONS:BEGIN -->
 | 分类 | 数量 | 入口 |
 |---|---:|---|
-| Survey and Benchmarks Paper | 4 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
+| Survey and Benchmarks Paper | 5 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3R) | 81 | [3r](papers/3r.md) |
-| SLAM | 103 | [slam](papers/slam.md) |
-| Calibration | 1 | [calibration](papers/calibration.md) |
-| Loop Closure Detection & Place Recognition | 4 | [loop-closure](papers/loop-closure.md) |
-| Downstream Tasks | 4 | [downstream](papers/downstream.md) |
-| 已移除（历史） | 0 | [removed](papers/removed.md) |
+| 3DFM-SLAM | 109 | [3dfm-slam](papers/3dfm-slam.md) |
+| 3DFM-Based Modules for SLAM | 5 | [3dfm-based-modules-for-slam](papers/3dfm-based-modules-for-slam.md) |
+| Downstream Tasks | 5 | [downstream](papers/downstream.md) |
+| SLAM | 1 | [slam](papers/slam.md) |
+| 已移除（历史） | 2 | [removed](papers/removed.md) |
 <!-- AUTO:SECTIONS:END -->
 
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [CROSS 2: Multi-Session Mapping with Change-Robust Relocalization](https://arxiv.org/pdf/2612.23926) — *arXiv, 2026* · SLAM
+- [V-DPM: 4D Video Reconstruction with Dynamic Point Maps](https://arxiv.org/pdf/2601.09499) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [MoM: Metric World Mapping on Maps](https://arxiv.org/pdf/2612.28885) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [(2DGS-SLAM) Globally Consistent RGB-D SLAM with 2D Gaussian Splatting](https://arxiv.org/pdf/2506.00970) — *T-RO, 2026* · 3DFM-SLAM
+- [VIDAR: Visual-Inertial Dense Alignment and Reconstruction via a Geometric Foundation Model](https://arxiv.org/pdf/2607.17171) — *arXiv, 2026* · 3DFM-SLAM
+- [GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM](https://arxiv.org/pdf/2611.32335) — *arXiv, 2026* · 3DFM-SLAM
+- [VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges](https://arxiv.org/pdf/2610.06594) — *ACCV, 2026* · 3DFM-SLAM
+- [StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos](https://arxiv.org/pdf/2611.36203) — *arXiv, 2026* · 3DFM-SLAM
+- [HorizonStream: Long-Horizon Attention for Streaming 3D Reconstruction](https://arxiv.org/pdf/2605.23889) — *arXiv, 2026* · 3DFM-SLAM
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的

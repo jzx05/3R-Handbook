@@ -4,8 +4,9 @@
 
 > 上游 README 中不再出现、但仍保留在本仓库历史里的条目。不会出现在分类页和统计中。
 
-**0 篇** · 数据来源：3D-Vision-World/All-3R-SLAM-in-this-Repo
+**2 篇** · 数据来源：3D-Vision-World/All-3R-SLAM-in-this-Repo
 
 | 论文 | 会议/年份 | 移除日期 | 原分类 | 资源 |
 |---|---|---|---|---|
-| — | — | — | — | — |
+| [MB3R: Accurate Feed-forward Metric-scale 3D Reconstruction with Backend](https://arxiv.org/pdf/2511.20343) | arXiv 2025 | 2026-12-18 | 3D Geometric Foundation Models (3R) | [PDF](https://arxiv.org/pdf/2511.20343) |
+| [V-DPM: 4D Video Reconstruction with Dynamic Point Mapss](https://arxiv.org/pdf/2601.09499) | arXiv 2026 | 2026-12-18 | 3D Geometric Foundation Models (3R) | [Code](https://github.com/eldar/vdpm) · [Project](https://www.robots.ox.ac.uk/~vgg/research/vdpm/) |

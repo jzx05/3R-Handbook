@@ -1,12 +1,12 @@
 {
-  "etag": "\"9c8f9ae185ddb079665d9773f23d03b9b5a01106a36e9e6a5095595179de5bb4\"",
+  "etag": "\"db433e6ab300f93731d4e7a86161355fc645b8dd4e04264e203609033884f32a\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "537b8f39d72ef96d28deb70310b7d58e5edf514a1d0297290e7b54b4c0c847b8",
-  "fetched_at": "2026-12-18T08:25:00Z",
+  "sha256": "8598197579f36c62ea1bf6315b28d0065f35a34518992df906779bc109b2e4ee",
+  "fetched_at": "2026-12-18T16:20:14Z",
   "commit": {
-    "sha": "c30a07abd39c",
-    "date": "2026-12-18T08:00:18Z",
-    "message": "Added CROSS 2 from arXiv 2026"
+    "sha": "d719c2295e65",
+    "date": "2026-12-18T13:24:10Z",
+    "message": "Added MoM from arXIV 2026"
   }
 }

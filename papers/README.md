@@ -4,21 +4,31 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**197 篇** · **6 个分类** · 最近同步：2026-12-18 08:25 UTC
+**206 篇** · **6 个分类** · 最近同步：2026-12-18 16:20 UTC
 
 ## 分类
 
 | 分类 | 数量 | 入口 |
 |---|---:|---|
-| Survey and Benchmarks Paper | 4 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
+| Survey and Benchmarks Paper | 5 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3R) | 81 | [3r](3r.md) |
-| SLAM | 103 | [slam](slam.md) |
-| Calibration | 1 | [calibration](calibration.md) |
-| Loop Closure Detection & Place Recognition | 4 | [loop-closure](loop-closure.md) |
-| Downstream Tasks | 4 | [downstream](downstream.md) |
+| 3DFM-SLAM | 109 | [3dfm-slam](3dfm-slam.md) |
+| 3DFM-Based Modules for SLAM | 5 | [3dfm-based-modules-for-slam](3dfm-based-modules-for-slam.md) |
+| Downstream Tasks | 5 | [downstream](downstream.md) |
+| SLAM | 1 | [slam](slam.md) |
 
-- [已移除条目](removed.md)（0 篇）
+- [已移除条目](removed.md)（2 篇）
 
 ## 最近新增
 
-- [CROSS 2: Multi-Session Mapping with Change-Robust Relocalization](https://arxiv.org/pdf/2612.23926) — *arXiv, 2026* · SLAM
+- [V-DPM: 4D Video Reconstruction with Dynamic Point Maps](https://arxiv.org/pdf/2601.09499) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [MoM: Metric World Mapping on Maps](https://arxiv.org/pdf/2612.28885) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
+- [(2DGS-SLAM) Globally Consistent RGB-D SLAM with 2D Gaussian Splatting](https://arxiv.org/pdf/2506.00970) — *T-RO, 2026* · 3DFM-SLAM
+- [VIDAR: Visual-Inertial Dense Alignment and Reconstruction via a Geometric Foundation Model](https://arxiv.org/pdf/2607.17171) — *arXiv, 2026* · 3DFM-SLAM
+- [GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM](https://arxiv.org/pdf/2611.32335) — *arXiv, 2026* · 3DFM-SLAM
+- [VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges](https://arxiv.org/pdf/2610.06594) — *ACCV, 2026* · 3DFM-SLAM
+- [StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos](https://arxiv.org/pdf/2611.36203) — *arXiv, 2026* · 3DFM-SLAM
+- [HorizonStream: Long-Horizon Attention for Streaming 3D Reconstruction](https://arxiv.org/pdf/2605.23889) — *arXiv, 2026* · 3DFM-SLAM
+- [(LinearVGGT) Linear-Time Online Visual Geometry Transformer with Hybrid Architecture](https://arxiv.org/pdf/2611.33650) — *arXiv, 2026* · 3DFM-SLAM
+- [(LingBot-Map 2.0) Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/pdf/2611.36099) — *arXiv 2026* · 3DFM-SLAM
+- [Stable3R: Streaming 3D Reconstruction with Stable Geometric References](https://arxiv.org/pdf/2611.41722) — *NeurIPS, 2026* · 3DFM-SLAM
