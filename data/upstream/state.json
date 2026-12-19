@@ -1,12 +1,12 @@
 {
-  "etag": "\"db433e6ab300f93731d4e7a86161355fc645b8dd4e04264e203609033884f32a\"",
+  "etag": "\"2327730dae00a7eaa54e0d4b09849b882a2f0704be13250ec9578fccdeb1ee0e\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "8598197579f36c62ea1bf6315b28d0065f35a34518992df906779bc109b2e4ee",
-  "fetched_at": "2026-12-18T16:20:14Z",
+  "sha256": "d6fdd482f00d0527a8afaba702d890e1517f6dda0d0e2337c20100dadea9ce4e",
+  "fetched_at": "2026-12-19T08:00:08Z",
   "commit": {
-    "sha": "d719c2295e65",
-    "date": "2026-12-18T13:24:10Z",
-    "message": "Added MoM from arXIV 2026"
+    "sha": "f7e515b520e3",
+    "date": "2026-12-19T03:50:25Z",
+    "message": "Update README.md"
   }
 }

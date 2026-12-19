@@ -4,14 +4,17 @@
 
 > 下游任务、系统集成与应用。
 
-**5 篇** · 数据来源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo) · 本页自动生成，最后同步见仓库首页。
+**8 篇** · 数据来源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo) · 本页自动生成，最后同步见仓库首页。
 
 | # | 论文 | 会议/年份 | 年份 | 资源 |
 |---:|---|---|---:|---|
 | 1 | [Drone-Based Indoor Mapping for Augmented Indoor 3D Modeling Using Neural Simultaneous Localization And Mapping (SLAM)](https://ieeexplore.ieee.org/abstract/document/11449734/) | IEEE International Conference on Consumer Electronics (ICCE) 2026 | 2026 | [PDF](https://ieeexplore.ieee.org/abstract/document/11449734/) |
-| 2 | [GravHMR: Coupling SLAM and Human Mesh Recovery in a Shared Gravity Frame](https://arxiv.org/pdf/2611.29614) | arXiv, 2026 | 2026 | [Code](https://github.com/jhl25-pixel/gravhmr) · [Project](https://jhl25-pixel.github.io/gravhmr/) |
-| 3 | [PixelLoop: Shortcut Topological Navigation with Pixel-Level Loops](https://ieeexplore.ieee.org/abstract/document/11777447) | IROS, 2026 | 2026 | [PDF](https://ieeexplore.ieee.org/abstract/document/11777447) |
-| 4 | [SpatialAnt: Autonomous Zero-Shot Robot Navigation via Active Scene Reconstruction and Visual Anticipation](https://arxiv.org/pdf/2603.26837) | arXiv 2025 | 2025 | [Code](https://github.com/IMNearth/Spatial-X) · [Project](https://imnearth.github.io/Spatial-X/) |
-| 5 | [SpatialLM: Training Large Language Models for Structured Indoor Modeling](https://arxiv.org/pdf/2506.07491) | NeurIPS 2025 | 2025 | [Code](https://github.com/manycore-research/SpatialLM) · [Project](https://manycore-research.github.io/SpatialLM/) |
+| 2 | [Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory](https://arxiv.org/pdf/2612.17158) | arXiv, 2026 | 2026 | [Project](https://pradyumnaym.github.io/dwell3r) |
+| 3 | [EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos](https://arxiv.org/pdf/2612.22525) | arXiv, 2026 | 2026 | [Project](https://narusuzuki.github.io/projects/egowrist/) |
+| 4 | [GravHMR: Coupling SLAM and Human Mesh Recovery in a Shared Gravity Frame](https://arxiv.org/pdf/2611.29614) | arXiv, 2026 | 2026 | [Code](https://github.com/jhl25-pixel/gravhmr) · [Project](https://jhl25-pixel.github.io/gravhmr/) |
+| 5 | [Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation](https://arxiv.org/pdf/2611.39285) | arXiv, 2026 | 2026 | [Code](https://github.com/AIGeeksGroup/Nav3R) · [Project](https://aigeeksgroup.github.io/Nav3R) |
+| 6 | [PixelLoop: Shortcut Topological Navigation with Pixel-Level Loops](https://ieeexplore.ieee.org/abstract/document/11777447) | IROS, 2026 | 2026 | [PDF](https://ieeexplore.ieee.org/abstract/document/11777447) |
+| 7 | [SpatialAnt: Autonomous Zero-Shot Robot Navigation via Active Scene Reconstruction and Visual Anticipation](https://arxiv.org/pdf/2603.26837) | arXiv 2025 | 2025 | [Code](https://github.com/IMNearth/Spatial-X) · [Project](https://imnearth.github.io/Spatial-X/) |
+| 8 | [SpatialLM: Training Large Language Models for Structured Indoor Modeling](https://arxiv.org/pdf/2506.07491) | NeurIPS 2025 | 2025 | [Code](https://github.com/manycore-research/SpatialLM) · [Project](https://manycore-research.github.io/SpatialLM/) |
 
 > 条目由 [scripts/sync_upstream.py](../scripts/sync_upstream.py) 从上游 README 解析生成；标题、会议与链接以原论文/项目页为准。

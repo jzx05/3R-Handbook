@@ -4,14 +4,15 @@
 
 > 3DFM-Based Modules for SLAM 方向的论文索引。
 
-**5 篇** · 数据来源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo) · 本页自动生成，最后同步见仓库首页。
+**6 篇** · 数据来源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo) · 本页自动生成，最后同步见仓库首页。
 
 | # | 论文 | 会议/年份 | 年份 | 资源 |
 |---:|---|---|---:|---|
-| 1 | [VGGT-MPR: VGGT-Enhanced Multimodal Place Recognition in Autonomous Driving Environments](https://arxiv.org/pdf/2602.19735) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2602.19735) |
-| 2 | [Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction](https://arxiv.org/pdf/2509.08813) | arXiv 2025 | 2025 | [PDF](https://arxiv.org/pdf/2509.08813) |
-| 3 | [Multi-modal Loop Closure Detection with Foundation Models in Severely Unstructured Environments](https://arxiv.org/pdf/2511.05404) | arXiv 2025 | 2025 | [PDF](https://arxiv.org/pdf/2511.05404) |
-| 4 | [Reloc-VGGT: Visual Re-localization with Geometry Grounded Transformer](https://arxiv.org/pdf/2512.21883) | arXiv 2025 | 2025 | [Code](https://github.com/dtc111111/Reloc-VGGT) |
-| 5 | [UniPR-3D: Towards Universal Visual Place Recognition with Visual Geometry Grounded Transformer](https://arxiv.org/pdf/2512.21078) | arXiv 2025 | 2025 | [Code](https://github.com/dtc111111/UniPR-3D) |
+| 1 | [(MEMS-HEC) Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion](https://arxiv.org/pdf/2612.06050) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2612.06050) |
+| 2 | [VGGT-MPR: VGGT-Enhanced Multimodal Place Recognition in Autonomous Driving Environments](https://arxiv.org/pdf/2602.19735) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2602.19735) |
+| 3 | [Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction](https://arxiv.org/pdf/2509.08813) | arXiv 2025 | 2025 | [PDF](https://arxiv.org/pdf/2509.08813) |
+| 4 | [Multi-modal Loop Closure Detection with Foundation Models in Severely Unstructured Environments](https://arxiv.org/pdf/2511.05404) | arXiv 2025 | 2025 | [PDF](https://arxiv.org/pdf/2511.05404) |
+| 5 | [Reloc-VGGT: Visual Re-localization with Geometry Grounded Transformer](https://arxiv.org/pdf/2512.21883) | arXiv 2025 | 2025 | [Code](https://github.com/dtc111111/Reloc-VGGT) |
+| 6 | [UniPR-3D: Towards Universal Visual Place Recognition with Visual Geometry Grounded Transformer](https://arxiv.org/pdf/2512.21078) | arXiv 2025 | 2025 | [Code](https://github.com/dtc111111/UniPR-3D) |
 
 > 条目由 [scripts/sync_upstream.py](../scripts/sync_upstream.py) 从上游 README 解析生成；标题、会议与链接以原论文/项目页为准。

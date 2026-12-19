@@ -6,25 +6,26 @@
 
 | 会议 / 期刊 | 论文数 | 占比 |
 |---|---:|---:|
-| arXiv | 126 | 61.2% |
-| CVPR | 24 | 11.7% |
-| ECCV | 7 | 3.4% |
-| IROS | 7 | 3.4% |
-| ICRA | 7 | 3.4% |
-| RAL | 6 | 2.9% |
-| ICLR | 5 | 2.4% |
-| ICCV | 4 | 1.9% |
-| 3DV | 3 | 1.5% |
-| NeurIPS | 3 | 1.5% |
-| RSS | 2 | 1.0% |
-| AAAI | 2 | 1.0% |
-| Sensors | 1 | 0.5% |
-| CVPR Findings | 1 | 0.5% |
-| ECCVw | 1 | 0.5% |
-| T-RO | 1 | 0.5% |
-| ISPRS International Journal of Geo-Information | 1 | 0.5% |
-| IROSw | 1 | 0.5% |
-| ACM MM | 1 | 0.5% |
-| CoRL | 1 | 0.5% |
-| ACCV | 1 | 0.5% |
-| IEEE International Conference on Consumer Electronics (ICCE) | 1 | 0.5% |
+| arXiv | 158 | 65.3% |
+| CVPR | 24 | 9.9% |
+| ECCV | 7 | 2.9% |
+| IROS | 7 | 2.9% |
+| ICRA | 7 | 2.9% |
+| RAL | 6 | 2.5% |
+| ICLR | 5 | 2.1% |
+| ICCV | 4 | 1.7% |
+| NeurIPS | 4 | 1.7% |
+| 3DV | 3 | 1.2% |
+| AAAI | 3 | 1.2% |
+| RSS | 2 | 0.8% |
+| ACCV | 2 | 0.8% |
+| Sensors | 1 | 0.4% |
+| CVPR Findings | 1 | 0.4% |
+| ECCVw | 1 | 0.4% |
+| T-RO | 1 | 0.4% |
+| ISPRS International Journal of Geo-Information | 1 | 0.4% |
+| IROSw | 1 | 0.4% |
+| ACM MM | 1 | 0.4% |
+| CoRL | 1 | 0.4% |
+| WACV | 1 | 0.4% |
+| IEEE International Conference on Consumer Electronics (ICCE) | 1 | 0.4% |

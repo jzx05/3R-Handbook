@@ -3481,5 +3481,622 @@
       "cs.RO"
     ],
     "fetched_at": "2026-12-18"
+  },
+  "2611.39108": {
+    "title": "Bootstrap Once, Then Update Conservatively: Simplifying State-based Online 3D Reconstruction",
+    "abstract": "State-based Online 3D reconstruction maintains a persistent memory that integrates multi-view information from past observations to support predictions for the current frame. Vanilla pretrained backbones apply their predicted state updates using a full weight. Recent methods improve performance by adapting the update weight to the current observation and state at test time. However, they make two changes at once: they reduce the average update weight and vary that weight across frames or memory components. Thus, we ask: how much does this adaptive modulation help? To answer this question, we introduce Bootstrap Once, Then Update Conservatively (BootCon). BootCon commits the first update in full to initialize a scene-conditioned memory, then applies a small, constant weight to every subsequent update. We find that calibrating this constant weight to the mean of each prior adaptive method's update weight, almost matches its improvement. We then propose a simple heuristic that directly sets the update weight to the ratio of the training context length to the inference context length. In this setting, BootCon outperforms the adaptive methods on all tasks per primary metrics, establishing it as an effective practical approach for online 3D reconstruction, without any adaptive modulation.",
+    "authors": [
+      "Lei Zhou",
+      "Haoyu Wu",
+      "Akshat Dave",
+      "Dimitris Samaras"
+    ],
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.27228": {
+    "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+    "abstract": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-training objectives across several downstream tasks e.g. scene flow and robot action prediction. We then adapt this backbone using only 50K publicly available 3D-labeled sequences, and the resulting model, OpenVGL, matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences. OpenVGL thus provides a fully open and efficient recipe for visual geometry learning, which we hope allows the community to better study and improve these models.",
+    "authors": [
+      "Zhongxiao Cong",
+      "Alan Z. Song",
+      "Andrew Owens",
+      "Shubham Tulsiani"
+    ],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2611.40685": {
+    "title": "IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine",
+    "abstract": "In sparse aerial reconstruction, novel viewpoints reveal surfaces that none of the input cameras observed. Their depths remain ambiguous, but predictions can still contradict the input evidence. Standard depth thresholds can accept predictions that place a surface in space an input camera sees through, and visibility masks can omit the same errors when the true surface is hidden. We propose IDSet-3D, a benchmark that evaluates novel-view depth against a set-valued reference derived from exact, posed input-view depth maps. The benchmark comprises 138 synthetic MatrixCity windows with eight input images each. For each query ray, the reference specifies which first-hit depths the input evidence rules out, exposing contradictions even where the true endpoint is unobserved. On the primary test block, six of seven counted models place more than 10% of their answers on visibility-masked rays in certified free space at the median query, and 81-92% of these violations still pass the standard depth threshold ($δ_1$). Across 40 counterfactual scene pairs with equivalent input depth observations, median $δ_1$ on rays whose reference depths change falls from 0.22-0.33 in the original scenes to 0.00 for all seven models in the modified scenes. The same predictions receive identical evidence verdicts. The endpoint labels also support selective reconstruction. On a frozen VGGT-1B, ID-Head, a 0.35M-parameter selector, reduces evidence-violating hidden-endpoint answers by 22-37% relative to the strongest training-free gate across two test blocks, averaged over matched observed-endpoint recalls from 0.30 to 0.90.",
+    "authors": [
+      "Jialang Liu",
+      "Tianfang Tong",
+      "Yingmei Wei",
+      "Yanming Guo"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.03790": {
+    "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+    "abstract": "Feed-forward 3D reconstruction models have made remarkable progress in recovering camera poses and dense geometry from unposed images. However, achieving fine-grained geometric consistency across views remains challenging because multi-view interactions predominantly operate on patch-level representations. We find that simply enlarging the same images by bicubic interpolation reduces depth errors near geometric boundaries, suggesting that patch-level attention underuses pixel-level cues already present in the input. Moreover, refining intermediate 2D matches with these fine-grained cues, as in coarse-to-fine matchers, does not consistently improve reconstruction, even when the matches become more accurate. Motivated by these observations, we propose PVGT, a Pixel-Aware Visual Geometry Transformer that couples a full-resolution pixel stream directly to cross-view attention without enlarging the input or increasing the global token count. Within each patch, PVGT repurposes existing attention heads as spatially anchored channels, pairing each sub-patch cell with one head for bidirectional exchange, in which cell features modulate queries, keys, and values while attention outputs update the cells with cross-view context. Extensive experiments demonstrate that PVGT achieves new state-of-the-art overall performance in both pose and depth across six benchmark datasets, raising mean pose AUC@3$^\\circ$ from 46.5 to 51.5 and reducing mean depth AbsRel from 0.063 to 0.037 over its VGGT-$Ω$ counterpart with only 0.8% additional parameters. We also transfer the core design to the DA3 model, improving its mean pose AUC@3$^\\circ$ from 45.9 to 48.8. Code is available at https://github.com/YijingGuo-June/PVGT.",
+    "authors": [
+      "Yijing Guo",
+      "Yujiao Shi",
+      "Xuying Zhang",
+      "Modi Jin",
+      "Haoran Li",
+      "Yanwen Ma",
+      "Ming-Ming Cheng",
+      "Haoyang Huang",
+      "Nan Duan"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.06591": {
+    "title": "Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data",
+    "abstract": "Feed-forward 3D reconstruction increasingly exploits depth and camera information, yet real-world sensor streams often contain missing observations, noisy measurements, and inconsistent geometric priors. We introduce Robust3R, a recurrent feed-forward model for reconstruction from unreliable multimodal sequences. Robust3R treats depth as both an alternative observation source when RGB is unavailable and auxiliary geometric guidance when RGB is present. An interleaved evidence-to-prior feedback mechanism conditions geometric-prior features on the evolving observation and persistent scene state before decoder injection. We introduce a robustness benchmark across 7Scenes, NeuralRGBD, TUM, ScanNet, and Bonn, systematically varying modality availability, prior reliability, and sequence length from 25 to 500 frames. Robust3R remains competitive with clean inputs while exhibiting only 6% Chamfer degradation under strong joint corruption of depth and camera priors on NeuralRGBD, compared with 326% and 815% for MapAnything and Pow3R, respectively. During sustained RGB dropout on ScanNet, Robust3R achieves up to 90% lower Chamfer distance than competing methods. Beyond synthetic corruptions, Robust3R effectively integrates estimated geometric priors, reducing the input depth estimation error by up to 67%. Its fixed-size recurrent state enables causal reconstruction of long sequences without per-scene optimization or global alignment during inference. Code, benchmark, and additional results are available at https://smileyenot983.github.io/robust3r/.",
+    "authors": [
+      "Ramil Khafizov",
+      "Artem Komarichev",
+      "Ruslan Rakhimov",
+      "Matvey Zaitsev",
+      "Peter Wonka",
+      "Evgeny Burnaev"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.12494": {
+    "title": "Looped Foundation Transformer for Video Geometry",
+    "abstract": "3D reconstruction has benefited from recent advances in architecture and training scale, yielding substantial gains in both accuracy and generalization. We focus on video reconstruction because a large proportion of real-world visual data, particularly data from dynamic scenes, takes the form of continuous video. We propose LoFT, a transformer with a two-loop architecture. The first loop aggregates visual features over progressively wider temporal windows, alternating these local steps with attention over the full clip to exploit the temporal continuity prior. The second loop predicts a camera pose and field of view for each frame and explicitly feeds the updated camera state back into the next feature update. Each loop reuses its own weights across iterations, allowing a single model to run at different refinement depths. We train LoFT on a mixture of 80 public dataset sources. On the public reconstruction benchmark SpatialBench and two benchmarks we curated from both public and self-collected data (ClassicBench and VRBench), LoFT achieves strong results across depth, camera pose, and trajectory estimation, while scaling its initial local window radius with clip length at inference further suppresses long-horizon trajectory drift.",
+    "authors": [
+      "Zequn Chen",
+      "Zhengyu Zou",
+      "Xiangyu Sun",
+      "Liu Liu",
+      "Dingwen Zhang",
+      "Zhizhong Su"
+    ],
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.12180": {
+    "title": "TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction",
+    "abstract": "Streaming 3D reconstruction requires recurrent models to integrate new observations while retaining geometric information from earlier frames. Repeated strong updates to a fixed-size latent state can erode this accumulated evidence, leading to trajectory drift over long sequences. We find that the preferred memory write rate decreases with sequence horizon, and that its overall magnitude matters more than its allocation across tokens on long indoor streams. Motivated by these findings, we introduce TAP3R, a training-free streaming reconstruction method with slow and fast recurrent states. A calibrated temporal write rate annealing schedule reduces the slow state's write rate as observations accumulate to preserve geometric context, while a discrepancy-adaptive fast state tracks local motion. Gated pose fusion combines fast relative motion with the slow-state pose reference to maintain global consistency and accurate local tracking. Both states share a frozen backbone but are updated independently. The annealing schedule can also control the mean write rate of existing adaptive gates while preserving their token-wise ordering. On held-out ScanNet++ at 60 fps and 4,500 frames, TAP3R achieves 0.225 m absolute trajectory error (ATE) compared with 1.070 m for TTT3R. Compared with its slow state alone, it reduces rotational relative pose error (RPE) from 2.246 degrees to 0.658 degrees while retaining comparable trajectory accuracy.",
+    "authors": [
+      "Yichuan Deng",
+      "Mohan Cao",
+      "Xiuyuan Wu",
+      "Wenqi Wang",
+      "Huayu Wang",
+      "Yuguang Li",
+      "Zixuan Liu",
+      "Linda Shapiro"
+    ],
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.27153": {
+    "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+    "abstract": "We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-trained 3D networks. To achieve this, we distill a self-calibrating multi-view solver operating on self-supervised 2D vision features into a two-view 3D reconstruction network. We further feed the trained network's correspondences back into the solver to close the loop. Crucially, we show that the resulting model far exceeds its own training signal, enabling dense depth reconstruction, two-view pose estimation and pairwise image correspondences with quality surpassing its initial multi-view teacher. Separately, we also show that in a wide range of indoor and outdoor benchmarks, classical 3D solvers already match or exceed published appearance-based self-supervised networks when many views are available, highlighting a blind spot in previous evaluations. Finally, we demonstrate that our approach yields stronger reconstruction and cross-domain transfer than rendering or photometric methods, and that our method outperforms both state-of-the-art self-supervised models and classical solvers by a wide margin, predicting accurate poses and dense depth from just two uncalibrated views while scaling with unlabeled video and encoder size.",
+    "authors": [
+      "Junyu Xie",
+      "Tengda Han",
+      "Viorica Pătrăucean",
+      "Maks Ovsjanikov"
+    ],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.07129": {
+    "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision",
+    "abstract": "This paper presents LiV3R, a unified feed-forward registration model that supports both RGB camera and LiDAR inputs. LiV3R builds upon MapAnything, a feed-forward transformer-based 3D reconstruction model, and adapts its strong geometric reasoning capability to LiDAR observations. To enable LiDAR adaptation without requiring large-scale image-LiDAR pair datasets, we introduce a cost-efficient training strategy that first pretrains the model using pseudo-LiDAR data generated from existing RGB-D datasets and then fine-tunes it on a relatively small amount of real LiDAR data. We further introduce a dedicated LiDAR encoder that jointly encodes intensity, geometric cues, and sparsity information into the shared feature space. Through extensive ablation studies, we show that early injection of LiDAR sparsity, combined with joint encoding of intensity and geometric cues, yields effective LiDAR representations for registration. LiV3R directly estimates relative sensor poses in a single forward pass without explicit cross-modal correspondence search or pose estimation, and supports arbitrary pairs of image and point cloud inputs within a single model. Experiments on the R$^3$LIVE dataset demonstrate registration accuracy competitive with task-specific methods.",
+    "authors": [
+      "Toyozo Shimada",
+      "Kenji Koide",
+      "Aoki Takanose",
+      "Taku Okawara",
+      "Mizuho Aoki",
+      "Shuji Oishi",
+      "Masashi Yokozuka",
+      "Hisashi Date"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.02105": {
+    "title": "Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models",
+    "abstract": "Feed-forward 3D reconstruction models have made rapid progress in camera pose estimation, depth prediction, and scene reconstruction, yet their robustness to degradations encountered during real-world capture remains unclear. A key obstacle is that paired clean and degraded views with reliable 3D ground truth are difficult to collect, making the effects of such degradations on models hard to quantify. To this end, we introduce Degrade3D, a degradation-robustness benchmark for feed-forward 3D reconstruction models. Built on standard 3D evaluation datasets (ScanNet++, Replica, and HM3D), Degrade3D leverages their ground-truth meshes to render paired clean and degraded views through a physically based ray-tracing pipeline. We evaluate feed-forward models on pose, depth, and reconstruction and uncover substantial performance drops for all tested models, with the magnitude of these drops varying by task and degradation type. Controlled mixed-view experiments further reveal that, unlike distractor views from other scenes, degraded views can still provide useful geometric evidence. We also find that confidence scores become increasingly unreliable indicators of prediction error as degradation severity increases. Finally, we explore ways to enhance corruption robustness and find that using image restoration as preprocessing often worsens downstream 3D performance despite improving image quality. We hope that Degrade3D and its findings will stimulate future research toward developing more robust feed-forward 3D reconstruction models.",
+    "authors": [
+      "Zhiheng Zhang",
+      "Dongliang Xu",
+      "Xiangtao Kong",
+      "Shengliang Liu",
+      "Tianyu Wang",
+      "Yue Yao"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-07",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.22103": {
+    "title": "VGGM-Nexus: Unified Visual Geometry-Grounded Model",
+    "abstract": "Visual geometry-grounded transformers provide a powerful foundation for spatial perception by reconstructing 3D scenes in a feed-forward manner. However, most existing approaches target static scenes and cannot be applied to dynamic reconstruction. Recent extensions include dynamic scenes but remain computationally inefficient for point tracking or dense high-resolution reconstruction. To address these gaps, we introduce VGGM-Nexus, an efficient and unified visual geometry-grounded model. VGGM-Nexus builds upon a new query-based paradigm that predicts a patch of 3D points from a root query at a specified target time. To achieve this, we introduce a sparse-to-dense prediction head that enables efficient prediction through two mechanisms: point-to-patch expansion, which progressively upsamples sparse queries into a dense point field; and target attention, which retrieves time-specific evidence from the selected observation. Using only public datasets, VGGM-Nexus achieves leading accuracy and computational efficiency while remaining competitive with task-specific methods, as demonstrated by extensive experiments on 3D point tracking, camera pose estimation, multi-view reconstruction, and depth estimation.",
+    "authors": [
+      "Chen Zhao",
+      "Edgar Sucar",
+      "Zihang Lai",
+      "Eldar Insafutdinov",
+      "Yushi Lan",
+      "Andrea Vedaldi"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.02440": {
+    "title": "Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning",
+    "abstract": "Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-of-the-art reconstruction models typically rely on datasets with geometry and camera annotations, which are costly to obtain, while novel-view synthesis models similarly require calibrated multi-view data, restricting their ability to learn from raw video collections. We present Uni3D, a unified multi-view reconstruction and view synthesis framework for scalable visual geometry learning. Uni3D unifies these two tasks in a single model: a shared visual backbone produces per-view geometry tokens and learnable camera tokens, which are decoded by point and camera heads when 3D supervision is available, and consumed by the view synthesis branch when only video is available. An asymmetric attention mask routes information from reference views to target views, enabling the synthesis branch to be conditioned on cameras predicted by the reconstructor itself. Uni3D can therefore be trained jointly on labeled multi-view reconstruction datasets and unlabeled videos without camera annotations. Experiments show that unified training improves both reconstruction and novel-view synthesis over task-specific models, and that unlabeled videos provide effective supervision for scaling visual geometry learning.",
+    "authors": [
+      "Hanzhe Hu",
+      "Shubham Tulsiani"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-02",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.04706": {
+    "title": "Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction",
+    "abstract": "Feed-forward online 3D reconstruction relies on memory to maintain scene information over long observation streams. However, existing benchmarks primarily measure reconstruction accuracy, offering limited insight into how memory retains history, adapts to scene changes, resists unreliable observations, and handles redundant inputs. We introduce Memo3R, a diagnostic benchmark evaluating four complementary memory capabilities: persistence, plasticity, robustness, and compactness. Through controlled protocols measuring within-method performance changes, we evaluate reconstruction methods with diverse memory mechanisms. Our results reveal trade-offs: explicit memories generally exhibit stronger long-term retention and corruption resistance, whereas compressed memories often adapt more readily to scene changes. Increasing memory capacity does not necessarily improve adaptation. Memo3R provides a reusable framework for diagnosing these trade-offs and guiding future memory design.",
+    "authors": [
+      "Zhipeng Du",
+      "Jan Eric Lenssen",
+      "Hakan Bilen"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.05940": {
+    "title": "MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers",
+    "abstract": "Feed-forward multi-view geometry Transformers estimate camera poses and scene geometry from input images in a single forward pass, leveraging global attention to integrate information across views. However, the quadratic computational complexity of global attention poses a substantial bottleneck for long-sequence inference. Block-sparse attention naturally alleviates this computational burden by reducing the number of attention interactions. Existing approaches often flatten visual tokens into 1D sequences and represent each block through only average statistics with uniform sparsity across all layers, which neglects the 2D spatial layout, salient variations within each block, and layer-dependent sensitivity to block removal, leading to inaccurate block-importance estimation and potential performance loss. Based on these limitations, we propose MosaicAttention, a sparse attention framework that integrates spatially structured 2D average- and maximum-pooled representations to enable more reliable block routing. Theoretically, average pooling preserves regional mean attention logits, and max pooling captures complementary variations within regions, supporting their combination as coarse-grained proxies for token-level interactions over 2D visual regions. Building upon these proxies, we calibrate block importance through dense value-weighted output to obtain block priorities and allocate compute budgets based on both block importance and layer-wise sparsification sensitivity. Extensive experiments across multiple geometry Transformers and 3D prediction tasks demonstrate that MosaicAttention achieves competitive accuracy-efficiency trade-offs compared with existing approaches. At 128 input views, it achieves up to 2.81$\\times$ end-to-end inference speedup with 50% sparsity while maintaining competitive performance.",
+    "authors": [
+      "Zhizhen Pan",
+      "Yufa Zhou",
+      "Rui Ding",
+      "Xiaoling Zhou",
+      "Weize Ma",
+      "Jun Lin",
+      "Pu Zhao",
+      "Xuan Shen"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.22227": {
+    "title": "GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction",
+    "abstract": "Pretrained geometry transformers learn strong geometric priors for estimating camera poses and scene geometry from multiple images in a single forward pass. Can these same priors guide iterative refinement of the reconstruction? We introduce \\textbf{GeoPilot}, which turns a frozen geometry transformer into a camera pose endpoint predictor. At each iteration, we use the current poses to transform local point maps into a common coordinate frame. We encode the resulting 3D coordinates as additional rotations in the positional encoding of cross-view attention. Given the images and this geometric feedback, the transformer predicts target poses. A separate sampler updates the current poses using these predictions. We analyze how geometric feedback and successive endpoint predictions affect pose refinement. We evaluate GeoPilot on camera pose estimation and multi-view reconstruction across multiple benchmarks. We test how Pi3 responds to changes in the input geometry and where to apply feedback in Pi3 and VGGT. With Pi3, we compare seven deterministic and stochastic samplers on uniform and nonuniform time grids and vary the number of predictor calls. Our experiments show that different sampling trajectories can lead to different endpoint predictions, even with the same input images and pretrained weights. These findings suggest that pretrained geometry transformers can serve as endpoint predictors for iterative reconstruction without additional training.",
+    "authors": [
+      "Qianliang Wu",
+      "Yaqing Ding",
+      "Guangwei Gao",
+      "Weiping Ding",
+      "Jianjun Qian"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.22925": {
+    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+    "abstract": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data, geometric supervision, and training schedule, video diffusion backbones ranging from 1.3B to 14B parameters exhibit substantially steeper accuracy improvements than DINO-initialized MapAnything models spanning 0.3B to 6.7B. After further training on the same datasets as MapAnything (Apache), our 14B model achieves the best pointmap accuracy in MapAnything's published benchmark, surpassing VGGT-$Ω$, Depth Anything 3, and MapAnything in both two- and four-view reconstruction. It reduces average pointmap error by over 30% relative to MapAnything (Apache) while seeing substantially fewer training images. These results establish video generative pretraining as a practical foundation for scaling feed-forward 3D reconstruction. Project page: https://gen-map.github.io/",
+    "authors": [
+      "Qi Wu",
+      "Tarasha Khurana",
+      "Deva Ramanan",
+      "Khiem Vuong"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2611.38227": {
+    "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
+    "abstract": "Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anything~3, MapAnything, and VGGT-$Ω$. We introduce LoopVGGT, an architecture-aware framework that replays a contiguous block window with damped updates while preserving each backbone's native computation graph, including paired within-view and cross-view attention, specialized or scale tokens, and dense head interfaces. For VGGT, we further incorporate a dual-stream cache update so looping extends to windows containing intermediate DPT readout layers. Across nine static and dynamic benchmarks with one fixed configuration per model, looped inference yields broad aggregate improvements and substantial dataset-level gains, raising VGGT's HiRoom reconstruction F1 from 53.79 to 60.43 and improving all reported reconstruction metrics for MapAnything. We further characterize task-dependent trade-offs, task-specialist alternatives, and retrospective single-source transfer across multiple backbones. Diagnostic analyses on HiRoom show that higher intra-window feature similarity correlates with larger reconstruction gains in VGGT and Pi3, downstream feature-direction deviation separates beneficial from harmful VGGT windows, and consistent cache updates enable effective looping even across internal DPT readout layers. Our code is publicly available at https://github.com/Visionary-Laboratory/LoopVGGT.",
+    "authors": [
+      "Yifei Liu",
+      "Jiahui Sun",
+      "Huaxi Huang",
+      "Hongjie Zhang",
+      "Xiao Sun",
+      "Zhihang Zhong"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.14306": {
+    "title": "WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation",
+    "abstract": "Wheel encoders provide ground vehicles with direct measurement of forward travel and yaw, but not of roll and pitch. This missing rotation accumulates as vertical drift when the supporting-surface orientation changes along the path. However, existing methods rely on an assumed or trajectory-derived surface rather than a measured one. In both cases, the wheel integration ignores the terrain the vehicle traverses, and the vertical drift remains. To tackle this limitation, we present WOLF, a monocular visual-wheel odometry system that incorporates the observed ground surface into wheel preintegration. A monocular metric-depth foundation model provides a ground observation at each keyframe. WOLF represents these observations as a ground-normal field along the traveled path and uses its path derivative to lift each SE(2) wheel increment to SE(3). In controlled comparisons using the same frontend and estimator,WOLF reduces the mean RPEz by 18.3% on the Complex Urban urban subset, relative to the best alternative configurations. Across two public datasets, it also achieves the lowest translational error among the evaluated VIO and VIWO systems while operating in real time. The source code is available at https://github.com/Hyunho111/WOLF.",
+    "authors": [
+      "Hyunho Song",
+      "Hanjun Kim",
+      "Minwoo Jung",
+      "Ayoung Kim"
+    ],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "categories": [
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2611.41905": {
+    "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+    "abstract": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-aligned SfM point tokens into a pairwise feed-forward pointmap predictor. Our approach preserves image-token reasoning while using explicit SfM structure to condition dense prediction. Because Scaffold3D predicts pairwise pointmaps in local frames, we fuse them with global alignment and an SfM anchoring term. Scaffold3D achieves stronger overall performance than feed-forward reconstruction models, point-token propagation, depth-completion baselines, and recent geometry-conditioned models on standard benchmarks (ScanNet++, ETH3D, and Tanks&Temples) and out-of-domain MV-dVRK, and is competitive on 4D-DRESS. On standard benchmarks, gains over point-token propagation are especially clear in low- and no-overlap regions. Our pipeline, built around a two-view SfM-conditioned pointmap predictor, outperforms several off-the-shelf multi-view geometry-conditioned baselines. Together, these results establish SfM-scaffold conditioning as a practical interface between learned pointmap prediction and classical geometric optimization. Project page available at https://ethz-vlg.github.io/scaffold3d.",
+    "authors": [
+      "Frano Rajič",
+      "Yutong Chen",
+      "Haofei Xu",
+      "Zador Pataki",
+      "Marc Pollefeys",
+      "Siyu Tang"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.14391": {
+    "title": "ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models",
+    "abstract": "Geometric foundation models predict cameras and dense geometry for hundreds of views, but the cost of their global attention grows quadratically with the number of views. In this work, we analyze global attention and find that attention patterns are query-specific for geometric foundation models: each query attends to its own few top keys, the keys with the highest attention weights for that query. Methods that choose keys by a fixed pattern, such as a grid, do not target each query's top keys. Our analysis reveals that the top keys are important, play different roles in each head, and are shared by similar queries. Guided by these findings, we propose ASAP-3R, a training-free method that clusters similar queries and lets each query attend to the top keys of its cluster. On Depth Anything 3 (DA3) and VGGT-$Ω$, ASAP-3R achieves state-of-the-art or competitive accuracy among prior training-free sparse methods when each query attends to 25%, 10% or 5% of the keys. At 5%, it gives up to a 7.0x speedup over dense attention at 512 views and 1.6x over the fastest prior training-free sparse method. Our findings on multi-view attention point to the potential of top-key selection for extreme sparsity and speedup.",
+    "authors": [
+      "Ryan Lu",
+      "Yuchen Zhang",
+      "Jianing Yang",
+      "Wenshan Wang",
+      "Joyce Chai",
+      "Sebastian Scherer"
+    ],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.19402": {
+    "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization",
+    "abstract": "While recent feed-forward 3D reconstruction models offer a powerful vision-based solution by regressing dense pointmaps from images, their inherent scale ambiguity, cross-frame inconsistency, and unconstrained computational cost hinder long-horizon and/or real-time deployment. This paper presents an online visual-inertial-based reconstruction framework with Euclidean-distance pose optimization that integrates three modules: (i) Visual-Inertial Motion Tracking as frontend (ii) Per-keyframe dense pointmap prediction, with customized keyframe selection, a feed-forward 3D reconstruction network to predict dense pointmap and sparse-to-dense depth alignment to recover metric-scale pointmap, and (iii) Euclidean Distance Field (EDF)-based pose optimization to efficiently refine the current keyframe pose, without analytical (re-)evaluation of distance residuals in optimization iterations. The refined keyframe pose and its uncertainty serve as a global pose measurement fed back to the frontend to reduce long-term drift. Extensive evaluations on the public benchmarking datasets demonstrate the proposed VIREO achieves superior localization accuracy and dense reconstruction fidelity over the state-of-the-art (SOTA) methods. Moreover, we successfully deploy it on a humanoid robot, processing a 5900-frame sequence entirely on a Jetson Orin NX (16,GB) and achieving real-time navigation with approximately 10 FPS dense reconstruction on selected keyframes.",
+    "authors": [
+      "Yuze Du",
+      "Chuchu Chen",
+      "Zijun Sha",
+      "Guoquan Huang"
+    ],
+    "published": "2026-12-11",
+    "updated": "2026-12-15",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.18375": {
+    "title": "Edge-based Pose Optimization for 3D Foundation Models Revisited",
+    "abstract": "Multi-view 3D foundation models (3DFMs) reconstruct scenes in seconds, but their camera poses are less accurate than those of classical Structure-from-Motion (SfM), which relies on feature matching and bundle adjustment. We show that edge alignment, with no keypoint matching or tracks, closes the gap once its ambiguity, discretization, and conditioning are addressed. Our method jointly optimizes the cameras and depth of a frozen 3DFM by aligning image edges with sub-pixel residuals on a coarse-to-fine schedule. It serves offline and online reconstruction and visual relocalization. On ETH3D, it lifts the AUC@1 of VGGT-$Ω$ from 23.1 to 86.4 (87.4 with the featuremetric stage) and matches or exceeds COLMAP+LoMa on every offline pose benchmark at up to 16$\\times$ lower runtime. Applied unchanged to six 3DFMs, it brings all of them above 80 AUC@1 averaged over ETH3D and DTU. Online, it has the lowest trajectory error on six of eight datasets, and in relocalization it matches or exceeds the state of the art. Code is available at https://github.com/mattiadurso/EPO.",
+    "authors": [
+      "Mattia D'Urso",
+      "Leonardo Monchieri",
+      "Francesco Di Sario",
+      "Linfei Pan",
+      "Daniel Barath",
+      "Marc Pollefeys",
+      "Friedrich Fraundorfer"
+    ],
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.06921": {
+    "title": "EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination",
+    "abstract": "Motion blur and low illumination degrade tracking and mapping. Neuromorphic event cameras encode brightness changes as asynchronous events. We present EventGS-SLAM, an event-guided RGB-D Gaussian SLAM system coupling luminance reconstruction, learned tracking, and multi-submap optimization. An adapted event--image reconstruction network estimates latent luminance as a shared structural observation. Gaussian mapping decouples luminance and chrominance supervision: reconstructed luminance supervises rendered luminance, RGB observations provide chrominance, and depth constrains geometry. For tracking, we adapt a foundation model-based tracking network through event-guided training on event-camera sequences containing motion-blurred image observations. Its learned cross-view predictions provide a camera-motion estimate, which is refined against the active Gaussian submap using pixel-level luminance, chrominance, and depth residuals. For global consistency, an incremental frame-level pose graph combines sequential odometry, multi-baseline constraints, and loop closures across submaps. Loop candidates are re-searched and re-validated after trajectory correction to recover additional long-range constraints. Corrected frame poses then guide internal Gaussian re-optimization within each submap, propagating trajectory corrections into local map structure rather than only rigid submap placement. Experiments on motion-blurred and low-light sequences demonstrate improved trajectory accuracy and dense reconstruction quality relative to the evaluated baselines.",
+    "authors": [
+      "Tianchen Deng",
+      "Zihao Tang",
+      "Xinbu Zhou",
+      "Wentao Zhao",
+      "Siting Zhu",
+      "Wenhua Wu",
+      "Hesheng Wang",
+      "Jingchuan Wang"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.10353": {
+    "title": "Position Matters in the Overlap: Analyzing Chunk Alignment for Long RGB Sequences",
+    "abstract": "Estimating dense geometry and camera parameters from image sequences has shifted from classical multi-stage pipelines toward feed-forward models. However, scaling such models to long sequences remains challenging as memory and computational costs grow rapidly with sequence length. A common solution partitions the sequence into overlapping chunks, reconstructs each independently, and aligns adjacent chunks over their shared overlap, making chunk alignment critical to global reconstruction quality. Existing methods improve this alignment by selecting or weighting reliable correspondences or favoring context-balanced overlap regions. However, how alignments induced by individual overlap positions differ and relate to the full-overlap alignment has not been quantitatively characterized. We therefore analyze how individual overlap positions relate to the full-overlap alignment. We observe a consistent position-dependent residual pattern and find that residual directions remain informative across the overlap, while reliable magnitude estimates are concentrated in interior positions. Motivated by this, we propose BIRD, which decomposes the overlap into per-position alignments, aggregates directional estimates across the full overlap, and estimates magnitudes from interior positions. These components are combined into a single Sim(3) correction to refine the full-overlap alignment without additional feed-forward inference. Integrated into VGGT-Long and SwiftVGGT, BIRD improves trajectory accuracy on KITTI Odometry, the Waymo Open Dataset, and Virtual KITTI 2, reducing ATE on KITTI by 18.7% for VGGT-Long and 9.7% for SwiftVGGT.",
+    "authors": [
+      "Hanna Bae",
+      "Sojeong Song",
+      "Gyojin Han",
+      "Sungjae Choi",
+      "Junmo Kim"
+    ],
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.17922": {
+    "title": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification",
+    "abstract": "Large-scale dense metric 3D semantic mapping requires accurate geometry and generalizable semantics, which are difficult to achieve simultaneously with a single model or objective. Existing approaches either tightly couple semantics and geometry, compromising geometric accuracy and long-sequence scalability, or keep them separate, limiting information exchange. In this work, we propose SAGE-Map, a training-free, decoupled system for open-vocabulary mapping with controlled Semantic And Geometric Exchanges. In our system, SLAM provides metric poses and multi-view depth recovers dense geometry, with vision-language features fused into a semantic voxel map. To exchange information between decoupled stages, we introduce a proposal-verification mechanism: pose and depth priors generate correspondences filtered by semantic similarity for depth-scale correction, while semantic similarity ranking proposes revisits for geometric verification in loop closure. These exchanges recover depth accuracy under pose drift on TartanAir and halve the trajectory error on EuRoC-MH. For evaluation, we factor completion-aware IoU into labeling, coverage, and placement. On indoor and outdoor benchmarks, our system matches or surpasses recent methods in 3D semantic map quality. We further share our parkland dataset with accurate trajectories, semantic labels, and point clouds, and deploy it on an embedded device. Homepage: https://ori-drs.github.io/SAGE-Map",
+    "authors": [
+      "Siqi Tan",
+      "Jan Quenzel",
+      "Benjamin Aaron Snowdon",
+      "Yuhao Zhang",
+      "Dongjiao He",
+      "Daniele De Martini",
+      "Maurice Fallon"
+    ],
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.26849": {
+    "title": "LORE: Streaming 3D Reconstruction with Local Recurrent Memory",
+    "abstract": "Mobile robots need to estimate their motion and reconstruct nearby geometry from continuous observation streams while keeping computation and memory use bounded in each time step. Recurrent geometry models compress an expanding image observation history into a fixed-size state, but often exhibit drift on long trajectories. While recent methods refine state updates to better preserve historical context, we reconsider what the state should retain. We introduce LORE, which uses local geometric supervision to train its recurrent state as observer-centric working memory. We demonstrate that the state implicitly re-anchors as the camera moves, retaining nearby geometry while gradually forgetting regions that leave view. In our experiments, our method improves long-horizon prediction accuracy over prior recurrent approaches without additional memory-management modules or specialized update rules. Project page: https://embodiedvision.github.io/lore/",
+    "authors": [
+      "Haolong Li",
+      "Joerg Stueckler"
+    ],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.01640": {
+    "title": "AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video",
+    "abstract": "Dense 3D mapping from agricultural UAV video is difficult due to repetitive crop structure, weak texture, thin vegetation, and wind-driven motion, which can make visual constraints ambiguous or temporally inconsistent. We present AgroMap3D, a reliability-aware framework that uses feed-forward 3D geometry as a local provider and reconciles relative constraints through pose-graph optimization. A dual-rate reliability mechanism evaluates stability on keyframe pairs and a denser temporal stream, down-weighting unreliable pose constraints while retaining vegetation geometry. When available, an uncertain global pose cue provides metric and field-scale context, and the refined poses assemble the local geometry into a dense map. We evaluate on our AgroMap3D dataset, comprising 22 agricultural UAV sequences, and on the public GrapeSLAM dataset using synthetically degraded global pose cues derived from trajectory references. Ablations on the AgroMap3D dataset show that local geometry reduces mean aligned trajectory error relative to the degraded cue, while reliability weighting further reduces mean absolute trajectory error relative to provider confidence alone. Qualitative reconstructions illustrate the effect of pose refinement on dense-map assembly. Further project details and resources are available at https://deepplants.github.io/agromap3d/.",
+    "authors": [
+      "Javed Ahmad",
+      "Shafiq Ahmad",
+      "Dario Amiri",
+      "Fiora Pirri"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.23658": {
+    "title": "Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction",
+    "abstract": "Human perception extends beyond immediate visual observations, enabling us to actively reconstruct a coherent spatial world by integrating current observations with accumulated experiences. Inspired by this constructivist perception theory, we introduce Construct3R for long-sequence 3D reconstruction. Our method reconstructs scenes by progressively building and leveraging an understanding of their spatial structure. Construct3R progressively builds a structured memory atlas by accumulating recognizable spatial memories from local observations. By associating incoming observations with accumulated memories, our method establishes reliable spatial associations across adjacent and revisited subsequences. These associations guide the refinement of global scene geometry and camera poses, while the refined reconstruction continuously updates the memory atlas. Extensive experiments on camera pose estimation, point-cloud reconstruction, and downstream spatial reasoning demonstrate that our system achieves comparable performance to existing baselines, highlighting the effectiveness of constructivist-inspired spatial memory for long-sequence 3D reconstruction and broader spatial understanding tasks.",
+    "authors": [
+      "Jing Gao",
+      "Wei Wang",
+      "Yao Zhao"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2611.39285": {
+    "title": "Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation",
+    "abstract": "Embodied understanding and navigation require persistent spatial memory to identify observed objects and guide actions across changing viewpoints. Learned streaming reconstruction can maintain such memory, but its geometry must be accurate enough for downstream use, and persistent reconstruction errors and irrelevant geometry can disrupt policy decisions. We present Nav3R, which converts streaming scene reconstruction into controlled memory for embodied understanding and navigation. A separate geometric-hint branch conditions causal streaming reconstruction on depth, validity, and confidence; offline hints come from sparse-view priors, while online deployment uses sensor depth directly. Geometrically consistent updates are admitted to a bounded memory that protects goal evidence, a fine-tuned point backbone proposes verified goal clusters, and a gate inserts a cluster into the frozen MTU3D policy only when it is persistent and more confident than the policy's own candidates. On held-out HM3D and 27 external sequences, the six-channel reconstruction front end reduces all six aggregate errors. For Embodied Understanding, pre-registered confirmations on new episodes raise the category-level overlap between designated and observed goal surfaces by 2.66 points on fixed trajectories and by 3.69 points during active exploration. On all 1,000 HM3D ObjectNav-v2 validation episodes, Nav3R raises success at the standard 0.10 m criterion from 65.4% to 69.0% (+3.60 points, 95% CI [+1.71,+5.77]) and SPL by 1.47 points. Current-scene controls remove both gains. Direct accumulation of noise-free simulator depth, a privileged geometric reference, matches Nav3R in navigation (69.4%) but designates more goal surface, so Nav3R attains about half of the reference understanding gain. These results support current-scene geometry as useful memory for embodied understanding and navigation under a frozen policy.",
+    "authors": [
+      "Jiaming Zhao",
+      "Ting Huang",
+      "Qingxiang Liu",
+      "Zeyu Zhang",
+      "Hao Tang"
+    ],
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.08657": {
+    "title": "OVGGT++: Stable KV-Cache Retention for Constant-Cost Streaming Visual Geometry",
+    "abstract": "Reconstructing 3D geometry from streaming video requires continuous inference under bounded resources, yet recent geometric foundation models built on all-to-all attention are confined to short, offline sequences by their quadratic cost. Meanwhile, causal-attention variants accumulate an ever-growing key-value cache that exhausts memory within a few hundred frames. Token-level cache eviction bounds this cost, but as eviction proceeds, the retained history fragments token by token, and the model loses the stable, frame-coherent geometric references on which long-horizon prediction depends. We present OVGGT++, a training-free streaming framework that bounds both memory and compute to a fixed budget regardless of sequence length by coupling two complementary retention mechanisms. Self-Selective Token Caching scores each token by its FFN-residual magnitude and compresses the cache at the token level while remaining fully compatible with FlashAttention. Frame-Coherent Retention Anchor preserves a small set of complete anchor frames, where the earliest frames stay pinned as a stable coordinate core while a few dynamic slots are re-selected for viewpoint coverage as the stream explores, keeping the anchored geometry stable without freezing. To scale beyond bounded scenes to street-level trajectories, a long-horizon optimization backend stitches constant-cost chunk predictions via robust similarity alignment, loop closure, and decoupled seam smoothing. To measure end-to-end inference stability over ultra-long horizons, we contribute BLS-20K, a benchmark evaluating sustained inference within bounded scenes. Across indoor, outdoor, ultra-long, and driving benchmarks, OVGGT++ processes arbitrarily long videos within a constant VRAM envelope while improving reconstruction accuracy over purely token-level eviction at equal total memory.",
+    "authors": [
+      "Si-Yu Lu",
+      "Po-Ting Chen",
+      "Hui-Che Hsu",
+      "Sin-Ye Jhong",
+      "Shang-Lin Li",
+      "Wen-Huang Cheng",
+      "Yung-Yao Chen"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.03732": {
+    "title": "AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT",
+    "abstract": "Feed-forward geometry models reconstruct 3D scenes in a single pass, yet their fixed parameters cannot adapt to the video being processed, allowing scene-specific errors to persist and accumulate over long sequences. Traditional per-scene optimization refines camera poses and scene geometry by enforcing consistency across observed frames, but typically relies on hand-crafted geometric constraints and careful initialization, with substantial iterative computation. We combine pretrained geometric knowledge with scene-specific refinement through AdaVGGT, a self-supervised method for online test-time adaptation. With the VGGT backbone frozen, we jointly optimize lightweight low-rank adaptation (LoRA) parameters in its depth and camera pose heads during inference. Adaptation is supervised directly by the input video through multi-view photometric reprojection and cross-frame depth consistency, requiring no additional offline training, auxiliary datasets, or external optical flow. For long videos, we process overlapping temporal chunks in chronological order, carrying the adapted parameters and optimizer momentum forward from one chunk to the next. Across five real-world and synthetic video benchmarks spanning outdoor, driving, and indoor scenes, AdaVGGT consistently improves camera tracking and depth estimation over the unadapted foundation model. On KITTI Odometry, it reduces VGGT's mean tracking error from 18.09m to 6.15m---a 66% reduction---and outperforms both classical vSLAM baselines and existing test-time optimization methods. These results demonstrate that adapting pretrained geometry models through scene-specific self-supervision improves the accuracy and consistency of video-based 3D reconstruction. Code is available at https://github.com/shaoyaoqw/AdaVGGT.",
+    "authors": [
+      "Yao Shan",
+      "Xingyu Chen",
+      "Yuliang Xiu",
+      "Naiyan Wang"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.24560": {
+    "title": "On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery",
+    "abstract": "Online semantic 3D reconstruction from UAV imagery is vital for time-critical applications, yet existing methods struggle to balance geometric precision, 3D semantic accuracy, and computational efficiency for large-scale UAV images. In this paper, we present On-the-Fly S3D, an online, near real-time framework for open-vocabulary semantic 3D reconstruction from UAV RGB images. Our approach first employs online SfM constraints to align monocular depth predictions into a global unified scale, enabling incremental TSDF fusion for online dense reconstruction. Concurrently, each newly incoming image's 2D semantic score maps derived from an open-vocabulary segmentation model are projected onto the reconstructed 3D geometry. By enforcing depth consistency and local visibility constraints during multi-view semantic fusion, we effectively suppress noise from depth errors and occlusions. Evaluated on three large-scale STPLS3D scenes, our On-the-Fly S3D achieves significantly superior semantic accuracy and higher processing speeds compared to existing online baselines. Project page: https://on-the-fly-s3d.pages.dev/.",
+    "authors": [
+      "Chunyu Dou",
+      "Yifei Yu",
+      "Tengfei Wang",
+      "Zongqian Zhan",
+      "Xin Wang"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.06050": {
+    "title": "Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion",
+    "abstract": "Feed-forward reconstruction models turn ordinary robot images into camera poses and dense geometry, which puts targetless calibration from routine motion within reach. Robots still need camera extrinsics to express these reconstructions in their metric frame, and routine motion yields short segments with independent unknown scales that are often insufficient for calibration on their own. Multi-eye multi-scale hand-eye calibration (MEMS-HEC) pools them in a relative-pose graph. We estimate rotations with a semidefinite relaxation, then translations and scales with an exact convex program, and check optimality at each stage. A rank and null-space test shows which parameters the pooled data determine, and every remaining ambiguity is a rigid shift or an enlargement about a point that the robot motion keeps fixed. Relative to the better single-scale baseline for each dataset and metric, MEMS-HEC reduces mean rotation error by 73% to 78% and mean translation error by 98% in Gazebo, 72% on EuRoC, and 9% on AUTOLab 01. On AUTOLab 01, the rotation SDP certified the global optimum to numerical tolerance. Three of 100 random starts of the local solver converged to strict suboptimal minima of the same objective.",
+    "authors": [
+      "Baoshan Song",
+      "Yuxuan Zhou",
+      "Kiran Singh",
+      "Li-Ta Hsu",
+      "Matthew Giamou"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "categories": [
+      "cs.RO"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.17158": {
+    "title": "Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory",
+    "abstract": "Humans constantly interact with the scene, and their bodies occlude the surfaces they touch. Reconstructing human-scene interaction from monocular video therefore requires scene geometry that is often invisible in the current frame, such as the chair under a seated human. Current video methods carry temporal context in latent states but do not reason explicitly about the geometry between body and scene, so their bodies float above or penetrate the surfaces. Frame-based methods resolve each body against explicit scene geometry, but ignore what earlier frames have shown about both the scene and the human, so they must guess occluded surfaces and produce temporally inconsistent motion. We present Dwell3R, a streaming method that reconstructs humans, scene, camera and contact from a monocular RGB stream with two complementary memories. A scene memory accumulates scene observations over the stream and returns, for any 3D query, the closest scene surface point and its normal, including on surfaces the human currently occludes. A human memory for each tracked human carries pose and contact evidence across frames. At every frame, Dwell3R queries the scene memory at body points to extract exactly what matters for interaction, namely contact and distance to the surface, and combines this with the human memory to correct the pose. We also introduce HSI-Hard, a benchmark of videos with exact geometry and contact annotations, controlled occlusion, truncation, and camera motion. Dwell3R achieves contact F1 scores of 0.417 on HSI-Hard and 0.605 on RICH, 1.8x and 1.9x those of the strongest video baseline, respectively, with better pose and smoother motion. A single RGB stream through Dwell3R gives better pseudo-labels for the EmbodMocap videos than the dataset's own two-camera RGB-D optimisation.",
+    "authors": [
+      "Pradyumna YM",
+      "Yuxuan Xue",
+      "Xianghui Xie",
+      "István Sárándi",
+      "Gerard Pons-Moll"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
+  },
+  "2612.22525": {
+    "title": "EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos",
+    "abstract": "Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning. Egocentric hand reconstruction has largely focused on head-mounted video, while human demonstrations for robotics are increasingly recorded with head and wrist cameras. Head views alone often miss fingers and contact regions due to occlusion or a limited field of view; wrist views provide complementary observations. We present EgoWrist, a framework for reconstructing world-space hand motion and estimating dense hand-object contact from synchronized head and dual-wrist RGB videos. EgoWristSynth provides motion-capture-based synthetic supervision for training, while EgoWristReal provides bare-hand recordings with multiview-fitted annotations for evaluation. Our Multi-View Hand Transformer (MVHT) adapts a pretrained single-view prior to fuse information from a variable number of head, wrist, or external views for framewise pose estimation. A contact head predicts dense contact from these features. We initialize camera trajectories with a feed-forward 3D transformer and use image observations and wrist-camera attachment constraints to refine world-space hand motion. On EgoWristReal, our full pipeline achieves the lowest hand-motion errors among the evaluated pipelines and the highest contact F1 and AP under the reported protocols. In conventional multiview settings, MVHT outperforms baselines on ARCTIC, HO3D, and OakInk.",
+    "authors": [
+      "Naru Suzuki",
+      "Takehiko Ohkawa",
+      "Satoshi Ikehata",
+      "Yoichi Sato",
+      "Shuhei Kurita"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-19"
   }
 }

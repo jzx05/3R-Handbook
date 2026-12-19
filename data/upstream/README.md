@@ -7,9 +7,12 @@
 - Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency, *Sensors 2026*. [[Paper](https://www.mdpi.com/1424-8220/26/23/7450)] 
 - Agentic Geometric Perception, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.06322)] 
 - E3D-Bench: A Benchmark for End-to-End 3D Geometric Foundation Models, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2506.01933)] [[Code](https://github.com/VITA-Group/E3D-Bench)] [[Website](https://e3dbench.github.io/)]
+- IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.40685)]
+- (Degrade3D) Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.02105)]
+- (Memo3R) Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04706)]
 
 
-## 3D Geometric Foundation Models (3R)
+## 3D Geometric Foundation Models (3DFM)
 
 - DUSt3R: Geometric 3D Vision Made Easy, *CVPR 2024*. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_DUSt3R_Geometric_3D_Vision_Made_Easy_CVPR_2024_paper.pdf)] [[Code](https://github.com/naver/dust3r)] [[Website](https://dust3r.europe.naverlabs.com/)]
 - Monst3r: A simple approach for estimating geometry in the presence of motion, *ICLR 2025*. [[Paper](https://arxiv.org/pdf/2410.03825)] [[Code](https://github.com/Junyi42/monst3r)] [[Website](https://monst3r-project.github.io/)]
@@ -82,15 +85,31 @@
 - VGGT-µ: Lightweight Relative Pose Regression at Scale, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.36151)] [[Website](https://www.davnords.com/vggt-mu)] [[Code](https://github.com/davnords/vggt-mu)]
 - Reconsolidatable Streaming 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.36099)] [[Website](https://technology.robbyant.com/lingbot-map-v2)] [[Code](https://github.com/robbyant/lingbot-map-v2)]
 - Entity3R: An End-to-End Entity-Aware Geometric Foundation Model, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.35909)] [[Website](https://liujf1226.github.io/Entity3R/)] [[Code](https://github.com/LiuJF1226/Entity3R)]
+- LoopVGGT: Training-Free Looped Vision Geometry Transformers, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.38227)] [[Code](https://github.com/Visionary-Laboratory/LoopVGGT)]
+- (BootCon) Bootstrap Once, Then Update Conservatively: Simplifying State-based Online 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39108)]
 - Active Vision Transformers, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39952)] [[Website](https://www.shinjeongkim.com/avit/)] [[Code](https://github.com/nmjfry/active-vision-transformers)]
 - FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39478)] 
+- Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction, *NeurIPS 2026*. [[Paper](https://arxiv.org/pdf/2611.41905)] [[Website](https://ethz-vlg.github.io/scaffold3d)]
 - Stereo Geometry Transformer, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.01501)] [[Website](https://tomtomtommi.github.io/SGT)] [[Code](https://github.com/TomTomTommi/SGT)]
+- (Uni3D) Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.02440)] [[Website](https://uni3d-proj.github.io/)]
 - GRACE: Generalizable Reconstruction Across Cameras and Environments, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.03061)] [[Website](https://antigravity-tech.github.io/GRACE/)]
+- PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.03790)] [[Code](https://github.com/YijingGuo-June/PVGT)]
 - TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04347)] [[Website](https://aim-uofa.github.io/TTT-Drive/)] [[Code](https://github.com/aim-uofa/TTT-Drive)]
 - LoP3R: Long Sequence Panoramic 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04356)] [[Website](https://cvlab-kaist.github.io/LoP3R/)] [[Code](https://github.com/cvlab-kaist/LoP3R)]
+- MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.05940)] [[Code](https://github.com/DDsacu/MosaicAttention)]
+- Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data, *AAAI 2027*. [[Paper](https://arxiv.org/pdf/2612.06591)]
+- LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.07129)]
 - LoopViM: Looped Visual Memory Transformer, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.11715)] [[Website](https://rover-xingyu.github.io/LoopViM/)] [[Code](https://github.com/Inception3D/LoopViM)]
 - Structure-from-Motion by Looping a Feedforward Transformer, *arXiv 2026*. [[Paper](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf)] [[Website](https://facebookresearch.github.io/loopmap/)] [[Code](https://github.com/facebookresearch/loopmap)]
+- TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.12180)] [[Website](https://sgethan.github.io/research/tap3r)] [[Code](https://github.com/SGEthan/tap3r)]
+- (LoFT) Looped Foundation Transformer for Video Geometry, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.12494)] [[Website](https://horizonrobotics.github.io/robot_lab/loft)] [[Code](https://github.com/HorizonRobotics/LoFT)]
+- ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.14391)] [[Website](https://asap3r.github.io)]
 - Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.18840)] [[Website](https://dash3r-vo.github.io/)]
+- VGGM-Nexus: Unified Visual Geometry-Grounded Model, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.22103)] [[Website](https://sailor-z.github.io/vggm-nexus)]
+- GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.22227)]
+- GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.22925)] [[Website](https://gen-map.github.io/)]
+- SSUP3R: Geometric 3D Vision That Surpasses Its Supervision, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.27153)]
+- OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.27228)] [[Website](https://open-vgl.github.io/)]
 - MoM: Metric World Mapping on Maps, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.28885)] [[Website](https://nianticspatial.github.io/mom/)]
 
 ## 3DFM-SLAM
@@ -134,7 +153,13 @@ A method with several inference modes is listed under the class of its main conf
 - ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.34480)] [[Website](https://h0xg.github.io/ProManO/)]
 - S3: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.35174)]
 - VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.04142)] [[Website](https://rcl-robotics.github.io/VIStream/)]
+- WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.14306)] [[Code](https://github.com/Hyunho111/WOLF)]
+- (SAGE-Map) Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.17922)] [[Website](https://ori-drs.github.io/SAGE-Map)]
+- Edge-based Pose Optimization for 3D Foundation Models Revisited, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.18375)] [[Code](https://github.com/mattiadurso/EPO)]
+- VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization, *ACCV, 2026*. [[Paper](https://arxiv.org/pdf/2612.19402)]
 - CROSS 2: Multi-Session Mapping with Change-Robust Relocalization, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.23926)]
+- On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.24560)] [[Website](https://on-the-fly-s3d.pages.dev/)]
+- WildSLAM: Toward SLAM in the Wild by Grounding 3D Foundation Priors, *arXiv, 2026*. [[Paper](https://github.com/Minagami-Yuki/WildSLAM/blob/main/dist/assets/paper.pdf)] [[Website](https://minagami-yuki.github.io/WildSLAM/)]
 
 ### Class B: 3DFM-Driven Local Geometry
 
@@ -143,7 +168,7 @@ A method with several inference modes is listed under the class of its main conf
 - MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors, *CVPR 2025*. [[Paper](https://arxiv.org/pdf/2412.12392)] [[Website](https://edexheim.github.io/mast3r-slam/)] [[Code](https://github.com/rmurai0610/MASt3R-SLAM)]
 - VGGT-SLAM: Dense RGB SLAM Optimized on the SL(4) Manifold, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2505.12549)] [[Code](https://github.com/MIT-SPARK/VGGT-SLAM)]
 - Outdoor Monocular SLAM with Global Scale-Consistent 3D Gaussian Pointmaps, *ICCV 2025*. [[Paper](https://arxiv.org/pdf/2507.03737)] [[Website](https://3dagentworld.github.io/S3PO-GS/)] [[Code](https://github.com/3DAgentWorld/S3PO-GS)]
-- VGGT-Long: Chunk it, Loop it, Align it – Pushing VGGT’s Limits on Kilometer-scale Long RGB Sequences, *ICRA, 2025*. [[Paper](https://arxiv.org/pdf/2507.16443)] [[Code](https://github.com/DengKaiCQ/VGGT-Long)]
+- VGGT-Long: Chunk it, Loop it, Align it – Pushing VGGT’s Limits on Kilometer-scale Long RGB Sequences, *ICRA, 2026*. [[Paper](https://arxiv.org/pdf/2507.16443)] [[Code](https://github.com/DengKaiCQ/VGGT-Long)]
 - ViSTA-SLAM: Visual SLAM with Symmetric Two-view Association, *3DV, 2026*. [[Paper](https://arxiv.org/pdf/2509.01584)] [[Code](https://github.com/zhangganlin/vista-slam)]
 - MASt3R-Fusion: Integrating Feed-Forward Visual Model with IMU, GNSS for High-Functionality SLAM, *arXiv, 2025*. [[Paper](https://arxiv.org/pdf/2509.20757)] [[Code](https://github.com/GREAT-WHU/MASt3R-Fusion)]
 - GRS-SLAM3R: Real-Time Dense SLAM with Gated Recurrent State, *ICRA, 2026*. [[Paper](https://arxiv.org/pdf/2509.23737)]
@@ -204,8 +229,14 @@ A method with several inference modes is listed under the class of its main conf
 - StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.36203)] [[Website](https://stereohand.github.io/)]
 - VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.41137)] [[Code](https://github.com/ruixu15/vggt-long-plus-plus)] [[Website](https://ruixu15.github.io/vggt-long-plus-plus/)]
 - KV-SLAM: Real-Time SLAM via Flexible KV Caching, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.00050)] [[Website](https://booksource1.github.io/kv-slam/)]
+- AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video, *WACV, 2027*. [[Paper](https://arxiv.org/pdf/2612.01640)] [[Website](https://deepplants.github.io/agromap3d/)]
+- AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.03732)] [[Website](https://shaoyaoqw.github.io/AdaVGGT)] [[Code](https://github.com/shaoyaoqw/AdaVGGT)]
+- EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.06921)] [[Code](https://github.com/dtc111111/EventGS-SLAM)]
+- (BIRD) Position Matters in the Overlap: Analyzing Chunk Alignment for Long RGB Sequences, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.10353)]
 - SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM, *AAAI, 2027*. [[Paper](https://arxiv.org/pdf/2612.14392)] [[Code](https://github.com/cjchoe-kr/SCALE)]
+- Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.23658)]
 - Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.25705)]
+- MoM: Metric World Mapping on Maps, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.28885)] [[Website](https://nianticspatial.github.io/mom/)]
 
 ### Class C: 3DFM-Maintained Spatial State
 
@@ -227,6 +258,8 @@ A method with several inference modes is listed under the class of its main conf
 - AnchorVO: Real-Time Metric-Scale Feed-Forward Visual Localization with Anchored Spatial Memory, *arXiv, 2026*. [[Paper](https://corl2026-memory.github.io/papers/044.pdf)]
 - Stable3R: Streaming 3D Reconstruction with Stable Geometric References, *NeurIPS, 2026*. [[Paper](https://arxiv.org/pdf/2611.41722)] [[Code](https://github.com/venite-xjc/Stable3R)]
 - SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.05911)] [[Code](https://github.com/PKU-VCL-3DV/SLAM3R-V2)]
+- OVGGT++: Stable KV-Cache Retention for Constant-Cost Streaming Visual Geometry, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.08657)]
+- LORE: Streaming 3D Reconstruction with Local Recurrent Memory, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.26849)] [[Website](https://embodiedvision.github.io/lore/)]
 
 ## 3DFM-Based Modules for SLAM
 
@@ -242,6 +275,7 @@ Standalone components rather than complete SLAM systems. A system that calls a 3
 ### Calibration
 
 - Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2509.08813)]
+- (MEMS-HEC) Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.06050)]
 
 ## Downstream Tasks
 
@@ -250,3 +284,6 @@ Standalone components rather than complete SLAM systems. A system that calls a 3
 - Drone-Based Indoor Mapping for Augmented Indoor 3D Modeling Using Neural Simultaneous Localization And Mapping (SLAM), *IEEE International Conference on Consumer Electronics (ICCE) 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11449734/)]
 - PixelLoop: Shortcut Topological Navigation with Pixel-Level Loops, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777447)]
 - GravHMR: Coupling SLAM and Human Mesh Recovery in a Shared Gravity Frame, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.29614)] [[Code](https://github.com/jhl25-pixel/gravhmr)] [[Website](https://jhl25-pixel.github.io/gravhmr/)]
+- Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.39285)] [[Website](https://aigeeksgroup.github.io/Nav3R)] [[Code](https://github.com/AIGeeksGroup/Nav3R)]
+- Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.17158)] [[Website](https://pradyumnaym.github.io/dwell3r)]
+- EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.22525)] [[Website](https://narusuzuki.github.io/projects/egowrist/)]

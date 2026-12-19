@@ -4,31 +4,35 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**206 篇** · **6 个分类** · 最近同步：2026-12-18 16:20 UTC
+**242 篇** · **6 个分类** · 最近同步：2026-12-19 08:00 UTC
 
 ## 分类
 
 | 分类 | 数量 | 入口 |
 |---|---:|---|
-| Survey and Benchmarks Paper | 5 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
-| 3D Geometric Foundation Models (3R) | 81 | [3r](3r.md) |
-| 3DFM-SLAM | 109 | [3dfm-slam](3dfm-slam.md) |
-| 3DFM-Based Modules for SLAM | 5 | [3dfm-based-modules-for-slam](3dfm-based-modules-for-slam.md) |
-| Downstream Tasks | 5 | [downstream](downstream.md) |
+| Survey and Benchmarks Paper | 8 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
+| 3D Geometric Foundation Models (3DFM) | 97 | [3d-geometric-foundation-models-3dfm](3d-geometric-foundation-models-3dfm.md) |
+| 3DFM-SLAM | 122 | [3dfm-slam](3dfm-slam.md) |
+| 3DFM-Based Modules for SLAM | 6 | [3dfm-based-modules-for-slam](3dfm-based-modules-for-slam.md) |
+| Downstream Tasks | 8 | [downstream](downstream.md) |
 | SLAM | 1 | [slam](slam.md) |
 
 - [已移除条目](removed.md)（2 篇）
 
 ## 最近新增
 
-- [V-DPM: 4D Video Reconstruction with Dynamic Point Maps](https://arxiv.org/pdf/2601.09499) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [MoM: Metric World Mapping on Maps](https://arxiv.org/pdf/2612.28885) — *arXiv 2026* · 3D Geometric Foundation Models (3R)
-- [(2DGS-SLAM) Globally Consistent RGB-D SLAM with 2D Gaussian Splatting](https://arxiv.org/pdf/2506.00970) — *T-RO, 2026* · 3DFM-SLAM
-- [VIDAR: Visual-Inertial Dense Alignment and Reconstruction via a Geometric Foundation Model](https://arxiv.org/pdf/2607.17171) — *arXiv, 2026* · 3DFM-SLAM
-- [GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM](https://arxiv.org/pdf/2611.32335) — *arXiv, 2026* · 3DFM-SLAM
-- [VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges](https://arxiv.org/pdf/2610.06594) — *ACCV, 2026* · 3DFM-SLAM
-- [StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos](https://arxiv.org/pdf/2611.36203) — *arXiv, 2026* · 3DFM-SLAM
-- [HorizonStream: Long-Horizon Attention for Streaming 3D Reconstruction](https://arxiv.org/pdf/2605.23889) — *arXiv, 2026* · 3DFM-SLAM
-- [(LinearVGGT) Linear-Time Online Visual Geometry Transformer with Hybrid Architecture](https://arxiv.org/pdf/2611.33650) — *arXiv, 2026* · 3DFM-SLAM
-- [(LingBot-Map 2.0) Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/pdf/2611.36099) — *arXiv 2026* · 3DFM-SLAM
-- [Stable3R: Streaming 3D Reconstruction with Stable Geometric References](https://arxiv.org/pdf/2611.41722) — *NeurIPS, 2026* · 3DFM-SLAM
+- [IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine](https://arxiv.org/pdf/2611.40685) — *arXiv 2026* · Survey and Benchmarks Paper
+- [(Degrade3D) Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models](https://arxiv.org/pdf/2612.02105) — *arXiv 2026* · Survey and Benchmarks Paper
+- [(Memo3R) Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction](https://arxiv.org/pdf/2612.04706) — *arXiv 2026* · Survey and Benchmarks Paper
+- [LoopVGGT: Training-Free Looped Vision Geometry Transformers](https://arxiv.org/pdf/2611.38227) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [(BootCon) Bootstrap Once, Then Update Conservatively: Simplifying State-based Online 3D Reconstruction](https://arxiv.org/pdf/2611.39108) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction](https://arxiv.org/pdf/2611.41905) — *NeurIPS 2026* · 3D Geometric Foundation Models (3DFM)
+- [(Uni3D) Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning](https://arxiv.org/pdf/2612.02440) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.03790) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers](https://arxiv.org/pdf/2612.05940) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data](https://arxiv.org/pdf/2612.06591) — *AAAI 2027* · 3D Geometric Foundation Models (3DFM)
+- [LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision](https://arxiv.org/pdf/2612.07129) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction](https://arxiv.org/pdf/2612.12180) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [(LoFT) Looped Foundation Transformer for Video Geometry](https://arxiv.org/pdf/2612.12494) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models](https://arxiv.org/pdf/2612.14391) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [VGGM-Nexus: Unified Visual Geometry-Grounded Model](https://arxiv.org/pdf/2612.22103) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
