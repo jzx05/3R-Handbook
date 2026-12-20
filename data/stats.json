@@ -6,9 +6,9 @@
     "removed": 2,
     "manual": 1,
     "by_year": {
-      "2024": 6,
-      "2025": 52,
-      "2026": 181,
+      "2024": 5,
+      "2025": 34,
+      "2026": 200,
       "2027": 3
     },
     "by_section": {
@@ -54,6 +54,6 @@
   ],
   "source": {
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
-    "commit": "f7e515b520e3"
+    "commit": "a6484a77c1bf"
   }
 }

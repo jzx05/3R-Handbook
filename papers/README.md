@@ -4,7 +4,7 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**242 篇** · **6 个分类** · 最近同步：2026-12-19 08:00 UTC
+**242 篇** · **6 个分类** · 最近同步：2026-12-20 18:32 UTC
 
 ## 分类
 
@@ -31,8 +31,3 @@
 - [PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.03790) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
 - [MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers](https://arxiv.org/pdf/2612.05940) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
 - [Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data](https://arxiv.org/pdf/2612.06591) — *AAAI 2027* · 3D Geometric Foundation Models (3DFM)
-- [LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision](https://arxiv.org/pdf/2612.07129) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction](https://arxiv.org/pdf/2612.12180) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [(LoFT) Looped Foundation Transformer for Video Geometry](https://arxiv.org/pdf/2612.12494) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models](https://arxiv.org/pdf/2612.14391) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [VGGM-Nexus: Unified Visual Geometry-Grounded Model](https://arxiv.org/pdf/2612.22103) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)

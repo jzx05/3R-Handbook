@@ -6,26 +6,33 @@
 
 | 会议 / 期刊 | 论文数 | 占比 |
 |---|---:|---:|
-| arXiv | 158 | 65.3% |
-| CVPR | 24 | 9.9% |
-| ECCV | 7 | 2.9% |
-| IROS | 7 | 2.9% |
-| ICRA | 7 | 2.9% |
-| RAL | 6 | 2.5% |
-| ICLR | 5 | 2.1% |
-| ICCV | 4 | 1.7% |
-| NeurIPS | 4 | 1.7% |
-| 3DV | 3 | 1.2% |
+| arXiv | 118 | 48.8% |
+| CVPR | 30 | 12.4% |
+| ECCV | 14 | 5.8% |
+| ICLR | 11 | 4.5% |
+| ICRA | 9 | 3.7% |
+| NeurIPS | 8 | 3.3% |
+| IROS | 8 | 3.3% |
+| RAL | 8 | 3.3% |
+| 3DV | 5 | 2.1% |
+| ICCV | 3 | 1.2% |
 | AAAI | 3 | 1.2% |
+| ACCV | 3 | 1.2% |
+| CVPRw | 2 | 0.8% |
+| SIGGRAPH Asia | 2 | 0.8% |
 | RSS | 2 | 0.8% |
-| ACCV | 2 | 0.8% |
+| CoRL | 2 | 0.8% |
+| Computer Graphics Forum | 1 | 0.4% |
 | Sensors | 1 | 0.4% |
 | CVPR Findings | 1 | 0.4% |
 | ECCVw | 1 | 0.4% |
 | T-RO | 1 | 0.4% |
 | ISPRS International Journal of Geo-Information | 1 | 0.4% |
+| ISPRS Journal of Photogrammetry and Remote Sensing | 1 | 0.4% |
 | IROSw | 1 | 0.4% |
+| ICML | 1 | 0.4% |
+| ICIP | 1 | 0.4% |
 | ACM MM | 1 | 0.4% |
-| CoRL | 1 | 0.4% |
 | WACV | 1 | 0.4% |
+| CoRLw | 1 | 0.4% |
 | IEEE International Conference on Consumer Electronics (ICCE) | 1 | 0.4% |

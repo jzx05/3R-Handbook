@@ -1,12 +1,12 @@
 {
-  "etag": "\"2327730dae00a7eaa54e0d4b09849b882a2f0704be13250ec9578fccdeb1ee0e\"",
+  "etag": "\"10fb86e985f778c197d5502cf05ebd1f75fe4450d9f17847992f69a8f4684cd7\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "d6fdd482f00d0527a8afaba702d890e1517f6dda0d0e2337c20100dadea9ce4e",
-  "fetched_at": "2026-12-19T08:00:08Z",
+  "sha256": "8b5c9ee9f7cd516511cca086383732ad2679b4efc1f5586f146c8b7c270ea908",
+  "fetched_at": "2026-12-20T18:32:39Z",
   "commit": {
-    "sha": "f7e515b520e3",
-    "date": "2026-12-19T03:50:25Z",
-    "message": "Update README.md"
+    "sha": "a6484a77c1bf",
+    "date": "2026-12-20T16:31:40Z",
+    "message": "Update venues and years of 42 entries"
   }
 }

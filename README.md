@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **242** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-19 08:00 UTC**
+> **242** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-20 18:32 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[f7e515b520e3](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/f7e515b520e3) · 2024 年 6 篇 · 2025 年 52 篇 · 2026 年 181 篇 · 2027 年 3 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[a6484a77c1bf](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/a6484a77c1bf) · 2024 年 5 篇 · 2025 年 34 篇 · 2026 年 200 篇 · 2027 年 3 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航

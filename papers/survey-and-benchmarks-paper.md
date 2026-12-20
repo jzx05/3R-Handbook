@@ -10,11 +10,11 @@
 |---:|---|---|---:|---|
 | 1 | [(Degrade3D) Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models](https://arxiv.org/pdf/2612.02105) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2612.02105) |
 | 2 | [(Memo3R) Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction](https://arxiv.org/pdf/2612.04706) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2612.04706) |
-| 3 | [Agentic Geometric Perception](https://arxiv.org/pdf/2612.06322) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2612.06322) |
-| 4 | [Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective](https://arxiv.org/pdf/2604.14025) | arXiv 2026 | 2026 | [Project](https://github.com/ziplab/Awesome-Feed-Forward-3D) |
-| 5 | [IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine](https://arxiv.org/pdf/2611.40685) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2611.40685) |
-| 6 | [Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency](https://www.mdpi.com/1424-8220/26/23/7450) | Sensors 2026 | 2026 | [PDF](https://www.mdpi.com/1424-8220/26/23/7450) |
-| 7 | [Advances in Feed-Forward 3D Reconstruction and View Synthesis: A Survey](https://arxiv.org/pdf/2507.14501) | arXiv 2025 | 2025 | [Project](https://fnzhan.com/projects/Feed-Forward-3D/) |
+| 3 | [Advances in Feed-Forward 3D Reconstruction and View Synthesis: A Survey](https://arxiv.org/pdf/2507.14501) | Computer Graphics Forum 2026 | 2026 | [Project](https://fnzhan.com/projects/Feed-Forward-3D/) |
+| 4 | [Agentic Geometric Perception](https://arxiv.org/pdf/2612.06322) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2612.06322) |
+| 5 | [Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective](https://arxiv.org/pdf/2604.14025) | arXiv 2026 | 2026 | [Project](https://github.com/ziplab/Awesome-Feed-Forward-3D) |
+| 6 | [IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine](https://arxiv.org/pdf/2611.40685) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2611.40685) |
+| 7 | [Long-Video 3D Reconstruction with Geometric Foundation Models: Streaming Inference, Memory Mechanisms, and Global Consistency](https://www.mdpi.com/1424-8220/26/23/7450) | Sensors 2026 | 2026 | [PDF](https://www.mdpi.com/1424-8220/26/23/7450) |
 | 8 | [E3D-Bench: A Benchmark for End-to-End 3D Geometric Foundation Models](https://arxiv.org/pdf/2506.01933) | arXiv 2025 | 2025 | [Code](https://github.com/VITA-Group/E3D-Bench) · [Project](https://e3dbench.github.io/) |
 
 > 条目由 [scripts/sync_upstream.py](../scripts/sync_upstream.py) 从上游 README 解析生成；标题、会议与链接以原论文/项目页为准。
