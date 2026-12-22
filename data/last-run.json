@@ -1,91 +1,50 @@
 {
-  "date": "2026-12-20",
-  "sync_time": "2026-12-20T18:32:39Z",
+  "date": "2026-12-22",
+  "sync_time": "2026-12-22T15:56:07Z",
   "mode": "incremental",
   "source": {
     "id": "all-3r-slam",
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "8b5c9ee9f7cd516511cca086383732ad2679b4efc1f5586f146c8b7c270ea908",
+    "readme_sha256": "f99ee3355c8a011c05e9c8f50c8113c66e53fcbad57241ebb76075f4314f0098",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "a6484a77c1bf",
-      "date": "2026-12-20T16:31:40Z",
-      "message": "Update venues and years of 42 entries"
+      "sha": "846bbcc04154",
+      "date": "2026-12-22T14:49:54Z",
+      "message": "Added RewriteSLAM from arXiv 2026"
     },
     "mode": "network"
   },
-  "created": [],
-  "updated": [
-    "p-37cc010de6",
-    "p-46712f19d3",
-    "p-fd125ed9e7",
-    "p-154008e0b1",
-    "p-06b8af1d7b",
-    "p-391224ee1d",
-    "p-3d556cad7b",
-    "p-e3d78660a3",
-    "p-e4d8892593",
-    "p-224d15cefe",
-    "p-f1b1cf7081",
-    "p-4dbfe42711",
-    "p-0e03d3821b",
-    "p-b021bb7b0e",
-    "p-3429581461",
-    "p-9000b582d4",
-    "p-5f765bfe03",
-    "p-0025e119ee",
-    "p-962f53048d",
-    "p-c5099014e4",
-    "p-85f2ebe85b",
-    "p-37b2812b55",
-    "p-16c31a9716",
-    "p-92ce477e2c",
-    "p-9d8c2311ba",
-    "p-65377eff3a",
-    "p-cea519168e",
-    "p-21774e33ad",
-    "p-548be40699",
-    "p-c40897f586",
-    "p-3fd9d4391c",
-    "p-9eb54be41d",
-    "p-a702f640a7",
-    "p-7a73cc6cc1",
-    "p-372a6bf6a5",
-    "p-e763a755fd",
-    "p-c45097295a",
-    "p-14b8c2bb78",
-    "p-b38248faac",
-    "p-8bc23b91c7",
-    "p-3cab4c6577",
-    "p-8cd8cec249"
+  "created": [
+    "p-ae764bef28"
   ],
+  "updated": [],
   "removed": [],
   "counts": {
-    "total": 244,
-    "active": 242,
+    "total": 245,
+    "active": 243,
     "removed": 2,
     "manual": 1,
     "by_year": {
       "2024": 5,
       "2025": 34,
-      "2026": 200,
+      "2026": 201,
       "2027": 3
     },
     "by_section": {
       "Survey and Benchmarks Paper": 8,
       "3D Geometric Foundation Models (3DFM)": 97,
-      "3DFM-SLAM": 122,
+      "3DFM-SLAM": 123,
       "3DFM-Based Modules for SLAM": 6,
       "Downstream Tasks": 8,
       "SLAM": 1
     }
   },
   "enrichment": {
-    "enriched": 0,
+    "enriched": 1,
     "pending": 0,
     "failed_batches": 0,
-    "cached_ids": 220
+    "cached_ids": 221
   }
 }

@@ -5,12 +5,12 @@
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "8b5c9ee9f7cd516511cca086383732ad2679b4efc1f5586f146c8b7c270ea908",
+    "readme_sha256": "f99ee3355c8a011c05e9c8f50c8113c66e53fcbad57241ebb76075f4314f0098",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "a6484a77c1bf",
-      "date": "2026-12-20T16:31:40Z",
-      "message": "Update venues and years of 42 entries"
+      "sha": "846bbcc04154",
+      "date": "2026-12-22T14:49:54Z",
+      "message": "Added RewriteSLAM from arXiv 2026"
     },
     "mode": "network"
   },
@@ -31,7 +31,7 @@
       "name": "3DFM-SLAM",
       "slug": "3dfm-slam",
       "order": 2,
-      "count": 122
+      "count": 123
     },
     {
       "name": "3DFM-Based Modules for SLAM",
@@ -53,20 +53,20 @@
     }
   ],
   "counts": {
-    "total": 244,
-    "active": 242,
+    "total": 245,
+    "active": 243,
     "removed": 2,
     "manual": 1,
     "by_year": {
       "2024": 5,
       "2025": 34,
-      "2026": 200,
+      "2026": 201,
       "2027": 3
     },
     "by_section": {
       "Survey and Benchmarks Paper": 8,
       "3D Geometric Foundation Models (3DFM)": 97,
-      "3DFM-SLAM": 122,
+      "3DFM-SLAM": 123,
       "3DFM-Based Modules for SLAM": 6,
       "Downstream Tasks": 8,
       "SLAM": 1
@@ -7655,6 +7655,43 @@
       "enriched_at": "2026-12-19"
     },
     {
+      "id": "p-ae764bef28",
+      "title": "RewriteSLAM: Rewriting Visual Memory for a Changing World",
+      "venue": "arXiv, 2026",
+      "year": 2026,
+      "section": "3DFM-SLAM",
+      "slug": "3dfm-slam",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.34614"
+      },
+      "arxiv_id": "2612.34614",
+      "order": 227,
+      "first_seen": "2026-12-22",
+      "status": "active",
+      "manual": false,
+      "also_in": [],
+      "arxiv_title": "RewriteSLAM: Rewriting Visual Memory for a Changing World",
+      "authors": [
+        "Chang Sun",
+        "Yijun Yuan",
+        "Zhijian Fang",
+        "Weibang Wang",
+        "Weicheng Zheng",
+        "Junhao Huang",
+        "Minghui Qin",
+        "Yicheng Yao",
+        "Hang Zhao"
+      ],
+      "abstract": "When the world changes, sparse new observations reveal outdated geometry but cover only part of the previously mapped scene. Existing SLAM systems may retain obsolete geometry or discard valid structure when updating the map. We introduce RewriteSLAM, a visual SLAM framework that maintains a compact, evolving map by rewriting historical visual memory in place. Rather than accumulating redundant keyframes, it updates stored view features from new observations and relative poses while keeping the image encoder and SLAM backbone frozen. The rewritten memory continuously supports localization and mapping without revisiting historical viewpoints. RewriteSLAM updates both new foreground and exposed background from sparse observations, and outperforms full keyframe accumulation in changed-region reconstruction and revisit relocalization with fewer views and lower memory.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "enrichment": "ok",
+      "enriched_at": "2026-12-22"
+    },
+    {
       "id": "p-8bc23b91c7",
       "title": "Multi-modal Loop Closure Detection with Foundation Models in Severely Unstructured Environments",
       "venue": "ICRA 2026",
@@ -7665,7 +7702,7 @@
         "paper": "https://arxiv.org/pdf/2511.05404"
       },
       "arxiv_id": "2511.05404",
-      "order": 227,
+      "order": 228,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -7697,7 +7734,7 @@
         "paper": "https://arxiv.org/pdf/2602.19735"
       },
       "arxiv_id": "2602.19735",
-      "order": 228,
+      "order": 229,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -7733,7 +7770,7 @@
         "code": "https://github.com/dtc111111/UniPR-3D"
       },
       "arxiv_id": "2512.21078",
-      "order": 229,
+      "order": 230,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -7769,7 +7806,7 @@
         "code": "https://github.com/dtc111111/Reloc-VGGT"
       },
       "arxiv_id": "2512.21883",
-      "order": 230,
+      "order": 231,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -7806,7 +7843,7 @@
         "paper": "https://arxiv.org/pdf/2509.08813"
       },
       "arxiv_id": "2509.08813",
-      "order": 231,
+      "order": 232,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -7836,7 +7873,7 @@
         "paper": "https://arxiv.org/pdf/2612.06050"
       },
       "arxiv_id": "2612.06050",
-      "order": 232,
+      "order": 233,
       "first_seen": "2026-12-19",
       "status": "active",
       "manual": false,
@@ -7870,7 +7907,7 @@
         "code": "https://github.com/manycore-research/SpatialLM"
       },
       "arxiv_id": "2506.07491",
-      "order": 233,
+      "order": 234,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -7907,7 +7944,7 @@
         "code": "https://github.com/IMNearth/Spatial-X"
       },
       "arxiv_id": "2603.26837",
-      "order": 234,
+      "order": 235,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -7942,7 +7979,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11449734/"
       },
       "arxiv_id": "",
-      "order": 235,
+      "order": 236,
       "first_seen": "2026-11-06",
       "status": "active",
       "manual": false,
@@ -7960,7 +7997,7 @@
         "paper": "https://ieeexplore.ieee.org/abstract/document/11777447"
       },
       "arxiv_id": "",
-      "order": 236,
+      "order": 237,
       "first_seen": "2026-11-30",
       "status": "active",
       "manual": false,
@@ -7980,7 +8017,7 @@
         "website": "https://jhl25-pixel.github.io/gravhmr/"
       },
       "arxiv_id": "2611.29614",
-      "order": 237,
+      "order": 238,
       "first_seen": "2026-11-24",
       "status": "active",
       "manual": false,
@@ -8017,7 +8054,7 @@
         "code": "https://github.com/AIGeeksGroup/Nav3R"
       },
       "arxiv_id": "2611.39285",
-      "order": 238,
+      "order": 239,
       "first_seen": "2026-12-19",
       "status": "active",
       "manual": false,
@@ -8050,7 +8087,7 @@
         "website": "https://pradyumnaym.github.io/dwell3r"
       },
       "arxiv_id": "2612.17158",
-      "order": 239,
+      "order": 240,
       "first_seen": "2026-12-19",
       "status": "active",
       "manual": false,
@@ -8083,7 +8120,7 @@
         "website": "https://narusuzuki.github.io/projects/egowrist/"
       },
       "arxiv_id": "2612.22525",
-      "order": 240,
+      "order": 241,
       "first_seen": "2026-12-19",
       "status": "active",
       "manual": false,

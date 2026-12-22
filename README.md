@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **242** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-20 18:32 UTC**
+> **243** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-22 15:56 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[a6484a77c1bf](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/a6484a77c1bf) · 2024 年 5 篇 · 2025 年 34 篇 · 2026 年 200 篇 · 2027 年 3 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[846bbcc04154](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/846bbcc04154) · 2024 年 5 篇 · 2025 年 34 篇 · 2026 年 201 篇 · 2027 年 3 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -47,7 +47,7 @@
 |---|---:|---|
 | Survey and Benchmarks Paper | 8 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3DFM) | 97 | [3d-geometric-foundation-models-3dfm](papers/3d-geometric-foundation-models-3dfm.md) |
-| 3DFM-SLAM | 122 | [3dfm-slam](papers/3dfm-slam.md) |
+| 3DFM-SLAM | 123 | [3dfm-slam](papers/3dfm-slam.md) |
 | 3DFM-Based Modules for SLAM | 6 | [3dfm-based-modules-for-slam](papers/3dfm-based-modules-for-slam.md) |
 | Downstream Tasks | 8 | [downstream](papers/downstream.md) |
 | SLAM | 1 | [slam](papers/slam.md) |
@@ -57,14 +57,7 @@
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine](https://arxiv.org/pdf/2611.40685) — *arXiv 2026* · Survey and Benchmarks Paper
-- [(Degrade3D) Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models](https://arxiv.org/pdf/2612.02105) — *arXiv 2026* · Survey and Benchmarks Paper
-- [(Memo3R) Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction](https://arxiv.org/pdf/2612.04706) — *arXiv 2026* · Survey and Benchmarks Paper
-- [LoopVGGT: Training-Free Looped Vision Geometry Transformers](https://arxiv.org/pdf/2611.38227) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [(BootCon) Bootstrap Once, Then Update Conservatively: Simplifying State-based Online 3D Reconstruction](https://arxiv.org/pdf/2611.39108) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction](https://arxiv.org/pdf/2611.41905) — *NeurIPS 2026* · 3D Geometric Foundation Models (3DFM)
-- [(Uni3D) Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning](https://arxiv.org/pdf/2612.02440) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.03790) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [RewriteSLAM: Rewriting Visual Memory for a Changing World](https://arxiv.org/pdf/2612.34614) — *arXiv, 2026* · 3DFM-SLAM
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的

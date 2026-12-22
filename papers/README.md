@@ -4,7 +4,7 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**242 篇** · **6 个分类** · 最近同步：2026-12-20 18:32 UTC
+**243 篇** · **6 个分类** · 最近同步：2026-12-22 15:56 UTC
 
 ## 分类
 
@@ -12,7 +12,7 @@
 |---|---:|---|
 | Survey and Benchmarks Paper | 8 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3DFM) | 97 | [3d-geometric-foundation-models-3dfm](3d-geometric-foundation-models-3dfm.md) |
-| 3DFM-SLAM | 122 | [3dfm-slam](3dfm-slam.md) |
+| 3DFM-SLAM | 123 | [3dfm-slam](3dfm-slam.md) |
 | 3DFM-Based Modules for SLAM | 6 | [3dfm-based-modules-for-slam](3dfm-based-modules-for-slam.md) |
 | Downstream Tasks | 8 | [downstream](downstream.md) |
 | SLAM | 1 | [slam](slam.md) |
@@ -21,13 +21,4 @@
 
 ## 最近新增
 
-- [IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine](https://arxiv.org/pdf/2611.40685) — *arXiv 2026* · Survey and Benchmarks Paper
-- [(Degrade3D) Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models](https://arxiv.org/pdf/2612.02105) — *arXiv 2026* · Survey and Benchmarks Paper
-- [(Memo3R) Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction](https://arxiv.org/pdf/2612.04706) — *arXiv 2026* · Survey and Benchmarks Paper
-- [LoopVGGT: Training-Free Looped Vision Geometry Transformers](https://arxiv.org/pdf/2611.38227) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [(BootCon) Bootstrap Once, Then Update Conservatively: Simplifying State-based Online 3D Reconstruction](https://arxiv.org/pdf/2611.39108) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction](https://arxiv.org/pdf/2611.41905) — *NeurIPS 2026* · 3D Geometric Foundation Models (3DFM)
-- [(Uni3D) Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning](https://arxiv.org/pdf/2612.02440) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.03790) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers](https://arxiv.org/pdf/2612.05940) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
-- [Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data](https://arxiv.org/pdf/2612.06591) — *AAAI 2027* · 3D Geometric Foundation Models (3DFM)
+- [RewriteSLAM: Rewriting Visual Memory for a Changing World](https://arxiv.org/pdf/2612.34614) — *arXiv, 2026* · 3DFM-SLAM

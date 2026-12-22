@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "counts": {
-    "total": 244,
-    "active": 242,
+    "total": 245,
+    "active": 243,
     "removed": 2,
     "manual": 1,
     "by_year": {
       "2024": 5,
       "2025": 34,
-      "2026": 200,
+      "2026": 201,
       "2027": 3
     },
     "by_section": {
       "Survey and Benchmarks Paper": 8,
       "3D Geometric Foundation Models (3DFM)": 97,
-      "3DFM-SLAM": 122,
+      "3DFM-SLAM": 123,
       "3DFM-Based Modules for SLAM": 6,
       "Downstream Tasks": 8,
       "SLAM": 1
@@ -34,7 +34,7 @@
     {
       "name": "3DFM-SLAM",
       "slug": "3dfm-slam",
-      "count": 122
+      "count": 123
     },
     {
       "name": "3DFM-Based Modules for SLAM",
@@ -54,6 +54,6 @@
   ],
   "source": {
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
-    "commit": "a6484a77c1bf"
+    "commit": "846bbcc04154"
   }
 }

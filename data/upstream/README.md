@@ -260,6 +260,7 @@ A method with several inference modes is listed under the class of its main conf
 - SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.05911)] [[Code](https://github.com/PKU-VCL-3DV/SLAM3R-V2)]
 - OVGGT++: Stable KV-Cache Retention for Constant-Cost Streaming Visual Geometry, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.08657)]
 - LORE: Streaming 3D Reconstruction with Local Recurrent Memory, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.26849)] [[Website](https://embodiedvision.github.io/lore/)]
+- RewriteSLAM: Rewriting Visual Memory for a Changing World, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.34614)] 
 
 ## 3DFM-Based Modules for SLAM
 

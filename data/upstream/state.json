@@ -1,12 +1,12 @@
 {
-  "etag": "\"10fb86e985f778c197d5502cf05ebd1f75fe4450d9f17847992f69a8f4684cd7\"",
+  "etag": "\"536b142d685b6ad007bbeb29b05f6ca548b1d611729a563d39be733b5899c1a1\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "8b5c9ee9f7cd516511cca086383732ad2679b4efc1f5586f146c8b7c270ea908",
-  "fetched_at": "2026-12-20T18:32:39Z",
+  "sha256": "f99ee3355c8a011c05e9c8f50c8113c66e53fcbad57241ebb76075f4314f0098",
+  "fetched_at": "2026-12-22T15:56:07Z",
   "commit": {
-    "sha": "a6484a77c1bf",
-    "date": "2026-12-20T16:31:40Z",
-    "message": "Update venues and years of 42 entries"
+    "sha": "846bbcc04154",
+    "date": "2026-12-22T14:49:54Z",
+    "message": "Added RewriteSLAM from arXiv 2026"
   }
 }
