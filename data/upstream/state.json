@@ -1,12 +1,12 @@
 {
-  "etag": "\"536b142d685b6ad007bbeb29b05f6ca548b1d611729a563d39be733b5899c1a1\"",
+  "etag": "\"2085d62afe2ae575ac13d39f5c598c46db425f66e2715fa4292f5868ce5a42d3\"",
   "last_modified": null,
   "source_id": "all-3r-slam",
-  "sha256": "f99ee3355c8a011c05e9c8f50c8113c66e53fcbad57241ebb76075f4314f0098",
-  "fetched_at": "2026-12-22T15:56:07Z",
+  "sha256": "e4d55a4dfc9d03338a27cc8716d0bfaebecf06ea1c04623b0eec8ee1911d818e",
+  "fetched_at": "2026-12-23T11:35:09Z",
   "commit": {
-    "sha": "846bbcc04154",
-    "date": "2026-12-22T14:49:54Z",
-    "message": "Added RewriteSLAM from arXiv 2026"
+    "sha": "50660047fccd",
+    "date": "2026-12-23T08:38:39Z",
+    "message": "Added Robust3R from arXiv 2026"
   }
 }

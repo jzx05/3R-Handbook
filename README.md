@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **243** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-22 15:56 UTC**
+> **244** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-23 11:35 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[846bbcc04154](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/846bbcc04154) · 2024 年 5 篇 · 2025 年 34 篇 · 2026 年 201 篇 · 2027 年 3 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[50660047fccd](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/50660047fccd) · 2024 年 5 篇 · 2025 年 34 篇 · 2026 年 202 篇 · 2027 年 3 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -46,7 +46,7 @@
 | 分类 | 数量 | 入口 |
 |---|---:|---|
 | Survey and Benchmarks Paper | 8 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
-| 3D Geometric Foundation Models (3DFM) | 97 | [3d-geometric-foundation-models-3dfm](papers/3d-geometric-foundation-models-3dfm.md) |
+| 3D Geometric Foundation Models (3DFM) | 98 | [3d-geometric-foundation-models-3dfm](papers/3d-geometric-foundation-models-3dfm.md) |
 | 3DFM-SLAM | 123 | [3dfm-slam](papers/3dfm-slam.md) |
 | 3DFM-Based Modules for SLAM | 6 | [3dfm-based-modules-for-slam](papers/3dfm-based-modules-for-slam.md) |
 | Downstream Tasks | 8 | [downstream](papers/downstream.md) |
@@ -57,7 +57,7 @@
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [RewriteSLAM: Rewriting Visual Memory for a Changing World](https://arxiv.org/pdf/2612.34614) — *arXiv, 2026* · 3DFM-SLAM
+- [Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.37177) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的

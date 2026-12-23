@@ -4,14 +4,14 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**243 篇** · **6 个分类** · 最近同步：2026-12-22 15:56 UTC
+**244 篇** · **6 个分类** · 最近同步：2026-12-23 11:35 UTC
 
 ## 分类
 
 | 分类 | 数量 | 入口 |
 |---|---:|---|
 | Survey and Benchmarks Paper | 8 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
-| 3D Geometric Foundation Models (3DFM) | 97 | [3d-geometric-foundation-models-3dfm](3d-geometric-foundation-models-3dfm.md) |
+| 3D Geometric Foundation Models (3DFM) | 98 | [3d-geometric-foundation-models-3dfm](3d-geometric-foundation-models-3dfm.md) |
 | 3DFM-SLAM | 123 | [3dfm-slam](3dfm-slam.md) |
 | 3DFM-Based Modules for SLAM | 6 | [3dfm-based-modules-for-slam](3dfm-based-modules-for-slam.md) |
 | Downstream Tasks | 8 | [downstream](downstream.md) |
@@ -21,4 +21,4 @@
 
 ## 最近新增
 
-- [RewriteSLAM: Rewriting Visual Memory for a Changing World](https://arxiv.org/pdf/2612.34614) — *arXiv, 2026* · 3DFM-SLAM
+- [Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.37177) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)

@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-22",
-  "sync_time": "2026-12-22T15:56:07Z",
+  "date": "2026-12-23",
+  "sync_time": "2026-12-23T11:35:09Z",
   "mode": "incremental",
   "source": {
     "id": "all-3r-slam",
     "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
     "branch": "main",
     "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
-    "readme_sha256": "f99ee3355c8a011c05e9c8f50c8113c66e53fcbad57241ebb76075f4314f0098",
+    "readme_sha256": "e4d55a4dfc9d03338a27cc8716d0bfaebecf06ea1c04623b0eec8ee1911d818e",
     "snapshot": "data/upstream/README.md",
     "commit": {
-      "sha": "846bbcc04154",
-      "date": "2026-12-22T14:49:54Z",
-      "message": "Added RewriteSLAM from arXiv 2026"
+      "sha": "50660047fccd",
+      "date": "2026-12-23T08:38:39Z",
+      "message": "Added Robust3R from arXiv 2026"
     },
     "mode": "network"
   },
   "created": [
-    "p-ae764bef28"
+    "p-8a2f37ae49"
   ],
   "updated": [],
   "removed": [],
   "counts": {
-    "total": 245,
-    "active": 243,
+    "total": 246,
+    "active": 244,
     "removed": 2,
     "manual": 1,
     "by_year": {
       "2024": 5,
       "2025": 34,
-      "2026": 201,
+      "2026": 202,
       "2027": 3
     },
     "by_section": {
       "Survey and Benchmarks Paper": 8,
-      "3D Geometric Foundation Models (3DFM)": 97,
+      "3D Geometric Foundation Models (3DFM)": 98,
       "3DFM-SLAM": 123,
       "3DFM-Based Modules for SLAM": 6,
       "Downstream Tasks": 8,
@@ -45,6 +45,6 @@
     "enriched": 1,
     "pending": 0,
     "failed_batches": 0,
-    "cached_ids": 221
+    "cached_ids": 222
   }
 }

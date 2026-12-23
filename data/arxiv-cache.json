@@ -4120,5 +4120,22 @@
       "cs.RO"
     ],
     "fetched_at": "2026-12-22"
+  },
+  "2612.37177": {
+    "title": "Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction",
+    "abstract": "Feed-forward 3D reconstruction models can efficiently recover camera motion and dense scene geometry, but their predictions deteriorate substantially when videos undergo unknown compound degradations. Fine-tuning on degraded data can impair performance on clean inputs, whereas restoration-based pre-processing often introduces artifacts into multi-view geometric reasoning. We present Robust3R, a framework that integrates pretrained geometric foundation models with video restoration priors to achieve resilient reconstruction while preserving clean-scene performance. Robust3R operates through three progressive stages: (1) Cross-Quality Camera Distillation transfers camera representations and relative motion from a frozen clean teacher, restoring the cross-view consistency disrupted by degradations; (2) Restoration-Guided Depth Distillation further injects multi-level spatiotemporal restoration features into geometric decoding, complementing these global relations with fine-grained surface geometry; and (3) Geometry-Guided Appearance Restoration uses the recovered geometry and its confidence to refine restoration latents, providing geometry-consistent appearance for colored 3D reconstruction. Robust3R requires neither ground-truth camera poses nor depth annotations during training. At inference, it jointly recovers camera motion, dense scene geometry, and a restored video sequence from a degraded video in a single forward pass. Experiments across synthetic and real-world degradations demonstrate Robust3R's robust reconstruction performance under varying degradation severities. The code and model are available at https://polyu-vclab.github.io/Robust3R/.",
+    "authors": [
+      "Kai Guan",
+      "Shuangkang Fang",
+      "Pengfei Wang",
+      "Wentao Zhu",
+      "Lei Zhang"
+    ],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "categories": [
+      "cs.CV"
+    ],
+    "fetched_at": "2026-12-23"
   }
 }

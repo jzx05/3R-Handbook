@@ -111,6 +111,7 @@
 - SSUP3R: Geometric 3D Vision That Surpasses Its Supervision, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.27153)]
 - OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.27228)] [[Website](https://open-vgl.github.io/)]
 - MoM: Metric World Mapping on Maps, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.28885)] [[Website](https://nianticspatial.github.io/mom/)]
+- Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.37177)] [[Website](https://polyu-vclab.github.io/Robust3R/)] [[Code](https://github.com/PolyU-VCLab/Robust3R)]
 
 ## 3DFM-SLAM
 
