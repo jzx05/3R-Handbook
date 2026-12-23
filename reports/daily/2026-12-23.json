@@ -43,6 +43,49 @@
         },
         "mode": "network"
       }
+    },
+    {
+      "sync_time": "2026-12-23T19:04:55Z",
+      "mode": "incremental",
+      "created": [
+        "p-925586d935"
+      ],
+      "updated": [],
+      "removed": [],
+      "counts": {
+        "total": 247,
+        "active": 245,
+        "removed": 2,
+        "manual": 1,
+        "by_year": {
+          "2024": 5,
+          "2025": 34,
+          "2026": 203,
+          "2027": 3
+        },
+        "by_section": {
+          "Survey and Benchmarks Paper": 8,
+          "3D Geometric Foundation Models (3DFM)": 99,
+          "3DFM-SLAM": 123,
+          "3DFM-Based Modules for SLAM": 6,
+          "Downstream Tasks": 8,
+          "SLAM": 1
+        }
+      },
+      "source": {
+        "id": "all-3r-slam",
+        "repo": "3D-Vision-World/All-3R-SLAM-in-this-Repo",
+        "branch": "main",
+        "readme_url": "https://raw.githubusercontent.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/main/README.md",
+        "readme_sha256": "b11157032ca62cb4b4f7e6ce928915728a0064ab2078073345dc9d81a1577cf7",
+        "snapshot": "data/upstream/README.md",
+        "commit": {
+          "sha": "b3be596f9ee1",
+          "date": "2026-12-23T12:21:52Z",
+          "message": "Added Memor from arXiv 2026"
+        },
+        "mode": "network"
+      }
     }
   ]
 }

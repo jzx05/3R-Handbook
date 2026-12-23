@@ -4,7 +4,7 @@
 
 > 3D Geometric Foundation Models (3DFM) 方向的论文索引。
 
-**98 篇** · 数据来源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo) · 本页自动生成，最后同步见仓库首页。
+**99 篇** · 数据来源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo) · 本页自动生成，最后同步见仓库首页。
 
 | # | 论文 | 会议/年份 | 年份 | 资源 |
 |---:|---|---|---:|---|
@@ -44,67 +44,68 @@
 | 34 | [LoP3R: Long Sequence Panoramic 3D Reconstruction](https://arxiv.org/pdf/2612.04356) | arXiv 2026 | 2026 | [Code](https://github.com/cvlab-kaist/LoP3R) · [Project](https://cvlab-kaist.github.io/LoP3R/) |
 | 35 | [Mamba-VGGT: Persistent Long-Sequence Video Geometry Grounded Transformer via External Sliding Window Mamba Memory](https://arxiv.org/pdf/2605.17478) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2605.17478) |
 | 36 | [MapAnything: Universal Feed-Forward Metric 3D Reconstruction](https://arxiv.org/pdf/2509.13414) | 3DV 2026 | 2026 | [Code](https://github.com/facebookresearch/map-anything) · [Project](https://map-anything.github.io/) |
-| 37 | [MoM: Metric World Mapping on Maps](https://arxiv.org/pdf/2612.28885) | arXiv 2026 | 2026 | [Project](https://nianticspatial.github.io/mom/) |
-| 38 | [MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers](https://arxiv.org/pdf/2612.05940) | arXiv 2026 | 2026 | [Code](https://github.com/DDsacu/MosaicAttention) |
-| 39 | [NOVA3R: Non-pixel-aligned Visual Transformer for Amodal 3D Reconstruction](https://arxiv.org/pdf/2603.04179) | ICLR 2026 | 2026 | [Project](https://wrchen530.github.io/nova3r/) |
-| 40 | [OnlineX: Unified Online 3D Reconstruction and Understanding with Active-to-Stable State Evolution](https://arxiv.org/pdf/2603.02134) | CVPR Findings 2026 | 2026 | [Project](https://xiac20.github.io/OnlineX/) |
-| 41 | [OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](https://arxiv.org/pdf/2612.27228) | arXiv 2026 | 2026 | [Project](https://open-vgl.github.io/) |
-| 42 | [Ov3R: Open-Vocabulary Semantic 3D Reconstruction from RGB Videos](https://arxiv.org/pdf/2507.22052) | CVPR 2026 | 2026 | [PDF](https://arxiv.org/pdf/2507.22052) |
-| 43 | [PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.03790) | arXiv 2026 | 2026 | [Code](https://github.com/YijingGuo-June/PVGT) |
-| 44 | [R3: 3D Reconstruction via Relative Regression](https://arxiv.org/pdf/2605.26519) | NeurIPS 2026 | 2026 | [Code](https://github.com/KevinXu02/R3) · [Project](https://kevinxu02.github.io/r3-site/) |
-| 45 | [RayTun3R: Online Camera Adaptation in 3D Foundation Models](https://arxiv.org/pdf/2607.02711) | NeurIPS 2026 | 2026 | [PDF](https://arxiv.org/pdf/2607.02711) |
-| 46 | [Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/pdf/2611.36099) | arXiv 2026 | 2026 | [Code](https://github.com/robbyant/lingbot-map-v2) · [Project](https://technology.robbyant.com/lingbot-map-v2) |
-| 47 | [Remember, Revisit, Revise: Scaffold Memory for Long-Horizon 3D Geometry](https://arxiv.org/pdf/2610.19674) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2610.19674) |
-| 48 | [Repurposing Geometric Foundation Models for Multi-view Diffusion](https://arxiv.org/pdf/2603.22275v1) | ECCV 2026 | 2026 | [Code](https://github.com/cvlab-kaist/GLD/) · [Project](https://cvlab-kaist.github.io/GLD/) |
-| 49 | [Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.37177) | arXiv 2026 | 2026 | [Code](https://github.com/PolyU-VCLab/Robust3R) · [Project](https://polyu-vclab.github.io/Robust3R/) |
-| 50 | [RoMa-Ω: What Feed-Forward 3D Models Know About Image Matching](https://arxiv.org/pdf/2609.09507) | ECCVw 2026 | 2026 | [Code](https://github.com/davnords/RoMa-Omega) |
-| 51 | [S-MUSt3R: Sliding Multi-view 3D Reconstruction](https://arxiv.org/pdf/2602.04517) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2602.04517) |
-| 52 | [SAIL-Recon: Large SfM by Augmenting Scene Regression with Localization](https://arxiv.org/pdf/2508.17972) | 3DV 2026 | 2026 | [Code](https://github.com/HKUST-SAIL/sail-recon) · [Project](https://hkust-sail.github.io/sail-recon/) |
-| 53 | [Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction](https://arxiv.org/pdf/2611.41905) | NeurIPS 2026 | 2026 | [Project](https://ethz-vlg.github.io/scaffold3d) |
-| 54 | [Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction](https://arxiv.org/pdf/2604.08542) | CVPR 2026 | 2026 | [Code](https://github.com/zju3dv/Scal3R) · [Project](https://zju3dv.github.io/scal3r/) |
-| 55 | [SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention](https://arxiv.org/pdf/2611.26493) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2611.26493) |
-| 56 | [Slot3R: Set-Associative Spatial Memory for Streaming 3D Reconstruction](https://arxiv.org/pdf/2610.12282) | arXiv 2026 | 2026 | [Code](https://github.com/Westlake-AGI-Lab/Slot3R) · [Project](https://ashleyxyz.github.io/Slot-3R/) |
-| 57 | [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](https://arxiv.org/pdf/2612.27153) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2612.27153) |
-| 58 | [Stereo Geometry Transformer](https://arxiv.org/pdf/2612.01501) | arXiv 2026 | 2026 | [Code](https://github.com/TomTomTommi/SGT) · [Project](https://tomtomtommi.github.io/SGT) |
-| 59 | [StereoVGGT: A Training-Free Visual Geometry Transformer for Stereo Vision](https://arxiv.org/pdf/2603.29368) | arXiv 2026 | 2026 | [Code](https://stereovggt.github.io/) |
-| 60 | [Streaming 4D Visual Geometry Transformer](https://arxiv.org/pdf/2507.11539) | ICLR 2026 | 2026 | [Code](https://github.com/wzzheng/StreamVGGT) · [Project](https://wzzheng.net/StreamVGGT/) |
-| 61 | [Structure-from-Motion by Looping a Feedforward Transformer](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf) | arXiv 2026 | 2026 | [Code](https://github.com/facebookresearch/loopmap) · [Project](https://facebookresearch.github.io/loopmap/) |
-| 62 | [TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction](https://arxiv.org/pdf/2612.12180) | arXiv 2026 | 2026 | [Code](https://github.com/SGEthan/tap3r) · [Project](https://sgethan.github.io/research/tap3r) |
-| 63 | [TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction](https://arxiv.org/pdf/2605.26115) | arXiv 2026 | 2026 | [Code](https://github.com/ziplab/TriSplat) · [Project](https://lhmd.top/trisplat/) |
-| 64 | [TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction](https://arxiv.org/pdf/2612.04347) | arXiv 2026 | 2026 | [Code](https://github.com/aim-uofa/TTT-Drive) · [Project](https://aim-uofa.github.io/TTT-Drive/) |
-| 65 | [TTT3R: 3D Reconstruction as Test-Time Training](https://arxiv.org/pdf/2509.26645) | ICLR 2026 | 2026 | [Code](https://github.com/Inception3D/TTT3R) · [Project](https://rover-xingyu.github.io/TTT3R/) |
-| 66 | [UNIT: Unified Geometry Learning with Group Autoregressive Transformer](https://arxiv.org/pdf/2605.21131) | arXiv 2026 | 2026 | [Code](https://github.com/Wang-xjtu/UniT) · [Project](https://sc2i-hkustgz.github.io/UniT/) |
-| 67 | [V-DPM: 4D Video Reconstruction with Dynamic Point Maps](https://arxiv.org/pdf/2601.09499) | CVPR 2026 | 2026 | [Code](https://github.com/eldar/vdpm) · [Project](https://www.robots.ox.ac.uk/~vgg/research/vdpm/) |
-| 68 | [VG3T: Visual Geometry Grounded Gaussian Transformer](https://arxiv.org/pdf/2512.05988) | ICRA 2026 | 2026 | [PDF](https://arxiv.org/pdf/2512.05988) |
-| 69 | [VGG-T3: Offline Feed-Forward 3D Reconstruction at Scale](https://arxiv.org/pdf/2602.23361) | CVPR 2026 | 2026 | [PDF](https://arxiv.org/pdf/2602.23361) |
-| 70 | [VGGM-Nexus: Unified Visual Geometry-Grounded Model](https://arxiv.org/pdf/2612.22103) | arXiv 2026 | 2026 | [Project](https://sailor-z.github.io/vggm-nexus) |
-| 71 | [VGGT-µ: Lightweight Relative Pose Regression at Scale](https://arxiv.org/pdf/2611.36151) | arXiv 2026 | 2026 | [Code](https://github.com/davnords/vggt-mu) · [Project](https://www.davnords.com/vggt-mu) |
-| 72 | [VGGT-Ω](https://arxiv.org/pdf/2605.15195) | CVPR 2026 | 2026 | [Code](https://github.com/facebookresearch/vggt-omega) · [Project](https://vggt-omega.github.io/) |
-| 73 | [VI3: Grounding Pretrained 3D Foundation Models with Inertial Cues](https://arxiv.org/pdf/2609.03824) | arXiv 2026 | 2026 | [Project](https://ernestolozano.github.io/vi3/) |
-| 74 | [What VGGT Knows About Overlap: Probing Geometric Foundation Models for Co-Visibility](https://arxiv.org/pdf/2607.09503) | ECCV 2026 | 2026 | [Code](https://github.com/filippoziliotto/covisibility-probing/) |
-| 75 | [ZipMap: Linear-Time Stateful 3D Reconstruction with Test-Time Training](https://arxiv.org/pdf/2603.04385) | CVPR 2026 | 2026 | [Code](https://github.com/haian-jin/ZipMap) · [Project](https://haian-jin.github.io/ZipMap/) |
-| 76 | [π^3: Scalable Permutation-Equivariant Visual Geometry Learning](https://arxiv.org/abs/2507.13347) | ICLR 2026 | 2026 | [Code](https://github.com/yyfz/Pi3?tab=readme-ov-file) · [Project](https://yyfz.github.io/pi3/) |
-| 77 | [(CUT3R) Continuous 3D Perception Model with Persistent State](https://arxiv.org/pdf/2501.12387) | CVPR 2025 | 2025 | [Code](https://github.com/CUT3R/CUT3R) · [Project](https://cut3r.github.io/) |
-| 78 | [(Spann3R) 3D Reconstruction with Spatial Memory](https://arxiv.org/pdf/2408.16061) | 3DV 2025 | 2025 | [Code](https://github.com/HengyiWang/spann3r) · [Project](https://hengyiwang.github.io/projects/spanner) |
-| 79 | [Align3R: Aligned Monocular Depth Estimation for Dynamic Videos](https://arxiv.org/pdf/2412.03079) | CVPR 2025 | 2025 | [Code](https://github.com/jiah-cloud/Align3R) · [Project](https://igl-hkust.github.io/Align3R.github.io/) |
-| 80 | [Doppelgangers++: Improved Visual Disambiguation with Geometric 3D Features](https://arxiv.org/pdf/2412.05826) | CVPR 2025 | 2025 | [Code](https://github.com/doppelgangers25/doppelgangers-plusplus) · [Project](https://doppelgangers25.github.io/doppelgangers_plusplus/) |
-| 81 | [Fast3R: Towards 3D Reconstruction of 1000+ Images in One Forward Pass](https://arxiv.org/pdf/2501.13928) | CVPR 2025 | 2025 | [Code](https://github.com/facebookresearch/fast3r) · [Project](https://fast3r-3d.github.io/) |
-| 82 | [G-CUT3R: Guided 3D Reconstruction with Camera and Depth Prior Integration](https://arxiv.org/pdf/2508.11379) | arXiv 2025 | 2025 | [PDF](https://arxiv.org/pdf/2508.11379) |
-| 83 | [LONG3R: Long Sequence Streaming 3D Reconstruction](https://arxiv.org/pdf/2507.18255) | ICCV 2025 | 2025 | [Code](https://github.com/zgchen33/LONG3R/) · [Project](https://zgchen33.github.io/LONG3R/) |
-| 84 | [LoRA3D: Low-Rank Self-Calibration of 3D Geometric Foundation Models](https://arxiv.org/pdf/2412.07746) | ICLR 2025 | 2025 | [Project](https://520xyxyzq.github.io/lora3d/) |
-| 85 | [MASt3R-SfM: a Fully-Integrated Solution for Unconstrained Structure-from-Motion](https://arxiv.org/pdf/2409.19152) | 3DV 2025 | 2025 | [Code](https://github.com/naver/mast3r/tree/mast3r_sfm) |
-| 86 | [Monst3r: A simple approach for estimating geometry in the presence of motion](https://arxiv.org/pdf/2410.03825) | ICLR 2025 | 2025 | [Code](https://github.com/Junyi42/monst3r) · [Project](https://monst3r-project.github.io/) |
-| 87 | [No Pose, No Problem: Surprisingly Simple 3D Gaussian Splats from Sparse Unposed Images](https://arxiv.org/pdf/2410.24207) | ICLR 2025 | 2025 | [Code](https://github.com/cvg/NoPoSplat) · [Project](https://noposplat.github.io/) |
-| 88 | [PanoSplatt3R: Leveraging Perspective Pretraining for Generalized Unposed Wide-Baseline Panorama Reconstruction](https://arxiv.org/pdf/2507.21960) | ICCV 2025 | 2025 | [Code](https://github.com/zhichu99/PanoSplatt3R) · [Project](https://npucvr.github.io/PanoSplatt3R/) |
-| 89 | [Reloc3r: Large-Scale Training of Relative Camera Pose Regression for Generalizable, Fast, and Accurate Visual Localization](https://arxiv.org/pdf/2412.08376) | CVPR 2025 | 2025 | [Code](https://github.com/ffrivera0/reloc3r) |
-| 90 | [SAB3R: Semantic-Augmented Backbone in 3D Reconstruction](https://tianx-ia.github.io/Semantic_Augmented_3D_Foundation_Models.pdf) | CVPRw 2025 | 2025 | [PDF](https://tianx-ia.github.io/Semantic_Augmented_3D_Foundation_Models.pdf) |
-| 91 | [SPARS3R: Semantic Prior Alignment and Regularization for Sparse 3D Reconstruction](https://arxiv.org/pdf/2411.12592) | CVPR 2025 | 2025 | [Code](https://github.com/snldmt/SPARS3R) |
-| 92 | [VGGT: Visual Geometry Grounded Transformer](https://arxiv.org/pdf/2503.11651) | CVPR 2025 | 2025 | [Code](https://github.com/facebookresearch/vggt) · [Project](https://vgg-t.github.io/) |
-| 93 | [ViPE: Video Pose Engine for 3D Geometric Perception](https://arxiv.org/pdf/2508.10934) | arXiv 2025 | 2025 | [Code](https://github.com/nv-tlabs/vipe) · [Project](https://research.nvidia.com/labs/toronto-ai/vipe/) |
-| 94 | [(MASt3R) Grounding Image Matching in 3D with MASt3R](https://arxiv.org/pdf/2406.09756) | ECCV 2024 | 2024 | [Code](https://github.com/naver/mast3r) · [Project](https://europe.naverlabs.com/blog/mast3r-matching-and-stereo-3d-reconstruction/) |
-| 95 | [DAS3R: Dynamics-Aware Gaussian Splatting for Static Scene Reconstruction](https://arxiv.org/pdf/2412.19584) | arXiv 2024 | 2024 | [Code](https://github.com/kai422/das3r) · [Project](https://kai422.github.io/DAS3R/) |
-| 96 | [DUSt3R: Geometric 3D Vision Made Easy](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_DUSt3R_Geometric_3D_Vision_Made_Easy_CVPR_2024_paper.pdf) | CVPR 2024 | 2024 | [Code](https://github.com/naver/dust3r) · [Project](https://dust3r.europe.naverlabs.com/) |
-| 97 | [InstantSplat: Unbounded Sparse-view Pose-free Gaussian Splatting in 40 Seconds](https://generative-vision.github.io/workshop-CVPR-24/papers/11.pdf) | arXiv 2024 | 2024 | [Code](https://github.com/NVlabs/InstantSplat) · [Project](https://instantsplat.github.io/) |
-| 98 | [Splatt3R: Zero-shot Gaussian Splatting from Uncalibrated Image Pairs](https://arxiv.org/pdf/2408.13912) | arXiv 2024 | 2024 | [Code](https://github.com/btsmart/splatt3r) · [Project](https://splatt3r.active.vision/) |
+| 37 | [Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](https://facebookresearch.github.io/memor/assets/memor_paper.pdf) | arXiv 2026 | 2026 | [Code](https://github.com/facebookresearch/memor) · [Project](https://facebookresearch.github.io/memor/) |
+| 38 | [MoM: Metric World Mapping on Maps](https://arxiv.org/pdf/2612.28885) | arXiv 2026 | 2026 | [Project](https://nianticspatial.github.io/mom/) |
+| 39 | [MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers](https://arxiv.org/pdf/2612.05940) | arXiv 2026 | 2026 | [Code](https://github.com/DDsacu/MosaicAttention) |
+| 40 | [NOVA3R: Non-pixel-aligned Visual Transformer for Amodal 3D Reconstruction](https://arxiv.org/pdf/2603.04179) | ICLR 2026 | 2026 | [Project](https://wrchen530.github.io/nova3r/) |
+| 41 | [OnlineX: Unified Online 3D Reconstruction and Understanding with Active-to-Stable State Evolution](https://arxiv.org/pdf/2603.02134) | CVPR Findings 2026 | 2026 | [Project](https://xiac20.github.io/OnlineX/) |
+| 42 | [OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](https://arxiv.org/pdf/2612.27228) | arXiv 2026 | 2026 | [Project](https://open-vgl.github.io/) |
+| 43 | [Ov3R: Open-Vocabulary Semantic 3D Reconstruction from RGB Videos](https://arxiv.org/pdf/2507.22052) | CVPR 2026 | 2026 | [PDF](https://arxiv.org/pdf/2507.22052) |
+| 44 | [PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.03790) | arXiv 2026 | 2026 | [Code](https://github.com/YijingGuo-June/PVGT) |
+| 45 | [R3: 3D Reconstruction via Relative Regression](https://arxiv.org/pdf/2605.26519) | NeurIPS 2026 | 2026 | [Code](https://github.com/KevinXu02/R3) · [Project](https://kevinxu02.github.io/r3-site/) |
+| 46 | [RayTun3R: Online Camera Adaptation in 3D Foundation Models](https://arxiv.org/pdf/2607.02711) | NeurIPS 2026 | 2026 | [PDF](https://arxiv.org/pdf/2607.02711) |
+| 47 | [Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/pdf/2611.36099) | arXiv 2026 | 2026 | [Code](https://github.com/robbyant/lingbot-map-v2) · [Project](https://technology.robbyant.com/lingbot-map-v2) |
+| 48 | [Remember, Revisit, Revise: Scaffold Memory for Long-Horizon 3D Geometry](https://arxiv.org/pdf/2610.19674) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2610.19674) |
+| 49 | [Repurposing Geometric Foundation Models for Multi-view Diffusion](https://arxiv.org/pdf/2603.22275v1) | ECCV 2026 | 2026 | [Code](https://github.com/cvlab-kaist/GLD/) · [Project](https://cvlab-kaist.github.io/GLD/) |
+| 50 | [Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/pdf/2612.37177) | arXiv 2026 | 2026 | [Code](https://github.com/PolyU-VCLab/Robust3R) · [Project](https://polyu-vclab.github.io/Robust3R/) |
+| 51 | [RoMa-Ω: What Feed-Forward 3D Models Know About Image Matching](https://arxiv.org/pdf/2609.09507) | ECCVw 2026 | 2026 | [Code](https://github.com/davnords/RoMa-Omega) |
+| 52 | [S-MUSt3R: Sliding Multi-view 3D Reconstruction](https://arxiv.org/pdf/2602.04517) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2602.04517) |
+| 53 | [SAIL-Recon: Large SfM by Augmenting Scene Regression with Localization](https://arxiv.org/pdf/2508.17972) | 3DV 2026 | 2026 | [Code](https://github.com/HKUST-SAIL/sail-recon) · [Project](https://hkust-sail.github.io/sail-recon/) |
+| 54 | [Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction](https://arxiv.org/pdf/2611.41905) | NeurIPS 2026 | 2026 | [Project](https://ethz-vlg.github.io/scaffold3d) |
+| 55 | [Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction](https://arxiv.org/pdf/2604.08542) | CVPR 2026 | 2026 | [Code](https://github.com/zju3dv/Scal3R) · [Project](https://zju3dv.github.io/scal3r/) |
+| 56 | [SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention](https://arxiv.org/pdf/2611.26493) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2611.26493) |
+| 57 | [Slot3R: Set-Associative Spatial Memory for Streaming 3D Reconstruction](https://arxiv.org/pdf/2610.12282) | arXiv 2026 | 2026 | [Code](https://github.com/Westlake-AGI-Lab/Slot3R) · [Project](https://ashleyxyz.github.io/Slot-3R/) |
+| 58 | [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](https://arxiv.org/pdf/2612.27153) | arXiv 2026 | 2026 | [PDF](https://arxiv.org/pdf/2612.27153) |
+| 59 | [Stereo Geometry Transformer](https://arxiv.org/pdf/2612.01501) | arXiv 2026 | 2026 | [Code](https://github.com/TomTomTommi/SGT) · [Project](https://tomtomtommi.github.io/SGT) |
+| 60 | [StereoVGGT: A Training-Free Visual Geometry Transformer for Stereo Vision](https://arxiv.org/pdf/2603.29368) | arXiv 2026 | 2026 | [Code](https://stereovggt.github.io/) |
+| 61 | [Streaming 4D Visual Geometry Transformer](https://arxiv.org/pdf/2507.11539) | ICLR 2026 | 2026 | [Code](https://github.com/wzzheng/StreamVGGT) · [Project](https://wzzheng.net/StreamVGGT/) |
+| 62 | [Structure-from-Motion by Looping a Feedforward Transformer](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf) | arXiv 2026 | 2026 | [Code](https://github.com/facebookresearch/loopmap) · [Project](https://facebookresearch.github.io/loopmap/) |
+| 63 | [TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction](https://arxiv.org/pdf/2612.12180) | arXiv 2026 | 2026 | [Code](https://github.com/SGEthan/tap3r) · [Project](https://sgethan.github.io/research/tap3r) |
+| 64 | [TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction](https://arxiv.org/pdf/2605.26115) | arXiv 2026 | 2026 | [Code](https://github.com/ziplab/TriSplat) · [Project](https://lhmd.top/trisplat/) |
+| 65 | [TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction](https://arxiv.org/pdf/2612.04347) | arXiv 2026 | 2026 | [Code](https://github.com/aim-uofa/TTT-Drive) · [Project](https://aim-uofa.github.io/TTT-Drive/) |
+| 66 | [TTT3R: 3D Reconstruction as Test-Time Training](https://arxiv.org/pdf/2509.26645) | ICLR 2026 | 2026 | [Code](https://github.com/Inception3D/TTT3R) · [Project](https://rover-xingyu.github.io/TTT3R/) |
+| 67 | [UNIT: Unified Geometry Learning with Group Autoregressive Transformer](https://arxiv.org/pdf/2605.21131) | arXiv 2026 | 2026 | [Code](https://github.com/Wang-xjtu/UniT) · [Project](https://sc2i-hkustgz.github.io/UniT/) |
+| 68 | [V-DPM: 4D Video Reconstruction with Dynamic Point Maps](https://arxiv.org/pdf/2601.09499) | CVPR 2026 | 2026 | [Code](https://github.com/eldar/vdpm) · [Project](https://www.robots.ox.ac.uk/~vgg/research/vdpm/) |
+| 69 | [VG3T: Visual Geometry Grounded Gaussian Transformer](https://arxiv.org/pdf/2512.05988) | ICRA 2026 | 2026 | [PDF](https://arxiv.org/pdf/2512.05988) |
+| 70 | [VGG-T3: Offline Feed-Forward 3D Reconstruction at Scale](https://arxiv.org/pdf/2602.23361) | CVPR 2026 | 2026 | [PDF](https://arxiv.org/pdf/2602.23361) |
+| 71 | [VGGM-Nexus: Unified Visual Geometry-Grounded Model](https://arxiv.org/pdf/2612.22103) | arXiv 2026 | 2026 | [Project](https://sailor-z.github.io/vggm-nexus) |
+| 72 | [VGGT-µ: Lightweight Relative Pose Regression at Scale](https://arxiv.org/pdf/2611.36151) | arXiv 2026 | 2026 | [Code](https://github.com/davnords/vggt-mu) · [Project](https://www.davnords.com/vggt-mu) |
+| 73 | [VGGT-Ω](https://arxiv.org/pdf/2605.15195) | CVPR 2026 | 2026 | [Code](https://github.com/facebookresearch/vggt-omega) · [Project](https://vggt-omega.github.io/) |
+| 74 | [VI3: Grounding Pretrained 3D Foundation Models with Inertial Cues](https://arxiv.org/pdf/2609.03824) | arXiv 2026 | 2026 | [Project](https://ernestolozano.github.io/vi3/) |
+| 75 | [What VGGT Knows About Overlap: Probing Geometric Foundation Models for Co-Visibility](https://arxiv.org/pdf/2607.09503) | ECCV 2026 | 2026 | [Code](https://github.com/filippoziliotto/covisibility-probing/) |
+| 76 | [ZipMap: Linear-Time Stateful 3D Reconstruction with Test-Time Training](https://arxiv.org/pdf/2603.04385) | CVPR 2026 | 2026 | [Code](https://github.com/haian-jin/ZipMap) · [Project](https://haian-jin.github.io/ZipMap/) |
+| 77 | [π^3: Scalable Permutation-Equivariant Visual Geometry Learning](https://arxiv.org/abs/2507.13347) | ICLR 2026 | 2026 | [Code](https://github.com/yyfz/Pi3?tab=readme-ov-file) · [Project](https://yyfz.github.io/pi3/) |
+| 78 | [(CUT3R) Continuous 3D Perception Model with Persistent State](https://arxiv.org/pdf/2501.12387) | CVPR 2025 | 2025 | [Code](https://github.com/CUT3R/CUT3R) · [Project](https://cut3r.github.io/) |
+| 79 | [(Spann3R) 3D Reconstruction with Spatial Memory](https://arxiv.org/pdf/2408.16061) | 3DV 2025 | 2025 | [Code](https://github.com/HengyiWang/spann3r) · [Project](https://hengyiwang.github.io/projects/spanner) |
+| 80 | [Align3R: Aligned Monocular Depth Estimation for Dynamic Videos](https://arxiv.org/pdf/2412.03079) | CVPR 2025 | 2025 | [Code](https://github.com/jiah-cloud/Align3R) · [Project](https://igl-hkust.github.io/Align3R.github.io/) |
+| 81 | [Doppelgangers++: Improved Visual Disambiguation with Geometric 3D Features](https://arxiv.org/pdf/2412.05826) | CVPR 2025 | 2025 | [Code](https://github.com/doppelgangers25/doppelgangers-plusplus) · [Project](https://doppelgangers25.github.io/doppelgangers_plusplus/) |
+| 82 | [Fast3R: Towards 3D Reconstruction of 1000+ Images in One Forward Pass](https://arxiv.org/pdf/2501.13928) | CVPR 2025 | 2025 | [Code](https://github.com/facebookresearch/fast3r) · [Project](https://fast3r-3d.github.io/) |
+| 83 | [G-CUT3R: Guided 3D Reconstruction with Camera and Depth Prior Integration](https://arxiv.org/pdf/2508.11379) | arXiv 2025 | 2025 | [PDF](https://arxiv.org/pdf/2508.11379) |
+| 84 | [LONG3R: Long Sequence Streaming 3D Reconstruction](https://arxiv.org/pdf/2507.18255) | ICCV 2025 | 2025 | [Code](https://github.com/zgchen33/LONG3R/) · [Project](https://zgchen33.github.io/LONG3R/) |
+| 85 | [LoRA3D: Low-Rank Self-Calibration of 3D Geometric Foundation Models](https://arxiv.org/pdf/2412.07746) | ICLR 2025 | 2025 | [Project](https://520xyxyzq.github.io/lora3d/) |
+| 86 | [MASt3R-SfM: a Fully-Integrated Solution for Unconstrained Structure-from-Motion](https://arxiv.org/pdf/2409.19152) | 3DV 2025 | 2025 | [Code](https://github.com/naver/mast3r/tree/mast3r_sfm) |
+| 87 | [Monst3r: A simple approach for estimating geometry in the presence of motion](https://arxiv.org/pdf/2410.03825) | ICLR 2025 | 2025 | [Code](https://github.com/Junyi42/monst3r) · [Project](https://monst3r-project.github.io/) |
+| 88 | [No Pose, No Problem: Surprisingly Simple 3D Gaussian Splats from Sparse Unposed Images](https://arxiv.org/pdf/2410.24207) | ICLR 2025 | 2025 | [Code](https://github.com/cvg/NoPoSplat) · [Project](https://noposplat.github.io/) |
+| 89 | [PanoSplatt3R: Leveraging Perspective Pretraining for Generalized Unposed Wide-Baseline Panorama Reconstruction](https://arxiv.org/pdf/2507.21960) | ICCV 2025 | 2025 | [Code](https://github.com/zhichu99/PanoSplatt3R) · [Project](https://npucvr.github.io/PanoSplatt3R/) |
+| 90 | [Reloc3r: Large-Scale Training of Relative Camera Pose Regression for Generalizable, Fast, and Accurate Visual Localization](https://arxiv.org/pdf/2412.08376) | CVPR 2025 | 2025 | [Code](https://github.com/ffrivera0/reloc3r) |
+| 91 | [SAB3R: Semantic-Augmented Backbone in 3D Reconstruction](https://tianx-ia.github.io/Semantic_Augmented_3D_Foundation_Models.pdf) | CVPRw 2025 | 2025 | [PDF](https://tianx-ia.github.io/Semantic_Augmented_3D_Foundation_Models.pdf) |
+| 92 | [SPARS3R: Semantic Prior Alignment and Regularization for Sparse 3D Reconstruction](https://arxiv.org/pdf/2411.12592) | CVPR 2025 | 2025 | [Code](https://github.com/snldmt/SPARS3R) |
+| 93 | [VGGT: Visual Geometry Grounded Transformer](https://arxiv.org/pdf/2503.11651) | CVPR 2025 | 2025 | [Code](https://github.com/facebookresearch/vggt) · [Project](https://vgg-t.github.io/) |
+| 94 | [ViPE: Video Pose Engine for 3D Geometric Perception](https://arxiv.org/pdf/2508.10934) | arXiv 2025 | 2025 | [Code](https://github.com/nv-tlabs/vipe) · [Project](https://research.nvidia.com/labs/toronto-ai/vipe/) |
+| 95 | [(MASt3R) Grounding Image Matching in 3D with MASt3R](https://arxiv.org/pdf/2406.09756) | ECCV 2024 | 2024 | [Code](https://github.com/naver/mast3r) · [Project](https://europe.naverlabs.com/blog/mast3r-matching-and-stereo-3d-reconstruction/) |
+| 96 | [DAS3R: Dynamics-Aware Gaussian Splatting for Static Scene Reconstruction](https://arxiv.org/pdf/2412.19584) | arXiv 2024 | 2024 | [Code](https://github.com/kai422/das3r) · [Project](https://kai422.github.io/DAS3R/) |
+| 97 | [DUSt3R: Geometric 3D Vision Made Easy](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_DUSt3R_Geometric_3D_Vision_Made_Easy_CVPR_2024_paper.pdf) | CVPR 2024 | 2024 | [Code](https://github.com/naver/dust3r) · [Project](https://dust3r.europe.naverlabs.com/) |
+| 98 | [InstantSplat: Unbounded Sparse-view Pose-free Gaussian Splatting in 40 Seconds](https://generative-vision.github.io/workshop-CVPR-24/papers/11.pdf) | arXiv 2024 | 2024 | [Code](https://github.com/NVlabs/InstantSplat) · [Project](https://instantsplat.github.io/) |
+| 99 | [Splatt3R: Zero-shot Gaussian Splatting from Uncalibrated Image Pairs](https://arxiv.org/pdf/2408.13912) | arXiv 2024 | 2024 | [Code](https://github.com/btsmart/splatt3r) · [Project](https://splatt3r.active.vision/) |
 
 > 条目由 [scripts/sync_upstream.py](../scripts/sync_upstream.py) 从上游 README 解析生成；标题、会议与链接以原论文/项目页为准。
