@@ -20,9 +20,9 @@
 ## 数据快照
 
 <!-- AUTO:STATS:BEGIN -->
-> **245** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-23 19:04 UTC**
+> **247** 篇论文 · **6** 个分类 · 人工补充 **1** 篇 · 最近同步 **2026-12-25 06:19 UTC**
 >
-> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[b3be596f9ee1](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/b3be596f9ee1) · 2024 年 5 篇 · 2025 年 34 篇 · 2026 年 203 篇 · 2027 年 3 篇
+> 数据源：[3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)@[ddb9bd5c2611](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo/commit/ddb9bd5c2611) · 2024 年 5 篇 · 2025 年 34 篇 · 2026 年 205 篇 · 2027 年 3 篇
 <!-- AUTO:STATS:END -->
 
 ## 导航
@@ -47,7 +47,7 @@
 |---|---:|---|
 | Survey and Benchmarks Paper | 8 | [survey-and-benchmarks-paper](papers/survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3DFM) | 99 | [3d-geometric-foundation-models-3dfm](papers/3d-geometric-foundation-models-3dfm.md) |
-| 3DFM-SLAM | 123 | [3dfm-slam](papers/3dfm-slam.md) |
+| 3DFM-SLAM | 125 | [3dfm-slam](papers/3dfm-slam.md) |
 | 3DFM-Based Modules for SLAM | 6 | [3dfm-based-modules-for-slam](papers/3dfm-based-modules-for-slam.md) |
 | Downstream Tasks | 8 | [downstream](papers/downstream.md) |
 | SLAM | 1 | [slam](papers/slam.md) |
@@ -57,7 +57,8 @@
 ## 最近新增
 
 <!-- AUTO:RECENT:BEGIN -->
-- [Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](https://facebookresearch.github.io/memor/assets/memor_paper.pdf) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/pdf/2612.41122) — *arXiv, 2026* · 3DFM-SLAM
+- [AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/pdf/2612.41073) — *arXiv, 2026* · 3DFM-SLAM
 <!-- AUTO:RECENT:END -->
 
 ## 自动化是怎么工作的

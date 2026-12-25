@@ -162,6 +162,8 @@ A method with several inference modes is listed under the class of its main conf
 - CROSS 2: Multi-Session Mapping with Change-Robust Relocalization, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.23926)]
 - On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.24560)] [[Website](https://on-the-fly-s3d.pages.dev/)]
 - WildSLAM: Toward SLAM in the Wild by Grounding 3D Foundation Priors, *arXiv, 2026*. [[Paper](https://github.com/Minagami-Yuki/WildSLAM/blob/main/dist/assets/paper.pdf)] [[Website](https://minagami-yuki.github.io/WildSLAM/)]
+- HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.41122)] [[Website](https://geneta2580.github.io/HyViGS-SLAM.io/)] [[Code](https://github.com/Geneta2580/HyViGS-SLAM)]
+- AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.41073)]
 
 ### Class B: 3DFM-Driven Local Geometry
 

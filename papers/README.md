@@ -4,7 +4,7 @@
 
 > 自动抓取并解析自 [3D-Vision-World/All-3R-SLAM-in-this-Repo](https://github.com/3D-Vision-World/All-3R-SLAM-in-this-Repo)，人工补充条目单独标记。
 
-**245 篇** · **6 个分类** · 最近同步：2026-12-23 19:04 UTC
+**247 篇** · **6 个分类** · 最近同步：2026-12-25 06:19 UTC
 
 ## 分类
 
@@ -12,7 +12,7 @@
 |---|---:|---|
 | Survey and Benchmarks Paper | 8 | [survey-and-benchmarks-paper](survey-and-benchmarks-paper.md) |
 | 3D Geometric Foundation Models (3DFM) | 99 | [3d-geometric-foundation-models-3dfm](3d-geometric-foundation-models-3dfm.md) |
-| 3DFM-SLAM | 123 | [3dfm-slam](3dfm-slam.md) |
+| 3DFM-SLAM | 125 | [3dfm-slam](3dfm-slam.md) |
 | 3DFM-Based Modules for SLAM | 6 | [3dfm-based-modules-for-slam](3dfm-based-modules-for-slam.md) |
 | Downstream Tasks | 8 | [downstream](downstream.md) |
 | SLAM | 1 | [slam](slam.md) |
@@ -21,4 +21,5 @@
 
 ## 最近新增
 
-- [Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](https://facebookresearch.github.io/memor/assets/memor_paper.pdf) — *arXiv 2026* · 3D Geometric Foundation Models (3DFM)
+- [HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/pdf/2612.41122) — *arXiv, 2026* · 3DFM-SLAM
+- [AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/pdf/2612.41073) — *arXiv, 2026* · 3DFM-SLAM
